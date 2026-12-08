@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phone Privacy Resources and Glossary | Phone Privacy Lab</title>
+  <meta name="description" content="Official places to report fraud, carrier lock pages, NIST and CISA guidance, opt-out tools, and a glossary of phone privacy terms from SIM swap to SS7.">
+  <link rel="canonical" href="https://phoneprivacylab.com/resources/">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Daniel Moore">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Phone Privacy Lab">
+  <meta property="og:title" content="Phone Privacy Resources and Glossary">
+  <meta property="og:description" content="Official places to report fraud, carrier lock pages, NIST and CISA guidance, opt-out tools, and a glossary of phone privacy terms from SIM swap to SS7.">
+  <meta property="og:url" content="https://phoneprivacylab.com/resources/">
+  <meta property="og:image" content="https://phoneprivacylab.com/img/og-home.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1417" media="(prefers-color-scheme: dark)">
+  <link rel="alternate" type="application/rss+xml" title="Phone Privacy Lab" href="/rss.xml">
+
+  <script>(function(){var d=document.documentElement;d.classList.remove("no-js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){d.setAttribute("data-theme",t)}}catch(e){}})();</script>
+
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/print.css" media="print">
+  <script type="module" src="/js/main.js"></script>
+  <link rel="stylesheet" href="/css/article.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://phoneprivacylab.com/resources/#webpage",
+      "url": "https://phoneprivacylab.com/resources/",
+      "name": "Phone Privacy Resources and Glossary",
+      "description": "Official places to report fraud, carrier lock pages, NIST and CISA guidance, opt-out tools, and a glossary of phone privacy terms from SIM swap to SS7.",
+      "dateModified": "2026-12-08",
+      "isPartOf": {
+        "@id": "https://phoneprivacylab.com/#website"
+      },
+      "publisher": {
+        "@id": "https://phoneprivacylab.com/#organization"
+      },
+      "hasPart": {
+        "@id": "https://phoneprivacylab.com/resources/#glossary"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://phoneprivacylab.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resources",
+          "item": "https://phoneprivacylab.com/resources/"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://phoneprivacylab.com/resources/#glossary",
+      "name": "Phone privacy glossary",
+      "url": "https://phoneprivacylab.com/resources/#glossary",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#two-factor-authentication",
+          "name": "2FA (two-factor authentication)",
+          "description": "Two-factor authentication asks for two different proofs before you sign in, such as a password and a code. It is the most common form of MFA. See SMS 2FA vs authenticator apps.",
+          "url": "https://phoneprivacylab.com/resources/#two-factor-authentication",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#authenticator-app",
+          "name": "Authenticator app",
+          "description": "An authenticator app generates time-based one-time codes on your device. Codes never travel over the phone network, so a SIM swap cannot intercept them.",
+          "url": "https://phoneprivacylab.com/resources/#authenticator-app",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#carrier-pin",
+          "name": "Carrier PIN",
+          "description": "A carrier PIN or passcode protects your mobile account when you contact your carrier. It differs from a Number Transfer PIN, which a carrier issues only when you move your number. Never share either with a caller.",
+          "url": "https://phoneprivacylab.com/resources/#carrier-pin",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#cnam",
+          "name": "CNAM (Caller ID Name)",
+          "description": "CNAM is the name shown next to an incoming phone number. The receiving provider looks it up in a CNAM database. The FCC notes these databases are reportedly not reliably accurate and can be manipulated.",
+          "url": "https://phoneprivacylab.com/resources/#cnam",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#contact-discovery",
+          "name": "Contact discovery",
+          "description": "Contact discovery is how an app finds which of your contacts already use it. It compares phone numbers in your address book with its user list. See why platforms ask for your phone number.",
+          "url": "https://phoneprivacylab.com/resources/#contact-discovery",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#data-broker",
+          "name": "Data broker",
+          "description": "A data broker is a company that collects personal details and sells or licenses them to others. Phone numbers are a common field in their records. See how to remove your number from data brokers.",
+          "url": "https://phoneprivacylab.com/resources/#data-broker",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#drop",
+          "name": "DROP (Delete Request and Opt-out Platform)",
+          "description": "DROP is California's free tool for sending one deletion request to registered data brokers. It is open to California residents.",
+          "url": "https://phoneprivacylab.com/resources/#drop",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#esim",
+          "name": "eSIM",
+          "description": "An eSIM is a digital SIM built into the phone instead of a removable card. It does not stop SIM swap fraud by itself, because a carrier can move it to another device.",
+          "url": "https://phoneprivacylab.com/resources/#esim",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#line-type-lookup",
+          "name": "Line type lookup",
+          "description": "A line type lookup checks what kind of line a number is, such as mobile, landline, or VoIP. Platforms run it at sign up to decide whether to accept a number. See VoIP vs non-VoIP numbers.",
+          "url": "https://phoneprivacylab.com/resources/#line-type-lookup",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#mfa",
+          "name": "MFA (multifactor authentication)",
+          "description": "MFA requires two or more authenticators before granting access to an account. CISA says users who enable it are significantly less likely to be hacked.",
+          "url": "https://phoneprivacylab.com/resources/#mfa",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#non-fixed-voip",
+          "name": "Non-fixed VoIP",
+          "description": "A non-fixed VoIP number is obtained online and works on any device with internet. It needs no fixed hardware, and Google Voice is a common example. Many platforms refuse these numbers for verification.",
+          "url": "https://phoneprivacylab.com/resources/#non-fixed-voip",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#number-lock",
+          "name": "Number lock",
+          "description": "A number lock is a free carrier setting that blocks your number from being transferred to another carrier. Verizon calls it Number Lock. At AT&T, Wireless Account Lock blocks transfers.",
+          "url": "https://phoneprivacylab.com/resources/#number-lock",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#number-recycling",
+          "name": "Number recycling (reassignment)",
+          "description": "Number recycling is when a carrier gives a disconnected number to a new customer. FCC rules let carriers reassign a residential number after 45 to 90 days. See recycled phone numbers.",
+          "url": "https://phoneprivacylab.com/resources/#number-recycling",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#otp",
+          "name": "OTP (one-time password)",
+          "description": "A one-time password is a code that works for a single sign-in or a short time. It can arrive by text message or come from an authenticator app.",
+          "url": "https://phoneprivacylab.com/resources/#otp",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#passkey",
+          "name": "Passkey",
+          "description": "A passkey is a sign-in credential built on FIDO standards that replaces a password. You unlock it with your device's biometrics, PIN, or pattern. FIDO describes passkeys as phishing resistant.",
+          "url": "https://phoneprivacylab.com/resources/#passkey",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#people-search-site",
+          "name": "People-search site",
+          "description": "A people-search site sells reports about individuals to anyone who searches. The FTC says a report can start from a single detail, such as your phone number.",
+          "url": "https://phoneprivacylab.com/resources/#people-search-site",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#phishing-resistant-authenticator",
+          "name": "Phishing-resistant authenticator",
+          "description": "NIST defines phishing resistance as a protocol's ability to keep secrets away from an impostor site. It requires cryptographic authentication. Codes you type by hand, from SMS or an app, do not qualify.",
+          "url": "https://phoneprivacylab.com/resources/#phishing-resistant-authenticator",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#port-out-fraud",
+          "name": "Port-out fraud",
+          "description": "Port-out fraud is when a criminal transfers your number to a different carrier without your consent. Your calls and texts then go to the criminal. See the SIM swap prevention playbook.",
+          "url": "https://phoneprivacylab.com/resources/#port-out-fraud",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#reassigned-numbers-database",
+          "name": "Reassigned Numbers Database",
+          "description": "The Reassigned Numbers Database lets callers check whether a number changed owners before they call or text. It serves callers and does not protect your online accounts.",
+          "url": "https://phoneprivacylab.com/resources/#reassigned-numbers-database",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#restricted-authenticator",
+          "name": "Restricted authenticator (NIST)",
+          "description": "In NIST SP 800-63B-4, a restricted authenticator is one NIST limits because threats have grown. Phone network codes by SMS or voice are the only one at publication. Providers using them must offer an unrestricted alternative.",
+          "url": "https://phoneprivacylab.com/resources/#restricted-authenticator",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#sim-swap",
+          "name": "SIM swap",
+          "description": "A SIM swap is when an attacker gets your carrier to move your number onto a SIM they control. They can then receive your texts and login codes. See the SIM swap prevention playbook.",
+          "url": "https://phoneprivacylab.com/resources/#sim-swap",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#smishing",
+          "name": "Smishing",
+          "description": "Smishing is phishing by text message. Scammers send fake texts to get personal or financial details, often through links to fake sites. The FTC says to forward spam texts to 7726.",
+          "url": "https://phoneprivacylab.com/resources/#smishing",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#ss7",
+          "name": "SS7 (Signaling System 7)",
+          "description": "SS7 is a signaling system that phone networks use to exchange call information. The FCC has sought comment on SS7 and Diameter weaknesses used to track devices. See what someone can do with your number.",
+          "url": "https://phoneprivacylab.com/resources/#ss7",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#syncable-authenticator",
+          "name": "Syncable authenticator",
+          "description": "NIST uses this term for a credential whose keys can be copied between devices, such as a synced passkey. NIST does not allow syncable authenticators at its highest level, AAL3.",
+          "url": "https://phoneprivacylab.com/resources/#syncable-authenticator",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://phoneprivacylab.com/resources/#voip",
+          "name": "VoIP (Voice over Internet Protocol)",
+          "description": "VoIP carries calls over an internet connection instead of a traditional phone line. Platforms often treat VoIP numbers differently from mobile numbers during verification. See VoIP vs non-VoIP numbers.",
+          "url": "https://phoneprivacylab.com/resources/#voip",
+          "inDefinedTermSet": {
+            "@id": "https://phoneprivacylab.com/resources/#glossary"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Phone Privacy Lab home">
+        <img src="/img/favicon.svg" alt="" width="32" height="32">
+        <span>Phone Privacy Lab</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/newsletter/">Newsletter</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+        <form class="header-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="header-q">Search the site</label>
+          <input id="header-q" name="q" type="search" placeholder="Search" autocomplete="off">
+        </form>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article">
+      <div class="container article-container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Resources</li>
+          </ol>
+        </nav>
+
+        <header class="article-header">
+          <h1>Phone Privacy Resources and Glossary</h1>
+          <p class="lead">This page collects the official sources I point readers to. They cover reporting fraud, locking your number, and key standards. A glossary of common phone privacy terms follows.</p>
+          <p class="muted small">Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
+        </header>
+
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ol>
+            <li><a href="#report-fraud">Where to report fraud and scams</a></li>
+            <li><a href="#carrier-protection">Carrier number lock and port-out protection</a></li>
+            <li><a href="#standards">Standards and official guidance</a></li>
+            <li><a href="#data-broker-opt-out">Data broker and search result removal</a></li>
+            <li><a href="#tool-categories">Security tool categories</a></li>
+            <li><a href="#glossary">Phone privacy glossary</a></li>
+          </ol>
+        </nav>
+
+        <div class="article-body prose">
+<h2 id="report-fraud">Where to report fraud and scams</h2>
+<p>Report phone fraud to the FTC first, then to the FBI if a crime happened online. Use the FCC for complaints about phone service and unwanted calls. Each agency handles a different part of the problem.</p>
+<ul>
+  <li><strong><a href="https://reportfraud.ftc.gov/" rel="noopener">FTC ReportFraud.ftc.gov</a>.</strong> The FTC accepts reports of fraud, scams, and bad business practices, even if you lost no money. Identity theft goes to <a href="https://www.identitytheft.gov/" rel="noopener">IdentityTheft.gov</a> instead.</li>
+  <li><strong><a href="https://www.ic3.gov/" rel="noopener">FBI Internet Crime Complaint Center (IC3)</a>.</strong> The FBI runs IC3 as a central hub for reporting cyber-enabled crime. SIM swap theft belongs here.</li>
+  <li><strong><a href="https://consumercomplaints.fcc.gov/hc/en-us" rel="noopener">FCC Consumer Complaint Center</a>.</strong> File informal complaints about phone service, including unwanted calls and texts. Filing is free.</li>
+  <li><strong>Spam texts.</strong> The <a href="https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages" rel="noopener">FTC says to forward spam texts to 7726</a>. Your wireless provider can then help block similar messages.</li>
+</ul>
+<p>If your number was just taken over, start with the steps in my <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a>. Call your carrier before you file any report.</p>
+
+<h2 id="carrier-protection">Carrier number lock and port-out protection</h2>
+<p>AT&amp;T and Verizon both offer free locks that block your number from leaving your account. I list only features I confirmed on each carrier's own pages.</p>
+<ul>
+  <li><strong>AT&amp;T <a href="https://www.att.com/support/article/wireless/000102016/" rel="noopener">Wireless Account Lock</a>.</strong> A free feature in the AT&amp;T app that restricts account changes. AT&amp;T's <a href="https://www.att.com/support/article/wireless/KM1447526" rel="noopener">transfer PIN page</a> says you cannot transfer your number while it is on.</li>
+  <li><strong>Verizon <a href="https://www.verizon.com/about/account-security/unauthorized-port-outs" rel="noopener">Number Lock</a>.</strong> Free, and a locked line cannot be ported out until you disable it. Only Account Owners or Account Managers can change it.</li>
+  <li><strong>Verizon <a href="https://www.verizon.com/about/account-security/sim-swapping" rel="noopener">SIM Protection</a>.</strong> Free, and it blocks transactions that need a new SIM, including SIM swaps.</li>
+</ul>
+<p>T-Mobile's official pages could not be loaded for verification, so T-Mobile is not listed here. Ask any carrier for a SIM change lock and a port-out lock.</p>
+
+<h2 id="standards">Standards and official guidance</h2>
+<p>Two US sources shape most advice on phone-based login security: NIST and CISA. NIST writes the federal authentication standard, and CISA publishes practical guidance.</p>
+<ul>
+  <li><strong><a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B-4</a>.</strong> The federal guideline on authentication. It treats codes sent over the phone network as a restricted authenticator.</li>
+  <li><strong><a href="https://www.cisa.gov/MFA" rel="noopener">CISA: More than a Password</a>.</strong> CISA's MFA page says any MFA beats none. It calls FIDO/WebAuthn the only widely available phishing-resistant option.</li>
+</ul>
+<p>I compare these methods in <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a>. That guide also explains how to switch without losing access.</p>
+
+<h2 id="data-broker-opt-out">Data broker and search result removal</h2>
+<p>Two official tools help remove your phone number from public view. One deletes records at data brokers, and the other hides Google results.</p>
+<ul>
+  <li><strong><a href="https://privacy.ca.gov/drop/" rel="noopener">California DROP</a>.</strong> A free platform for California residents. One request goes to over 600 registered data brokers.</li>
+  <li><strong><a href="https://support.google.com/websearch/answer/12719076?hl=en" rel="noopener">Google Results about you</a>.</strong> Finds Search results showing your phone number, address, or email, and lets you request removal. Google notes the info stays on the source site.</li>
+</ul>
+<p>For site-by-site opt-outs, follow my guide to <a href="/blog/remove-phone-number-from-data-brokers/">removing your phone number from data broker sites</a>. Plan to recheck listings, because they can return.</p>
+
+<h2 id="tool-categories">Security tool categories</h2>
+<p>Three kinds of tools reduce how much your accounts depend on your phone number. The examples below are neutral and not ranked. I have no business relationship with any of them.</p>
+<h3>Authenticator apps</h3>
+<p>An authenticator app generates one-time codes on your device instead of receiving them by text. <a href="https://support.google.com/accounts/answer/1066447" rel="noopener">Google Authenticator</a> can generate codes without internet or mobile service. <a href="https://support.microsoft.com/en-us/account-billing/download-microsoft-authenticator-351498fc-850a-45da-b7b6-27e523b8702a" rel="noopener">Microsoft Authenticator</a> is another widely used smartphone app for signing in.</p>
+<h3>Passkeys</h3>
+<p>Passkeys replace passwords with a credential you unlock on your own device. The <a href="https://fidoalliance.org/passkeys/" rel="noopener">FIDO Alliance passkeys page</a> explains the standard. Apple's <a href="https://support.apple.com/en-us/102195" rel="noopener">passkey security page</a> says passkeys sync across your devices through iCloud Keychain.</p>
+<h3>Password managers</h3>
+<p>A password manager creates, stores, and fills unique passwords for every account. CISA's <a href="https://www.cisa.gov/secure-our-world/use-strong-passwords" rel="noopener">Use Strong Passwords</a> page notes that free options include browser password managers. <a href="https://support.google.com/accounts/answer/6208650" rel="noopener">Google Password Manager</a> is one built-in example that can also save passkeys.</p>
+
+<h2 id="glossary">Phone privacy glossary</h2>
+<p>These short definitions cover the terms I use most across the site. Each term has its own link anchor, so you can share a single definition.</p>
+<dl>
+  <dt id="two-factor-authentication">2FA (two-factor authentication)</dt>
+  <dd>Two-factor authentication asks for two different proofs before you sign in, such as a password and a code. It is the most common form of MFA. See <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps</a>.</dd>
+
+  <dt id="authenticator-app">Authenticator app</dt>
+  <dd>An authenticator app generates time-based one-time codes on your device. Codes never travel over the phone network, so a SIM swap cannot intercept them.</dd>
+
+  <dt id="carrier-pin">Carrier PIN</dt>
+  <dd>A carrier PIN or passcode protects your mobile account when you contact your carrier. It differs from a Number Transfer PIN, which a carrier issues only when you move your number. Never share either with a caller.</dd>
+
+  <dt id="cnam">CNAM (Caller ID Name)</dt>
+  <dd>CNAM is the name shown next to an incoming phone number. The receiving provider looks it up in a CNAM database. The <a href="https://docs.fcc.gov/public/attachments/DOC-415059A1.pdf" rel="noopener">FCC notes</a> these databases are reportedly not reliably accurate and can be manipulated.</dd>
+
+  <dt id="contact-discovery">Contact discovery</dt>
+  <dd>Contact discovery is how an app finds which of your contacts already use it. It compares phone numbers in your address book with its user list. See <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</dd>
+
+  <dt id="data-broker">Data broker</dt>
+  <dd>A data broker is a company that collects personal details and sells or licenses them to others. Phone numbers are a common field in their records. See <a href="/blog/remove-phone-number-from-data-brokers/">how to remove your number from data brokers</a>.</dd>
+
+  <dt id="drop">DROP (Delete Request and Opt-out Platform)</dt>
+  <dd>DROP is California's free tool for sending one deletion request to registered data brokers. It is open to California residents.</dd>
+
+  <dt id="esim">eSIM</dt>
+  <dd>An eSIM is a digital SIM built into the phone instead of a removable card. It does not stop SIM swap fraud by itself, because a carrier can move it to another device.</dd>
+
+  <dt id="line-type-lookup">Line type lookup</dt>
+  <dd>A line type lookup checks what kind of line a number is, such as mobile, landline, or VoIP. Platforms run it at sign up to decide whether to accept a number. See <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</dd>
+
+  <dt id="mfa">MFA (multifactor authentication)</dt>
+  <dd>MFA requires two or more authenticators before granting access to an account. CISA says users who enable it are significantly less likely to be hacked.</dd>
+
+  <dt id="non-fixed-voip">Non-fixed VoIP</dt>
+  <dd>A non-fixed VoIP number is obtained online and works on any device with internet. It needs no fixed hardware, and Google Voice is a common example. Many platforms refuse these numbers for verification.</dd>
+
+  <dt id="number-lock">Number lock</dt>
+  <dd>A number lock is a free carrier setting that blocks your number from being transferred to another carrier. Verizon calls it Number Lock. At AT&amp;T, Wireless Account Lock blocks transfers.</dd>
+
+  <dt id="number-recycling">Number recycling (reassignment)</dt>
+  <dd>Number recycling is when a carrier gives a disconnected number to a new customer. FCC rules let carriers reassign a residential number after 45 to 90 days. See <a href="/blog/recycled-phone-numbers/">recycled phone numbers</a>.</dd>
+
+  <dt id="otp">OTP (one-time password)</dt>
+  <dd>A one-time password is a code that works for a single sign-in or a short time. It can arrive by text message or come from an authenticator app.</dd>
+
+  <dt id="passkey">Passkey</dt>
+  <dd>A passkey is a sign-in credential built on FIDO standards that replaces a password. You unlock it with your device's biometrics, PIN, or pattern. FIDO describes passkeys as phishing resistant.</dd>
+
+  <dt id="people-search-site">People-search site</dt>
+  <dd>A people-search site sells reports about individuals to anyone who searches. The FTC says a report can start from a single detail, such as your phone number.</dd>
+
+  <dt id="phishing-resistant-authenticator">Phishing-resistant authenticator</dt>
+  <dd>NIST defines phishing resistance as a protocol's ability to keep secrets away from an impostor site. It requires cryptographic authentication. Codes you type by hand, from SMS or an app, do not qualify.</dd>
+
+  <dt id="port-out-fraud">Port-out fraud</dt>
+  <dd>Port-out fraud is when a criminal transfers your number to a different carrier without your consent. Your calls and texts then go to the criminal. See the <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a>.</dd>
+
+  <dt id="reassigned-numbers-database">Reassigned Numbers Database</dt>
+  <dd>The <a href="https://www.reassigned.us/" rel="noopener">Reassigned Numbers Database</a> lets callers check whether a number changed owners before they call or text. It serves callers and does not protect your online accounts.</dd>
+
+  <dt id="restricted-authenticator">Restricted authenticator (NIST)</dt>
+  <dd>In NIST SP 800-63B-4, a restricted authenticator is one NIST limits because threats have grown. Phone network codes by SMS or voice are the only one at publication. Providers using them must offer an unrestricted alternative.</dd>
+
+  <dt id="sim-swap">SIM swap</dt>
+  <dd>A SIM swap is when an attacker gets your carrier to move your number onto a SIM they control. They can then receive your texts and login codes. See the <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a>.</dd>
+
+  <dt id="smishing">Smishing</dt>
+  <dd>Smishing is phishing by text message. Scammers send fake texts to get personal or financial details, often through links to fake sites. The FTC says to forward spam texts to 7726.</dd>
+
+  <dt id="ss7">SS7 (Signaling System 7)</dt>
+  <dd>SS7 is a signaling system that phone networks use to exchange call information. The <a href="https://docs.fcc.gov/public/attachments/DA-24-308A1.pdf" rel="noopener">FCC has sought comment</a> on SS7 and Diameter weaknesses used to track devices. See <a href="/blog/what-can-someone-do-with-your-phone-number/">what someone can do with your number</a>.</dd>
+
+  <dt id="syncable-authenticator">Syncable authenticator</dt>
+  <dd>NIST uses this term for a credential whose keys can be copied between devices, such as a synced passkey. NIST does not allow syncable authenticators at its highest level, AAL3.</dd>
+
+  <dt id="voip">VoIP (Voice over Internet Protocol)</dt>
+  <dd>VoIP carries calls over an internet connection instead of a traditional phone line. Platforms often treat VoIP numbers differently from mobile numbers during verification. See <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</dd>
+</dl>
+<p>For the bigger picture, start with my hub on <a href="/">phone verification privacy</a>. If a term is missing, suggest it through the <a href="/contact/">contact page</a>.</p>
+        </div>
+
+        <section class="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://reportfraud.ftc.gov/" rel="noopener">ReportFraud.ftc.gov</a>, Federal Trade Commission</li>
+            <li><a href="https://www.ic3.gov/" rel="noopener">Internet Crime Complaint Center</a>, FBI</li>
+            <li><a href="https://consumercomplaints.fcc.gov/hc/en-us" rel="noopener">Consumer Complaint Center</a>, Federal Communications Commission</li>
+            <li><a href="https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages" rel="noopener">How to Recognize and Report Spam Text Messages</a>, FTC</li>
+            <li><a href="https://www.att.com/support/article/wireless/000102016/" rel="noopener">Learn about Wireless Account Lock</a>, AT&amp;T</li>
+            <li><a href="https://www.att.com/support/article/wireless/KM1447526" rel="noopener">Get a PIN to transfer your wireless number</a>, AT&amp;T</li>
+            <li><a href="https://www.verizon.com/about/account-security/unauthorized-port-outs" rel="noopener">Unauthorized Port Outs</a>, Verizon</li>
+            <li><a href="https://www.verizon.com/about/account-security/sim-swapping" rel="noopener">SIM Swapping</a>, Verizon</li>
+            <li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B-4: Authentication and Authenticator Management</a>, NIST</li>
+            <li><a href="https://www.cisa.gov/MFA" rel="noopener">More than a Password</a>, CISA</li>
+            <li><a href="https://privacy.ca.gov/drop/" rel="noopener">Delete Request and Opt-out Platform (DROP)</a>, California Privacy Protection Agency</li>
+            <li><a href="https://support.google.com/websearch/answer/12719076?hl=en" rel="noopener">Results about you</a>, Google Search Help</li>
+            <li><a href="https://support.google.com/accounts/answer/1066447" rel="noopener">Get verification codes with Google Authenticator</a>, Google Account Help</li>
+            <li><a href="https://support.microsoft.com/en-us/account-billing/download-microsoft-authenticator-351498fc-850a-45da-b7b6-27e523b8702a" rel="noopener">Download Microsoft Authenticator</a>, Microsoft Support</li>
+            <li><a href="https://fidoalliance.org/passkeys/" rel="noopener">Passkeys</a>, FIDO Alliance</li>
+            <li><a href="https://support.apple.com/en-us/102195" rel="noopener">About the security of passkeys</a>, Apple Support</li>
+            <li><a href="https://www.cisa.gov/secure-our-world/use-strong-passwords" rel="noopener">Use Strong Passwords</a>, CISA</li>
+            <li><a href="https://support.google.com/accounts/answer/6208650" rel="noopener">Google Password Manager</a>, Google Account Help</li>
+            <li><a href="https://docs.fcc.gov/public/attachments/DOC-415059A1.pdf" rel="noopener">Call Branding Further Notice of Proposed Rulemaking (fact sheet and draft, October 2025)</a>, FCC</li>
+            <li><a href="https://docs.fcc.gov/public/attachments/DA-24-308A1.pdf" rel="noopener">Request for Comment on Location Tracking via Diameter and SS7 (DA 24-308)</a>, FCC</li>
+            <li><a href="https://www.reassigned.us/" rel="noopener">Reassigned Numbers Database</a>, Reassigned Numbers Database Administrator</li>
+          </ol>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand brand-footer"><img src="/img/favicon.svg" alt="" width="28" height="28"> Phone Privacy Lab</p>
+        <p class="muted small">Independent research on phone verification privacy by Daniel Moore.</p>
+      </div>
+      <nav aria-label="Topics">
+        <h2 class="footer-title">Topics</h2>
+        <ul>
+          <li><a href="/blog/topic/phone-number-risks/">Phone Number Risks</a></li>
+          <li><a href="/blog/topic/verification-privacy/">Verification Privacy</a></li>
+          <li><a href="/blog/topic/protection-guides/">Protection Guides</a></li>
+          <li><a href="/blog/topic/platform-deep-dives/">Platform Deep Dives</a></li>
+          <li><a href="/blog/topic/research-data/">Research &amp; Data</a></li>
+          <li><a href="/blog/topic/opinion/">Opinion &amp; Commentary</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Site">
+        <h2 class="footer-title">Site</h2>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/published/">Published</a></li>
+          <li><a href="/resources/">Resources</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Legal">
+        <h2 class="footer-title">Legal</h2>
+        <ul>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+          <li><a href="/disclaimer/">Disclaimer</a></li>
+          <li><a href="/rss.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p class="small muted">Content on Phone Privacy Lab is for information only and is not legal or security advice. The author also writes for SMSFAST. <a href="/disclaimer/">Read the disclaimer</a>.</p>
+      <p class="small muted">&copy; 2026 Daniel Moore</p>
+    </div>
+  </footer>
+</body>
+</html>

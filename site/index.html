@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Phone Verification Privacy: Where Your Number Ends Up</title>
-  <meta name="description" content="Daniel Moore explains phone verification privacy: why platforms ask for your number, where it ends up, and how to verify accounts safely.">
+  <title>Phone Verification Privacy Research by Daniel Moore</title>
+  <meta name="description" content="Daniel Moore is a privacy and SMS verification researcher. He tracks where your verified phone number ends up and how to verify accounts safely.">
   <link rel="canonical" href="https://phoneprivacylab.com/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Daniel Moore">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Phone Privacy Lab">
-  <meta property="og:title" content="Phone Verification Privacy: Where Your Number Ends Up">
-  <meta property="og:description" content="Daniel Moore explains phone verification privacy: why platforms ask for your number, where it ends up, and how to verify accounts safely.">
+  <meta property="og:title" content="Phone Verification Privacy Research by Daniel Moore">
+  <meta property="og:description" content="Daniel Moore is a privacy and SMS verification researcher. He tracks where your verified phone number ends up and how to verify accounts safely.">
   <meta property="og:url" content="https://phoneprivacylab.com/">
   <!-- TODO: заменить на PNG 1200x630 с фото автора и логотипом -->
   <meta property="og:image" content="https://phoneprivacylab.com/img/og-home.png">
@@ -78,8 +78,10 @@
         "@type": "WebPage",
         "@id": "https://phoneprivacylab.com/#webpage",
         "url": "https://phoneprivacylab.com/",
-        "name": "Phone Verification Privacy: Where Your Number Ends Up",
+        "name": "Phone Verification Privacy Research by Daniel Moore",
         "isPartOf": { "@id": "https://phoneprivacylab.com/#website" },
+        "mainEntity": { "@id": "https://phoneprivacylab.com/about/#daniel-moore" },
+        "primaryImageOfPage": "https://phoneprivacylab.com/img/daniel-moore-640.jpg",
         "about": { "@type": "Thing", "name": "Phone verification privacy" },
         "author": { "@id": "https://phoneprivacylab.com/about/#daniel-moore" },
         "dateModified": "2026-12-08"
@@ -91,7 +93,7 @@
           {
             "@type": "Question",
             "name": "Is it safe to give my phone number for verification?",
-            "acceptedAnswer": { "@type": "Answer", "text": "It is reasonable for trusted, high-value accounts and risky almost everywhere else. Each platform that stores your number adds one more place where it can leak, be sold, or be matched to your profile. Give your main number to your bank and primary email. Use a separate number for everything else." }
+            "acceptedAnswer": { "@type": "Answer", "text": "It is reasonable for trusted, high-value accounts and risky almost everywhere else. Each platform that stores your number is one more place where it can leak, be sold, or be matched. Give your main number to your bank and primary email. Use a separate number for everything else." }
           },
           {
             "@type": "Question",
@@ -161,30 +163,110 @@
   </header>
 
   <main id="main">
-    <!-- 2. Hero -->
-    <section class="hero">
+    <!-- 1. Author hero -->
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="eyebrow">Independent research by Phone Privacy Lab</p>
-          <h1>Phone Verification Privacy: Protect the Number Every Platform Asks For</h1>
-          <p class="lead">Phone verification privacy is your control over the phone number you hand to apps for SMS codes. That number links your accounts, recovers your logins, and often outlives the account itself. I research how platforms collect, store, and share it. Then I publish practical ways to verify accounts without exposing your main number.</p>
-
-          <div class="byline">
-            <img src="/img/daniel-moore-320.webp" alt="Daniel Moore" width="48" height="48">
-            <p>
-              By <a href="/about/" rel="author">Daniel Moore</a>, Privacy &amp; SMS Verification Researcher<br>
-              <span class="muted">Updated <time datetime="2026-12-08">December 8, 2026</time></span>
-            </p>
-          </div>
+          <p class="eyebrow">Privacy &amp; SMS Verification Researcher</p>
+          <h1 id="hero-title">I'm Daniel Moore. I Research Phone Verification Privacy.</h1>
+          <p class="lead">Almost every app wants your phone number for a code. I study what happens to that number after the code expires. Phone Privacy Lab is my independent research site.</p>
+          <p>I read platform help centers, privacy policies, and regulator rules. Then I turn them into plain guides you can act on. Every claim links to its primary source, and every table shows when I checked it.</p>
 
           <div class="cta-row">
-            <a class="button button-primary" href="/research/phone-verification-requirements/">Explore the Verification Database</a>
-            <a class="button button-secondary" href="/blog/phone-number-privacy/">Read the Phone Number Privacy Guide</a>
+            <a class="button button-primary" href="/about/">More about me</a>
+            <a class="button button-secondary" href="/research/">See my research</a>
           </div>
+
+          <ul class="fact-list" aria-label="Daniel Moore at a glance">
+            <li><strong>13 in-depth guides</strong>on phone number privacy, each with a Sources list</li>
+            <li><strong>17 platforms</strong>tracked in my phone verification requirements database</li>
+            <li><strong>6 published guides</strong>on signing up for services without your main number</li>
+            <li><strong>Primary sources</strong>NIST, FTC, FCC, FBI IC3, and official help centers</li>
+          </ul>
+          <p class="small muted">Updated <time datetime="2026-12-08">December 8, 2026</time></p>
         </div>
-        <figure class="hero-figure">
-          <img src="/img/hero-phone-verification-privacy.svg" alt="Phone verification privacy: a smartphone receives an SMS code while a shield keeps the main number hidden" width="480" height="420" fetchpriority="high">
+        <figure class="hero-portrait">
+          <picture>
+            <source srcset="/img/daniel-moore-640.webp" type="image/webp">
+            <img src="/img/daniel-moore-640.jpg" alt="Daniel Moore, privacy and SMS verification researcher" width="640" height="640" fetchpriority="high">
+          </picture>
+          <figcaption>Daniel Moore, founder of Phone Privacy Lab</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- 2. What I research -->
+    <section class="section section-alt" aria-labelledby="what-i-research">
+      <div class="container">
+        <div class="prose">
+          <h2 id="what-i-research">What I Research</h2>
+          <p>I focus on one identifier: your phone number. My work falls into six areas, and each one has its own section of the blog.</p>
+        </div>
+        <ul class="card-grid card-grid-3">
+          <li class="card">
+            <h3><a href="/blog/topic/phone-number-risks/">Phone Number Risks</a></h3>
+            <p>SIM swaps, data broker exposure, breaches, and recycled numbers. How a number leaks and what an attacker can do with it.</p>
+          </li>
+          <li class="card">
+            <h3><a href="/blog/topic/verification-privacy/">Verification Privacy</a></h3>
+            <p>Why platforms ask for your number, what they do with it, and which privacy-preserving options exist.</p>
+          </li>
+          <li class="card">
+            <h3><a href="/blog/topic/protection-guides/">Protection Guides</a></h3>
+            <p>Step-by-step fixes: carrier locks, data broker opt-outs, second numbers, and moving 2FA off SMS.</p>
+          </li>
+          <li class="card">
+            <h3><a href="/blog/topic/platform-deep-dives/">Platform Deep Dives</a></h3>
+            <p>How Google, Apple, Meta, Telegram, Signal, and others handle phone verification and number visibility.</p>
+          </li>
+          <li class="card">
+            <h3><a href="/blog/topic/research-data/">Research &amp; Data</a></h3>
+            <p>The verification requirements database and the regulator rules from the FCC, NIST, and the FTC.</p>
+          </li>
+          <li class="card">
+            <h3><a href="/blog/topic/opinion/">Opinion &amp; Commentary</a></h3>
+            <p>My take on SMS security news and the shift from SMS codes to passkeys.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. How I check -->
+    <section class="section" aria-labelledby="how-i-check">
+      <div class="container">
+        <div class="prose">
+          <h2 id="how-i-check">How I Check Every Claim</h2>
+          <p>I treat every fact as unconfirmed until a primary source backs it. Four rules shape every page on this site.</p>
+        </div>
+        <ol class="method-list">
+          <li><strong>Primary sources first</strong><p>I cite regulators, standards bodies, and the platform's own help center. Vendor blogs and forums are never the final source.</p></li>
+          <li><strong>Official pages, read in full</strong><p>Platform rules come from the official help page. If the page is unclear, the claim stays off the site.</p></li>
+          <li><strong>Dated checks</strong><p>Tables and guides show when I last checked them. When a platform changes its rules, I update the page.</p></li>
+          <li><strong>Open corrections</strong><p>Anyone can report an error through the <a href="/contact/">contact page</a>. Confirmed errors are fixed and the page date changes.</p></li>
+        </ol>
+        <p class="prose">The full process, including how I handle my work for a verification service, is in my <a href="/about/methodology/">research methodology</a>.</p>
+      </div>
+    </section>
+
+    <!-- 4. Published work -->
+    <section class="section section-alt" aria-labelledby="published-work">
+      <div class="container">
+        <div class="prose">
+          <h2 id="published-work">Where My Work Is Published</h2>
+          <p>Besides this site, I write practical verification guides for <a href="https://smsfast.com/blog/author/daniel-moore" rel="noopener">SMSFAST.com</a>. Each guide shows how to sign up for a service while keeping your main number private.</p>
+        </div>
+        <ul class="card-grid card-grid-3">
+          <li class="card"><h3><a href="https://smsfast.com/blog/guides/chatgpt-without-phone-number" rel="noopener">ChatGPT without a phone number</a></h3><p>Sign-up options for ChatGPT and when OpenAI still asks for a code.</p></li>
+          <li class="card"><h3><a href="https://smsfast.com/blog/guides/tiktok-without-phone-number" rel="noopener">TikTok without a phone number</a></h3><p>Email, Google, Apple, and Facebook sign-up, with their privacy limits.</p></li>
+          <li class="card"><h3><a href="https://smsfast.com/blog/guides/instagram-without-phone-number" rel="noopener">Instagram without a phone number</a></h3><p>Sign up with email, remove a saved number, and control who finds you.</p></li>
+          <li class="card"><h3><a href="https://smsfast.com/blog/guides/make-snapchat-without-phone-number" rel="noopener">Snapchat without a phone number</a></h3><p>Email-only sign-up and how to keep your real number off the account.</p></li>
+          <li class="card"><h3><a href="https://smsfast.com/blog/guides/yahoo-mail-without-phone-number" rel="noopener">Yahoo Mail without a phone number</a></h3><p>Two ways to open a Yahoo Mail account without sharing your personal phone.</p></li>
+          <li class="card"><h3><a href="https://smsfast.com/blog/guides/battle-net-phone-number-bypass" rel="noopener">Battle.net and phone numbers</a></h3><p>Which Blizzard games and features ask for a number, and what Blizzard accepts.</p></li>
+        </ul>
+        <div class="prose">
+          <p class="disclosure">Disclosure: SMSFAST is a phone verification service, and I write for it. My <a href="/about/methodology/">methodology</a> explains how I keep this research independent.</p>
+          <p class="link-row"><a href="/published/">All published work</a><a href="/about/">About Daniel</a><a href="/contact/">Media and collaboration</a></p>
+        </div>
       </div>
     </section>
 
@@ -303,22 +385,22 @@
                 <th scope="col">Platform</th>
                 <th scope="col">Phone required</th>
                 <th scope="col">When it is asked</th>
-                <th scope="col">Privacy note</th>
+                <th scope="col">Ways to limit exposure</th>
               </tr>
             </thead>
             <tbody>
-              <tr data-required="always"><th scope="row"><a href="https://www.whatsapp.com/usernames-faq/" rel="noopener">WhatsApp</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; your number is your login</td><td>Usernames, rolling out since mid-2026, can hide your number in new chats</td></tr>
-              <tr data-required="always"><th scope="row"><a href="https://telegram.org/faq" rel="noopener">Telegram</a></th><td><span class="tag tag-always">Always</span></td><td>At signup</td><td>Visible to contacts by default; can be set to Nobody</td></tr>
-              <tr data-required="always"><th scope="row"><a href="https://signal.org/blog/phone-number-privacy-usernames/" rel="noopener">Signal</a></th><td><span class="tag tag-always">Always</span></td><td>At signup</td><td>Hidden by default since 2024; usernames available</td></tr>
-              <tr data-required="sometimes"><th scope="row"><a href="https://support.apple.com/en-us/108647" rel="noopener">Apple Account</a></th><td><span class="tag tag-always">Usually</span></td><td>Most sign-up flows, and as a trusted number for two-factor authentication</td><td>Two-factor authentication needs at least one trusted number on file</td></tr>
-              <tr data-required="sometimes"><th scope="row"><a href="https://support.google.com/accounts/answer/114129?hl=en" rel="noopener">Google Account</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Risk checks before signup or sign-in, and account recovery</td><td>You choose who sees it in About me</td></tr>
-              <tr data-required="sometimes"><th scope="row"><a href="https://support.tiktok.com/en/getting-started/creating-an-account/creating-an-account" rel="noopener">TikTok</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Email or phone at signup, your choice</td><td>TikTok advises adding both for login and password recovery</td></tr>
-              <tr data-required="sometimes"><th scope="row"><a href="https://support.discord.com/hc/en-us/articles/6181726888215" rel="noopener">Discord</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Servers with the Highest verification level, and suspicious activity checks</td><td>Used for safety; finding friends by number is opt-in</td></tr>
+              <tr data-required="always"><th scope="row"><a href="https://www.whatsapp.com/usernames-faq/" rel="noopener">WhatsApp</a></th><td><span class="tag tag-always">Always</span></td><td>At registration; WhatsApp says you still need a number to register and use it</td><td>Usernames let you control who sees your number; with a username, your number is not shared with a business you contact first</td></tr>
+              <tr data-required="always"><th scope="row"><a href="https://telegram.org/faq" rel="noopener">Telegram</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; each phone number is a separate account</td><td>Visible only to your contacts by default; change it in Settings, Privacy and Security, Phone Number</td></tr>
+              <tr data-required="always"><th scope="row"><a href="https://signal.org/blog/phone-number-privacy-usernames/" rel="noopener">Signal</a></th><td><span class="tag tag-always">Always</span></td><td>At signup</td><td>Number no longer visible to everyone you chat with by default, per a February 2024 update; usernames start chats without sharing it</td></tr>
+              <tr data-required="sometimes"><th scope="row"><a href="https://support.apple.com/en-us/108647" rel="noopener">Apple Account</a></th><td><span class="tag tag-sometimes">Usually</span></td><td>Required on the web signup form; device setup and App Store flows may ask for it to verify identity and recover the account</td><td>Codes can go to <a href="https://support.apple.com/en-us/102660" rel="noopener">trusted devices</a>; optional <a href="https://support.apple.com/en-us/102637" rel="noopener">security keys</a> become the only way to sign in</td></tr>
+              <tr data-required="sometimes"><th scope="row"><a href="https://support.google.com/accounts/answer/114129?hl=en" rel="noopener">Google Account</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Before you create an account or sign in, when Google needs to confirm you are a real person</td><td>A <a href="https://support.google.com/accounts/answer/13548313?hl=en" rel="noopener">passkey</a> can replace your password and the 2-Step Verification step</td></tr>
+              <tr data-required="sometimes"><th scope="row"><a href="https://support.microsoft.com/en-us/account-billing/how-to-create-a-new-microsoft-account-a84675c3-3e9e-17cf-2911-3d56b15c0aaf" rel="noopener">Microsoft account</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Phone is one signup method; an email address works instead</td><td>Microsoft <a href="https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure" rel="noopener">recommends passkeys</a> and is phasing out SMS for personal accounts</td></tr>
+              <tr data-required="sometimes"><th scope="row"><a href="https://discord.com/safety/360043653152-four-steps-to-a-super-safe-server" rel="noopener">Discord</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Servers set to the Highest verification level require a verified phone number</td><td>The level is set per server; lower levels need only a verified email and time checks</td></tr>
             </tbody>
           </table>
         </div>
         <p class="visually-hidden" aria-live="polite" data-db-status></p>
-        <p>Two patterns stand out. Messaging apps tie the account to the number itself, so you cannot skip it at signup. Signal and Telegram let you hide it from other users, and WhatsApp usernames are rolling out. Google, TikTok, and Discord accept email first. They may still ask for a number during risk checks or later.</p>
+        <p>Two patterns stand out. Messaging apps tie the account to the number itself, so you cannot skip it at signup. Signal and Telegram let you hide it from other users, and WhatsApp is adding usernames. Google, Microsoft, and Discord accept email first. They may still ask for a number during risk checks or later.</p>
         <p><a class="button button-secondary" href="/research/phone-verification-requirements/">See all platforms in the database</a></p>
       </div>
     </section>
@@ -340,28 +422,8 @@
       </div>
     </section>
 
-    <!-- 9. Meet Daniel Moore -->
-    <section class="section" aria-labelledby="meet-daniel">
-      <div class="container author-block">
-        <img src="/img/daniel-moore-320.webp" alt="Portrait of Daniel Moore" width="160" height="160" loading="lazy">
-        <div class="prose">
-          <h2 id="meet-daniel">Meet Daniel Moore</h2>
-          <p>I am Daniel Moore, a privacy and SMS verification researcher and the founder of Phone Privacy Lab. I study how phone numbers are used, abused, and protected across digital platforms.</p>
-          <p>My practical guides on <a href="https://smsfast.com/blog/author/daniel-moore" rel="noopener">SMSFAST.com</a> cover verification on Yahoo Mail, Battle.net, ChatGPT, TikTok, Snapchat, and Instagram. Each guide focuses on approaches that keep your main number private.</p>
-          <p>Phone Privacy Lab is my independent research project. Here I test platform policies, document verification requirements, and cite primary sources such as NIST, the FTC, and the FCC.</p>
-          <p class="disclosure">Disclosure: I also write for SMSFAST, a phone verification service. Read how I keep this research independent in my <a href="/about/methodology/">methodology</a>.</p>
-          <p class="link-row">
-            <a href="/about/">About Daniel</a>
-            <a href="/published/">Published work</a>
-            <a href="/about/methodology/">Methodology</a>
-            <!-- TODO: добавить LinkedIn, X, YouTube, когда появятся профили -->
-          </p>
-        </div>
-      </div>
-    </section>
-
     <!-- 10. Latest -->
-    <section class="section section-alt" aria-labelledby="latest">
+    <section class="section" aria-labelledby="latest">
       <div class="container">
         <div class="prose">
           <h2 id="latest">Latest Research and Guides</h2>
@@ -404,13 +466,13 @@
     </section>
 
     <!-- 11. FAQ -->
-    <section class="section" aria-labelledby="faq">
+    <section class="section section-alt" aria-labelledby="faq">
       <div class="container prose">
         <h2 id="faq">Phone Verification Privacy FAQ</h2>
         <div class="faq">
           <details>
             <summary>Is it safe to give my phone number for verification?</summary>
-            <p>It is reasonable for trusted, high-value accounts and risky almost everywhere else. Each platform that stores your number adds one more place where it can leak, be sold, or be matched to your profile. Give your main number to your bank and primary email. Use a separate number for everything else.</p>
+            <p>It is reasonable for trusted, high-value accounts and risky almost everywhere else. Each platform that stores your number is one more place where it can leak, be sold, or be matched. Give your main number to your bank and primary email. Use a separate number for everything else.</p>
           </details>
           <details>
             <summary>Can I create an account without a phone number?</summary>
@@ -437,7 +499,7 @@
     </section>
 
     <!-- 12. Newsletter -->
-    <section class="section section-alt" aria-labelledby="newsletter">
+    <section class="section" aria-labelledby="newsletter">
       <div class="container newsletter">
         <div class="prose">
           <h2 id="newsletter">Get Phone Privacy Research by Email</h2>

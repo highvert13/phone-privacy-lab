@@ -12,3 +12,7 @@ if (document.querySelector("[data-db-filter]")) {
 if (document.querySelector("[data-ajax-form]")) {
   import("./forms.js").then((m) => m.initForms());
 }
+
+if (document.querySelector("[data-search]")) {
+  import("./search.js").then((m) => m.initSearch());
+}

@@ -166,3 +166,15 @@ tr[hidden] { display: none; }
 [data-theme="dark"] .form-status.is-error, [data-theme="dark"] .input-row input[aria-invalid="true"] { color: #fb923c; border-color: #fb923c; }
 
 .brand-footer { margin-bottom: var(--space-2); }
+
+/* Author-first hero and credibility blocks (homepage, about) */
+.hero-portrait { margin: 0; justify-self: center; max-width: 22rem; }
+.hero-portrait img { display: block; width: 100%; height: auto; border-radius: calc(var(--radius) * 2); border: 1px solid var(--color-border); }
+.hero-portrait figcaption { margin-top: var(--space-3); font-size: var(--fs-small); color: var(--color-muted); text-align: center; }
+.fact-list { list-style: none; padding: 0; margin: var(--space-6) 0 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+.fact-list li { border-left: 3px solid var(--color-accent); padding-left: var(--space-3); font-size: var(--fs-small); color: var(--color-muted); line-height: 1.4; }
+.fact-list strong { display: block; color: var(--color-text); font-size: 1.125rem; margin-bottom: var(--space-1); }
+.method-list { padding-left: 0; list-style: none; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.method-list li { border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-4) var(--space-5); background: var(--color-bg); }
+.method-list strong { display: block; margin-bottom: var(--space-2); }
+.method-list p { margin: 0; font-size: var(--fs-small); color: var(--color-muted); }
