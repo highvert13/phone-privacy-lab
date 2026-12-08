@@ -42,8 +42,12 @@
         "url": "https://phoneprivacylab.com/",
         "name": "Phone Privacy Lab",
         "inLanguage": "en",
-        "publisher": { "@id": "https://phoneprivacylab.com/#organization" },
-        "author": { "@id": "https://phoneprivacylab.com/about/#daniel-moore" }
+        "publisher": {
+          "@id": "https://phoneprivacylab.com/#organization"
+        },
+        "author": {
+          "@id": "https://phoneprivacylab.com/about/#daniel-moore"
+        }
       },
       {
         "@type": "Organization",
@@ -51,7 +55,9 @@
         "name": "Phone Privacy Lab",
         "url": "https://phoneprivacylab.com/",
         "logo": "https://phoneprivacylab.com/img/favicon.svg",
-        "founder": { "@id": "https://phoneprivacylab.com/about/#daniel-moore" }
+        "founder": {
+          "@id": "https://phoneprivacylab.com/about/#daniel-moore"
+        }
       },
       {
         "@type": "Person",
@@ -69,7 +75,11 @@
           "Virtual phone numbers",
           "Platform verification policies"
         ],
-        "affiliation": { "@type": "Organization", "name": "SMSFAST", "url": "https://smsfast.com/" },
+        "affiliation": {
+          "@type": "Organization",
+          "name": "SMSFAST",
+          "url": "https://smsfast.com/"
+        },
         "sameAs": [
           "https://smsfast.com/blog/author/daniel-moore"
         ]
@@ -79,12 +89,22 @@
         "@id": "https://phoneprivacylab.com/#webpage",
         "url": "https://phoneprivacylab.com/",
         "name": "Phone Verification Privacy Research by Daniel Moore",
-        "isPartOf": { "@id": "https://phoneprivacylab.com/#website" },
-        "mainEntity": { "@id": "https://phoneprivacylab.com/about/#daniel-moore" },
+        "isPartOf": {
+          "@id": "https://phoneprivacylab.com/#website"
+        },
+        "mainEntity": {
+          "@id": "https://phoneprivacylab.com/about/#daniel-moore"
+        },
         "primaryImageOfPage": "https://phoneprivacylab.com/img/daniel-moore-640.jpg",
-        "about": { "@type": "Thing", "name": "Phone verification privacy" },
-        "author": { "@id": "https://phoneprivacylab.com/about/#daniel-moore" },
-        "dateModified": "2026-12-08"
+        "about": {
+          "@type": "Thing",
+          "name": "Phone verification privacy"
+        },
+        "author": {
+          "@id": "https://phoneprivacylab.com/about/#daniel-moore"
+        },
+        "dateModified": "2026-12-08",
+        "description": "Hi, I'm Daniel Moore. I research phone verification privacy and explain, in plain words, where your number ends up and how to keep it private."
       },
       {
         "@type": "FAQPage",
@@ -93,32 +113,50 @@
           {
             "@type": "Question",
             "name": "Is it safe to give my phone number for verification?",
-            "acceptedAnswer": { "@type": "Answer", "text": "It is reasonable for trusted, high-value accounts and risky almost everywhere else. Each platform that stores your number is one more place where it can leak, be sold, or be matched. Give your main number to your bank and primary email. Use a separate number for everything else." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For trusted, important accounts, it's fine. Almost everywhere else, it's a risk. Every app that stores your number is one more place it can leak, be sold, or be matched. Give your main number to your bank and main email, and use a second number for the rest."
+            }
           },
           {
             "@type": "Question",
             "name": "Can I create an account without a phone number?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Often, yes. Many platforms accept an email address at signup and may ask for a phone number during risk checks. Messengers such as WhatsApp, Telegram, and Signal still require a number to register. The Phone Verification Requirements Database shows what each platform asks for." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often, yes. Lots of platforms let you sign up with email and only ask for a number during risk checks. Messengers like WhatsApp, Telegram, and Signal still need a number to register. My Phone Verification Requirements Database shows what each platform asks for."
+            }
           },
           {
             "@type": "Question",
             "name": "Do platforms share the number I verify with?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Some do, within the limits of their privacy policy. Numbers can reach processors, advertisers, or affiliated companies. In 2019 the FTC alleged that Facebook used numbers collected for security to target ads. Read the third-party sharing section of a policy before you verify." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some do, within what their privacy policy allows. Your number can end up with processors, advertisers, or sister companies. In 2019 the FTC alleged that Facebook used numbers collected for security to target ads. So check the third-party sharing section before you verify."
+            }
           },
           {
             "@type": "Question",
             "name": "What happens if my verification number gets recycled?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The next owner of the number can receive your verification and recovery codes. US rules let carriers reassign a disconnected number after at least 45 days. Update the number on every account before you cancel a line. Then move two-factor authentication to an app." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Whoever gets your old number next can receive your verification and recovery codes. US rules let carriers reassign a disconnected number after at least 45 days. So update your number on every account before you cancel a line. Then move two-factor authentication to an app."
+            }
           },
           {
             "@type": "Question",
             "name": "Is SMS two-factor authentication safe?",
-            "acceptedAnswer": { "@type": "Answer", "text": "SMS two-factor authentication is safer than a password alone but weaker than an app or a passkey. A SIM swap or a phishing page can capture the code. NIST labels codes sent by SMS or voice call as a restricted authenticator. Switch to stronger methods wherever a platform supports them." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It's safer than a password alone, but weaker than an app or a passkey. A SIM swap or a fake login page can grab the code. NIST labels codes sent by SMS or voice call as a restricted authenticator. So switch to something stronger wherever you can."
+            }
           },
           {
             "@type": "Question",
             "name": "Why does a platform reject my phone number?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Some platforms reject numbers they classify as VoIP or prepaid. Capital One and Login.gov, for example, do not accept VoIP numbers for codes. Lookup services can tell whether a number is mobile or VoIP. A number from a mobile carrier usually passes." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some platforms reject numbers they classify as VoIP or prepaid. For example, Capital One and Login.gov don't accept VoIP numbers for codes. Lookup services can tell whether a number is mobile or VoIP. A number from a regular mobile carrier usually works."
+            }
           }
         ]
       }
@@ -168,20 +206,20 @@
       <div class="container hero-grid">
         <div class="hero-text">
           <p class="eyebrow">Privacy &amp; SMS Verification Researcher</p>
-          <h1 id="hero-title">I'm Daniel Moore. I Research Phone Verification Privacy.</h1>
-          <p class="lead">Almost every app wants your phone number for a code. I study what happens to that number after the code expires. Phone Privacy Lab is my independent research site.</p>
-          <p>I read platform help centers, privacy policies, and regulator rules. Then I turn them into plain guides you can act on. Every claim links to its primary source, and every table shows when I checked it.</p>
+          <h1 id="hero-title">Hi! I'm Daniel Moore. Let's Talk Phone Verification Privacy.</h1>
+          <p class="lead">Every app seems to want your phone number for a quick code. I dig into what happens to that number after the code is gone. This site is where I share what I find.</p>
+          <p>I read the fine print so you don't have to: help centers, privacy policies, and regulator rules. Then I explain it in plain words, with steps you can take today. Every claim links to its source, and every table shows when I checked it.</p>
 
           <div class="cta-row">
-            <a class="button button-primary" href="/about/">More about me</a>
+            <a class="button button-primary" href="/about/">Get to know me</a>
             <a class="button button-secondary" href="/research/">See my research</a>
           </div>
 
           <ul class="fact-list" aria-label="Daniel Moore at a glance">
-            <li><strong>13 in-depth guides</strong>on phone number privacy, each with a Sources list</li>
-            <li><strong>17 platforms</strong>tracked in my phone verification requirements database</li>
-            <li><strong>6 published guides</strong>on signing up for services without your main number</li>
-            <li><strong>Primary sources</strong>NIST, FTC, FCC, FBI IC3, and official help centers</li>
+            <li><strong>13 in-depth guides</strong>on keeping your number private, each with its sources</li>
+            <li><strong>17 platforms</strong>in my database of who asks for your number and when</li>
+            <li><strong>6 published guides</strong>on signing up without giving away your main number</li>
+            <li><strong>Real sources only</strong>NIST, FTC, FCC, FBI IC3, and official help centers</li>
           </ul>
           <p class="small muted">Updated <time datetime="2026-12-08">December 8, 2026</time></p>
         </div>
@@ -199,33 +237,33 @@
     <section class="section section-alt" aria-labelledby="what-i-research">
       <div class="container">
         <div class="prose">
-          <h2 id="what-i-research">What I Research</h2>
-          <p>I focus on one identifier: your phone number. My work falls into six areas, and each one has its own section of the blog.</p>
+          <h2 id="what-i-research">What I Write About</h2>
+          <p>It all comes back to one thing: your phone number. Here are the six areas I cover, and each one has its own corner of the blog.</p>
         </div>
         <ul class="card-grid card-grid-3">
           <li class="card">
             <h3><a href="/blog/topic/phone-number-risks/">Phone Number Risks</a></h3>
-            <p>SIM swaps, data broker exposure, breaches, and recycled numbers. How a number leaks and what an attacker can do with it.</p>
+            <p>SIM swaps, data brokers, breaches, and recycled numbers. How your number leaks, and what someone can do with it.</p>
           </li>
           <li class="card">
             <h3><a href="/blog/topic/verification-privacy/">Verification Privacy</a></h3>
-            <p>Why platforms ask for your number, what they do with it, and which privacy-preserving options exist.</p>
+            <p>Why apps ask for your number, what they do with it, and how you can share less.</p>
           </li>
           <li class="card">
             <h3><a href="/blog/topic/protection-guides/">Protection Guides</a></h3>
-            <p>Step-by-step fixes: carrier locks, data broker opt-outs, second numbers, and moving 2FA off SMS.</p>
+            <p>Simple step-by-step fixes: carrier locks, data broker opt-outs, second numbers, and moving 2FA off SMS.</p>
           </li>
           <li class="card">
             <h3><a href="/blog/topic/platform-deep-dives/">Platform Deep Dives</a></h3>
-            <p>How Google, Apple, Meta, Telegram, Signal, and others handle phone verification and number visibility.</p>
+            <p>How Google, Apple, Meta, Telegram, Signal, and others handle your number, and who gets to see it.</p>
           </li>
           <li class="card">
             <h3><a href="/blog/topic/research-data/">Research &amp; Data</a></h3>
-            <p>The verification requirements database and the regulator rules from the FCC, NIST, and the FTC.</p>
+            <p>My database of who asks for your number, plus the rules from the FCC, NIST, and the FTC.</p>
           </li>
           <li class="card">
             <h3><a href="/blog/topic/opinion/">Opinion &amp; Commentary</a></h3>
-            <p>My take on SMS security news and the shift from SMS codes to passkeys.</p>
+            <p>My honest take on SMS security news and the move from SMS codes to passkeys.</p>
           </li>
         </ul>
       </div>
@@ -235,16 +273,16 @@
     <section class="section" aria-labelledby="how-i-check">
       <div class="container">
         <div class="prose">
-          <h2 id="how-i-check">How I Check Every Claim</h2>
-          <p>I treat every fact as unconfirmed until a primary source backs it. Four rules shape every page on this site.</p>
+          <h2 id="how-i-check">How I Make Sure It's True</h2>
+          <p>I don't trust a fact until I can show you where it came from. Here are the four rules I stick to on every page.</p>
         </div>
         <ol class="method-list">
-          <li><strong>Primary sources first</strong><p>I cite regulators, standards bodies, and the platform's own help center. Vendor blogs and forums are never the final source.</p></li>
-          <li><strong>Official pages, read in full</strong><p>Platform rules come from the official help page. If the page is unclear, the claim stays off the site.</p></li>
-          <li><strong>Dated checks</strong><p>Tables and guides show when I last checked them. When a platform changes its rules, I update the page.</p></li>
-          <li><strong>Open corrections</strong><p>Anyone can report an error through the <a href="/contact/">contact page</a>. Confirmed errors are fixed and the page date changes.</p></li>
+          <li><strong>I go to the source</strong><p>I quote regulators, standards bodies, and the platform's own help pages. Vendor blogs and forums never get the last word.</p></li>
+          <li><strong>I read the official page</strong><p>Platform rules come straight from the platform's help page. If that page is vague, I leave the claim out.</p></li>
+          <li><strong>I date everything</strong><p>Every table and guide shows when I last checked it. When a platform changes its rules, I update the page.</p></li>
+          <li><strong>I fix mistakes in the open</strong><p>Spot an error? Tell me on the <a href="/contact/">contact page</a>. Once I confirm it, I fix it and update the page date.</p></li>
         </ol>
-        <p class="prose">The full process, including how I handle my work for a verification service, is in my <a href="/about/methodology/">research methodology</a>.</p>
+        <p class="prose">Curious about the details, including how I handle my work for a verification service? It's all in my <a href="/about/methodology/">research methodology</a>.</p>
       </div>
     </section>
 
@@ -252,8 +290,8 @@
     <section class="section section-alt" aria-labelledby="published-work">
       <div class="container">
         <div class="prose">
-          <h2 id="published-work">Where My Work Is Published</h2>
-          <p>Besides this site, I write practical verification guides for <a href="https://smsfast.com/blog/author/daniel-moore" rel="noopener">SMSFAST.com</a>. Each guide shows how to sign up for a service while keeping your main number private.</p>
+          <h2 id="published-work">Where Else You Can Read Me</h2>
+          <p>Besides this site, I write hands-on guides for <a href="https://smsfast.com/blog/author/daniel-moore" rel="noopener">SMSFAST.com</a>. Each one shows you how to sign up for a service and keep your main number private.</p>
         </div>
         <ul class="card-grid card-grid-3">
           <li class="card"><h3><a href="https://smsfast.com/blog/guides/chatgpt-without-phone-number" rel="noopener">ChatGPT without a phone number</a></h3><p>Sign-up options for ChatGPT and when OpenAI still asks for a code.</p></li>
@@ -264,7 +302,7 @@
           <li class="card"><h3><a href="https://smsfast.com/blog/guides/battle-net-phone-number-bypass" rel="noopener">Battle.net and phone numbers</a></h3><p>Which Blizzard games and features ask for a number, and what Blizzard accepts.</p></li>
         </ul>
         <div class="prose">
-          <p class="disclosure">Disclosure: SMSFAST is a phone verification service, and I write for it. My <a href="/about/methodology/">methodology</a> explains how I keep this research independent.</p>
+          <p class="disclosure">Full disclosure: SMSFAST is a phone verification service, and I write for it. My <a href="/about/methodology/">methodology</a> explains how I keep this site independent.</p>
           <p class="link-row"><a href="/published/">All published work</a><a href="/about/">About Daniel</a><a href="/contact/">Media and collaboration</a></p>
         </div>
       </div>
@@ -274,26 +312,26 @@
     <section class="section" aria-labelledby="what-is">
       <div class="container prose">
         <h2 id="what-is">What Is Phone Verification Privacy?</h2>
-        <p>Phone verification privacy means limiting who can see, store, and reuse the number you give for SMS verification. It covers the code you receive and the number itself after the code expires.</p>
-        <p>A phone number is not a one-time password. It is a long-lived identifier tied to your SIM, your carrier account, and often your legal name. Platforms keep it after verification and use it to recognize you across sessions and devices.</p>
-        <p>That makes the verification number a key to three things: account recovery, two-factor authentication, and cross-service matching. Anyone who controls or learns the number gains a path into all three. For the wider picture beyond verification, read my <a href="/blog/phone-number-privacy/">phone number privacy guide</a>.</p>
+        <p>Phone verification privacy is about staying in control of the number you type in for those SMS codes. It covers the code itself, and who keeps your number after the code expires.</p>
+        <p>Here's the thing: your phone number isn't a one-time password. It sticks around for years and is tied to your SIM, your carrier account, and often your real name. Apps keep it after you verify and use it to recognize you across devices.</p>
+        <p>So that number becomes a key to three doors: account recovery, two-factor authentication, and matching you across services. Two-factor authentication is that extra login step after your password. Anyone who controls or learns your number gets a shot at all three. For the bigger picture, read my <a href="/blog/phone-number-privacy/">phone number privacy guide</a>.</p>
       </div>
     </section>
 
     <!-- 4. Why platforms ask -->
     <section class="section section-alt" aria-labelledby="why-ask">
       <div class="container prose">
-        <h2 id="why-ask">Why Platforms Ask for Your Phone Number</h2>
-        <p>Platforms ask for a phone number because it is costly to fake at scale and easy to reach. Five reasons cover almost every request.</p>
+        <h2 id="why-ask">Why Do Platforms Ask for Your Phone Number?</h2>
+        <p>Short answer: a real phone number is hard to fake in bulk and easy to reach. Almost every request comes down to one of five reasons.</p>
         <ul class="reason-list">
-          <li><strong>Spam and bot control.</strong> A real mobile number costs money, so requiring one raises the cost of fake accounts. <a href="https://research.google/pubs/dialing-back-abuse-on-phone-verified-accounts/" rel="noopener">Google researchers found</a> that abusers try to dodge this with cheap VoIP numbers.</li>
-          <li><strong>Account recovery.</strong> A number gives the platform a second channel when you lose your password.</li>
-          <li><strong>Two-factor authentication.</strong> SMS codes add a second factor on top of your password.</li>
-          <li><strong>Contact discovery.</strong> Messengers such as WhatsApp and Telegram use your number to match you with people in your address book.</li>
-          <li><strong>Advertising and data matching.</strong> A number can link your profile to data collected from other sources.</li>
+          <li><strong>Stopping spam and bots.</strong> A real mobile number costs money, so fake accounts get pricier. <a href="https://research.google/pubs/dialing-back-abuse-on-phone-verified-accounts/" rel="noopener">Google researchers found</a> that abusers try to dodge this with cheap VoIP numbers, the kind that run over the internet.</li>
+          <li><strong>Getting you back in.</strong> If you lose your password, your number gives the app a second way to reach you.</li>
+          <li><strong>Two-factor authentication.</strong> That SMS code is a second lock on top of your password.</li>
+          <li><strong>Finding your friends.</strong> Messengers like WhatsApp and Telegram use your number to match you with people in your contacts.</li>
+          <li><strong>Ads and data matching.</strong> Your number can link your profile to data collected somewhere else.</li>
         </ul>
-        <p>The first three reasons protect you as much as the platform. The last two mostly serve the platform.</p>
-        <p>The last reason is documented, not hypothetical. In 2019 the <a href="https://www.ftc.gov/news-events/news/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions-facebook" rel="noopener">FTC alleged</a> that Facebook used phone numbers collected for two-factor authentication for advertising. The settlement order bars Facebook from using security numbers for advertising. Read the full breakdown in <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</p>
+        <p>The first three help you as much as the app. The last two mostly help the app.</p>
+        <p>And that last one isn't just theory. In 2019 the <a href="https://www.ftc.gov/news-events/news/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions-facebook" rel="noopener">FTC alleged</a> that Facebook used phone numbers collected for two-factor authentication for advertising. The settlement order bars Facebook from using security numbers for advertising. I break it all down in <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</p>
       </div>
     </section>
 
@@ -301,33 +339,33 @@
     <section class="section" aria-labelledby="after-verify">
       <div class="container">
         <div class="prose">
-          <h2 id="after-verify">What Happens to Your Number After You Verify</h2>
-          <p>After verification, your number stays in the platform's database long after the code expires. From there it can travel in four ways.</p>
+          <h2 id="after-verify">What Happens to Your Number After You Verify?</h2>
+          <p>Your number doesn't disappear when the code does. It stays in the app's database, and from there it can travel in four ways.</p>
         </div>
         <ul class="card-grid card-grid-4">
           <li class="card">
             <h3>Shared with partners</h3>
-            <p>Privacy policies often allow sharing with processors, advertisers, or affiliates. Read the third-party section before you type your number.</p>
+            <p>Many privacy policies allow sharing with processors, advertisers, or sister companies. Take a quick look at the third-party section before you type your number.</p>
             <a class="card-link" href="/blog/how-your-phone-number-gets-exposed/">How your number gets exposed</a>
           </li>
           <li class="card">
             <h3>Sold by data brokers</h3>
-            <p>People-search sites match numbers to names, addresses, and relatives. One lookup can turn a number into a home address.</p>
+            <p>People-search sites match numbers to names, addresses, and relatives. One lookup can turn your number into your home address.</p>
             <a class="card-link" href="/blog/remove-phone-number-from-data-brokers/">Remove your number from data brokers</a>
           </li>
           <li class="card">
             <h3>Leaked in breaches</h3>
-            <p>Breached databases often store phone numbers next to emails and passwords. Leaked numbers then feed smishing and SIM swap attempts.</p>
+            <p>Hacked databases often hold phone numbers right next to emails and passwords. Leaked numbers then fuel scam texts and SIM swap attempts.</p>
             <a class="card-link" href="/blog/phone-number-dark-web/">Check if your number is on the dark web</a>
           </li>
           <li class="card">
-            <h3>Reassigned to a stranger</h3>
-            <p>US rules let carriers reassign a disconnected number after 45 days. A <a href="https://recyclednumbers.cs.princeton.edu/" rel="noopener">2021 Princeton study</a> found recycled numbers still receiving other people's login codes.</p>
+            <h3>Given to a stranger</h3>
+            <p>US rules let carriers give a disconnected number to someone new after 45 days. A <a href="https://recyclednumbers.cs.princeton.edu/" rel="noopener">2021 Princeton study</a> found recycled numbers still getting other people's login codes.</p>
             <a class="card-link" href="/blog/recycled-phone-numbers/">Recycled numbers and account takeover</a>
           </li>
         </ul>
         <div class="prose">
-          <p>The longer a number stays on file, the more of these paths it travels. A number you have used for years sits in every database you ever gave it to. Start by listing where your main number is registered. My guide on <a href="/blog/find-accounts-linked-to-phone-number/">finding accounts linked to your phone number</a> walks through that audit step by step.</p>
+          <p>The longer your number sits on file, the more of these paths it can take. If you've had it for years, it's in every database you ever gave it to. A good first step is listing where it's registered. My guide to <a href="/blog/find-accounts-linked-to-phone-number/">finding accounts linked to your phone number</a> walks you through it.</p>
         </div>
       </div>
     </section>
@@ -336,10 +374,11 @@
     <section class="section section-alt" aria-labelledby="sms-secure">
       <div class="container prose">
         <h2 id="sms-secure">Is SMS Verification Secure?</h2>
-        <p>SMS verification beats having no second factor, but it is the weakest common option. The code travels over the phone network and depends on your carrier account.</p>
-        <p>The main risk is SIM swapping. According to the <a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">FBI</a>, attackers trick or bribe carrier employees to move your number to a SIM they control. From that moment, every SMS code goes to them.</p>
-        <p>Watch for three warning signs of a SIM swap. Your phone suddenly shows no service where coverage is normally fine. You get an unexpected text about a SIM change or port request. Or you receive login alerts you did not trigger. Call your carrier from another phone right away if any of these happen.</p>
-        <p>Standards bodies treat this risk as real. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B-4</a>, finalized in July 2025, labels codes sent by SMS or voice call as restricted. In November 2023 the FCC <a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">adopted rules</a> against SIM swap and port-out fraud. Carriers must verify customers before moving a number, with compliance scheduled for December 2026.</p>
+        <p>It's better than nothing, but it's the weakest of the common options. The code travels over the phone network, so it's only as safe as your carrier account.</p>
+        <p>The big risk is a SIM swap. That's when someone gets your number moved to a SIM card they control. According to the <a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">FBI</a>, attackers trick or bribe carrier employees to do it. From then on, every SMS code goes to them.</p>
+        <p>Watch for three warning signs. Your phone suddenly loses service where it usually works fine. You get a surprise text about a SIM change or port request. Or you see login alerts you didn't trigger.</p>
+        <p>If any of that happens, call your carrier from another phone right away. The experts take this risk seriously too. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B-4</a>, finalized in July 2025, labels codes sent by SMS or voice call as restricted.</p>
+        <p>In November 2023 the FCC <a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">adopted rules</a> against SIM swap and port-out fraud. Port-out fraud means moving your number to another carrier without your OK. Carriers must verify customers before moving a number, with compliance scheduled for December 2026.</p>
 
         <div class="table-wrap">
           <table>
@@ -360,16 +399,16 @@
           </table>
         </div>
 
-        <p>Per NIST, codes you type by hand, from SMS or an app, are not phishing-resistant. Passkeys are, according to the <a href="https://fidoalliance.org/passkeys/" rel="noopener">FIDO Alliance</a>.</p>
-        <p>Two guides go deeper: the <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a> and the comparison of <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA, authenticator apps, and passkeys</a>.</p>
+        <p>Per NIST, codes you type by hand, from SMS or an app, aren't phishing-resistant. Passkeys are, according to the <a href="https://fidoalliance.org/passkeys/" rel="noopener">FIDO Alliance</a>. A passkey lets you sign in with your device instead of typing a code.</p>
+        <p>Want to go deeper? Read my <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a> and my comparison of <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA, authenticator apps, and passkeys</a>.</p>
       </div>
     </section>
 
     <!-- 7. Which platforms require verification -->
     <section class="section" aria-labelledby="platforms">
       <div class="container prose">
-        <h2 id="platforms">Which Platforms Require Phone Verification</h2>
-        <p>Most large platforms ask for a phone number at some point, but not always at signup. The table shows seven platforms from the Phone Verification Requirements Database, checked against each platform's help center.</p>
+        <h2 id="platforms">Which Platforms Require Phone Verification?</h2>
+        <p>Most big platforms ask for your number at some point, just not always at sign-up. Here are seven from my Phone Verification Requirements Database, each checked against the platform's own help center.</p>
 
         <div class="db-filter" data-db-filter role="group" aria-label="Filter platforms by phone requirement">
           <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -400,8 +439,8 @@
           </table>
         </div>
         <p class="visually-hidden" aria-live="polite" data-db-status></p>
-        <p>Two patterns stand out. Messaging apps tie the account to the number itself, so you cannot skip it at signup. Signal and Telegram let you hide it from other users, and WhatsApp is adding usernames. Google, Microsoft, and Discord accept email first. They may still ask for a number during risk checks or later.</p>
-        <p><a class="button button-secondary" href="/research/phone-verification-requirements/">See all platforms in the database</a></p>
+        <p>Notice two patterns. Messaging apps use your number as your account, so you can't skip it at sign-up. Signal and Telegram let you hide it from other people, and WhatsApp is adding usernames. Google, Microsoft, and Discord let you start with email, but they may still ask for a number later.</p>
+        <p><a class="button button-secondary" href="/research/phone-verification-requirements/">See all 17 platforms in the database</a></p>
       </div>
     </section>
 
@@ -409,16 +448,16 @@
     <section class="section section-alt" aria-labelledby="verify-safely">
       <div class="container prose">
         <h2 id="verify-safely">How to Verify Accounts Without Exposing Your Main Number</h2>
-        <p>You can verify accounts without exposing your main number if you split numbers by risk. These six steps cut most of the exposure described above.</p>
+        <p>The trick is simple: split your numbers by risk. These six steps take care of most of the exposure above.</p>
         <ol class="steps">
-          <li><strong>Reserve your main number for high-trust accounts.</strong> Use it only for your bank, primary email, carrier, and government services.</li>
-          <li><strong>Use a separate number for sign-ups.</strong> Marketplaces, free trials, dating apps, and newsletters get a second number. Read <a href="/blog/second-number-for-sign-ups/">when a second number makes sense</a>.</li>
-          <li><strong>Check the number type before you rely on it.</strong> Some banks and apps reject VoIP numbers. Learn <a href="/blog/voip-vs-non-voip-numbers/">how VoIP and mobile numbers differ</a>.</li>
-          <li><strong>Avoid public SMS inboxes for lasting accounts.</strong> Codes on public sites are visible to anyone, so anyone can recover that account later. See the <a href="/blog/public-sms-inbox-risks/">public SMS inbox risks</a>.</li>
-          <li><strong>Move two-factor authentication off SMS.</strong> Switch to an authenticator app or a passkey wherever the platform allows it.</li>
-          <li><strong>Lock your number at the carrier.</strong> Turn on number lock, port-out protection, or a transfer PIN in your carrier account.</li>
+          <li><strong>Save your main number for the accounts that really matter.</strong> Think your bank, main email, carrier, and government services.</li>
+          <li><strong>Use a second number for sign-ups.</strong> Marketplaces, free trials, dating apps, and newsletters can all get a second number. Here's <a href="/blog/second-number-for-sign-ups/">when a second number makes sense</a>.</li>
+          <li><strong>Check the number type before you count on it.</strong> Some banks and apps reject VoIP numbers. Learn <a href="/blog/voip-vs-non-voip-numbers/">how VoIP and mobile numbers differ</a>.</li>
+          <li><strong>Skip public SMS inboxes for accounts you want to keep.</strong> Codes on public sites are visible to anyone, so anyone could take over that account later. Read about <a href="/blog/public-sms-inbox-risks/">public SMS inbox risks</a>.</li>
+          <li><strong>Move two-factor authentication off SMS.</strong> Switch to an authenticator app or a passkey wherever the app allows it.</li>
+          <li><strong>Lock your number at your carrier.</strong> Turn on number lock, port-out protection, or a transfer PIN in your carrier account.</li>
         </ol>
-        <p>The split matters most when a number leaves your control. If a sign-up number gets spammed, leaked, or recycled, your bank and email stay untouched. Treat a sign-up number as disposable for low-value accounts. Keep any number used for account recovery under your control for as long as the account exists.</p>
+        <p>This split pays off when a number slips out of your hands. If a sign-up number gets spammed, leaked, or recycled, your bank and email stay safe. Treat a sign-up number as disposable for low-value accounts. But keep any number you use for account recovery for as long as the account exists.</p>
       </div>
     </section>
 
@@ -426,42 +465,42 @@
     <section class="section" aria-labelledby="latest">
       <div class="container">
         <div class="prose">
-          <h2 id="latest">Latest Research and Guides</h2>
-          <p>Start with the database, then pick the risk that matters most to you.</p>
+          <h2 id="latest">Where to Start Reading</h2>
+          <p>New here? Start with the database, then pick the risk that worries you most.</p>
         </div>
         <ul class="card-grid card-grid-3">
           <li class="card">
             <p class="card-topic">Research &amp; Data</p>
             <h3><a href="/research/phone-verification-requirements/">Phone Verification Requirements Database</a></h3>
-            <p>Which platforms require a phone number, when they ask, and what alternatives exist.</p>
+            <p>Which platforms want your number, when they ask, and what you can use instead.</p>
           </li>
           <li class="card">
             <p class="card-topic">Protection Guides</p>
             <h3><a href="/blog/phone-number-privacy/">The Complete Guide to Phone Number Privacy</a></h3>
-            <p>Every way your number gets exposed and the order to fix them in.</p>
+            <p>Every way your number gets out, and the order to fix things in.</p>
           </li>
           <li class="card">
             <p class="card-topic">Phone Number Risks</p>
             <h3><a href="/blog/sim-swap-protection/">SIM Swap and Port-Out Fraud: Prevention Playbook</a></h3>
-            <p>How SIM swaps work, the warning signs, and the carrier settings that block them.</p>
+            <p>How SIM swaps work, the warning signs, and the carrier settings that stop them.</p>
           </li>
           <li class="card">
             <p class="card-topic">Verification Privacy</p>
             <h3><a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs Authenticator Apps vs Passkeys</a></h3>
-            <p>Which second factor to use, and how to switch without locking yourself out.</p>
+            <p>Which extra login step to use, and how to switch without locking yourself out.</p>
           </li>
           <li class="card">
             <p class="card-topic">Verification Privacy</p>
             <h3><a href="/blog/voip-vs-non-voip-numbers/">VoIP vs Non-VoIP Numbers</a></h3>
-            <p>Why platforms reject some numbers and how carrier lookups classify them.</p>
+            <p>Why some apps reject certain numbers, and how carrier lookups sort them.</p>
           </li>
           <li class="card">
             <p class="card-topic">Phone Number Risks</p>
             <h3><a href="/blog/recycled-phone-numbers/">Recycled Phone Numbers and Account Takeover</a></h3>
-            <p>What happens to your accounts when a carrier gives your old number to someone else.</p>
+            <p>What happens to your accounts when your old number goes to someone else.</p>
           </li>
         </ul>
-        <p class="center"><a class="button button-secondary" href="/blog/">All articles</a></p>
+        <p class="center"><a class="button button-secondary" href="/blog/">See all articles</a></p>
       </div>
     </section>
 
@@ -472,27 +511,27 @@
         <div class="faq">
           <details>
             <summary>Is it safe to give my phone number for verification?</summary>
-            <p>It is reasonable for trusted, high-value accounts and risky almost everywhere else. Each platform that stores your number is one more place where it can leak, be sold, or be matched. Give your main number to your bank and primary email. Use a separate number for everything else.</p>
+            <p>For trusted, important accounts, it's fine. Almost everywhere else, it's a risk. Every app that stores your number is one more place it can leak, be sold, or be matched. Give your main number to your bank and main email, and use a second number for the rest.</p>
           </details>
           <details>
             <summary>Can I create an account without a phone number?</summary>
-            <p>Often, yes. Many platforms accept an email address at signup and may ask for a phone number during risk checks. Messengers such as WhatsApp, Telegram, and Signal still require a number to register. The <a href="/research/phone-verification-requirements/">Phone Verification Requirements Database</a> shows what each platform asks for.</p>
+            <p>Often, yes. Lots of platforms let you sign up with email and only ask for a number during risk checks. Messengers like WhatsApp, Telegram, and Signal still need a number to register. My <a href="/research/phone-verification-requirements/">Phone Verification Requirements Database</a> shows what each platform asks for.</p>
           </details>
           <details>
             <summary>Do platforms share the number I verify with?</summary>
-            <p>Some do, within the limits of their privacy policy. Numbers can reach processors, advertisers, or affiliated companies. In 2019 the FTC alleged that Facebook used numbers collected for security to target ads. Read the third-party sharing section of a policy before you verify.</p>
+            <p>Some do, within what their privacy policy allows. Your number can end up with processors, advertisers, or sister companies. In 2019 the FTC alleged that Facebook used numbers collected for security to target ads. So check the third-party sharing section before you verify.</p>
           </details>
           <details>
             <summary>What happens if my verification number gets recycled?</summary>
-            <p>The next owner of the number can receive your verification and recovery codes. US rules let carriers reassign a disconnected number after at least 45 days. Update the number on every account before you cancel a line. Then move two-factor authentication to an app.</p>
+            <p>Whoever gets your old number next can receive your verification and recovery codes. US rules let carriers reassign a disconnected number after at least 45 days. So update your number on every account before you cancel a line. Then move two-factor authentication to an app.</p>
           </details>
           <details>
             <summary>Is SMS two-factor authentication safe?</summary>
-            <p>SMS two-factor authentication is safer than a password alone but weaker than an app or a passkey. A SIM swap or a phishing page can capture the code. NIST labels codes sent by SMS or voice call as a restricted authenticator. Switch to stronger methods wherever a platform supports them.</p>
+            <p>It's safer than a password alone, but weaker than an app or a passkey. A SIM swap or a fake login page can grab the code. NIST labels codes sent by SMS or voice call as a restricted authenticator. So switch to something stronger wherever you can.</p>
           </details>
           <details>
             <summary>Why does a platform reject my phone number?</summary>
-            <p>Some platforms reject numbers they classify as VoIP or prepaid. Capital One and Login.gov, for example, do not accept VoIP numbers for codes. Lookup services can tell whether a number is mobile or VoIP. A number from a mobile carrier usually passes.</p>
+            <p>Some platforms reject numbers they classify as VoIP or prepaid. For example, Capital One and Login.gov don't accept VoIP numbers for codes. Lookup services can tell whether a number is mobile or VoIP. A number from a regular mobile carrier usually works.</p>
           </details>
         </div>
       </div>
@@ -502,17 +541,17 @@
     <section class="section" aria-labelledby="newsletter">
       <div class="container newsletter">
         <div class="prose">
-          <h2 id="newsletter">Get Phone Privacy Research by Email</h2>
-          <p>New research and platform policy changes, sent by email. Only your email address is needed, and you can unsubscribe in one click.</p>
+          <h2 id="newsletter">Want New Research in Your Inbox?</h2>
+          <p>I'll email you when I publish new research or a platform changes its rules. All I need is your email address, and you can unsubscribe in one click.</p>
         </div>
         <!-- TODO: action заменить на endpoint сервиса рассылки (Buttondown или ConvertKit) -->
-        <form class="newsletter-form" action="/api/subscribe/" method="post" data-ajax-form data-success="Thanks. Check your inbox to confirm the subscription." novalidate>
+        <form class="newsletter-form" action="/api/subscribe/" method="post" data-ajax-form data-success="Thanks. Check your inbox to confirm your subscription." novalidate>
           <label for="nl-email">Email address</label>
           <div class="input-row">
             <input id="nl-email" name="email" type="email" autocomplete="email" required aria-describedby="nl-help nl-status">
             <button class="button button-primary" type="submit">Subscribe</button>
           </div>
-          <p id="nl-help" class="muted small">We never ask for your phone number. See the <a href="/privacy-policy/">privacy policy</a>.</p>
+          <p id="nl-help" class="muted small">I'll never ask for your phone number. See the <a href="/privacy-policy/">privacy policy</a>.</p>
           <p id="nl-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>

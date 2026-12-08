@@ -41,7 +41,7 @@
     {
       "@type": "BlogPosting",
       "@id": "https://phoneprivacylab.com/blog/how-your-phone-number-gets-exposed/#article",
-      "headline": "How Your Phone Number Gets Exposed",
+      "headline": "How Your Phone Number Gets Exposed (and How to Stop It)",
       "description": "How your phone number gets exposed: sign-ups, contact uploads, data brokers, breaches, caller ID, app SDKs, and recycled numbers, with fixes for each.",
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
@@ -114,7 +114,7 @@
           "name": "How did a stranger get my phone number?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The most likely routes are people-search sites, a data breach, or a contact list someone uploaded to an app. People-search sites let anyone search by name, phone number, or address. Breach datasets like the 2021 Facebook scrape held over 500 million phone numbers. You usually cannot prove which path was used."
+            "text": "It most likely came from a people-search site, a data breach, or a contact list someone uploaded to an app. People-search sites let anyone search by name, phone number, or address. Breach datasets like the 2021 Facebook scrape held over 500 million phone numbers. Sadly, you usually can't prove which path was used."
           }
         },
         {
@@ -122,7 +122,7 @@
           "name": "Can I stop other people from uploading my number?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, you cannot control what sits in other people's address books. WhatsApp's privacy policy says users upload the phone numbers in their address book on a regular basis. That includes contacts who do not use the service. You can only limit what your own profile shows to people who have your number."
+            "text": "No, you can't control what's in other people's address books. WhatsApp's privacy policy says users upload the phone numbers in their address book on a regular basis. That includes contacts who don't use the service. What you can do is limit what your own profile shows to people who have your number."
           }
         },
         {
@@ -130,7 +130,7 @@
           "name": "Does blocking caller ID hide my number completely?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Dialing *67 asks your carrier to withhold your number on that call under FCC rule 47 CFR 64.1601. The rule has exceptions, including 911 calls and called parties that subscribe to ANI-based services. Treat *67 as a courtesy filter, not as anonymity."
+            "text": "No. Dialing *67 asks your carrier to withhold your number on that call under FCC rule 47 CFR 64.1601. The rule has exceptions, including 911 calls and called parties that subscribe to ANI-based services. So think of *67 as a courtesy filter, not as anonymity."
           }
         },
         {
@@ -138,7 +138,7 @@
           "name": "Which exposure path should I fix first?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "I recommend starting with people-search opt-outs and your account security settings. Opt-outs shrink what strangers can look up today. Moving 2FA off SMS limits damage from breaches you cannot undo. Then review app permissions and the phone number field on each social profile."
+            "text": "I'd start with people-search opt-outs and your account security settings. Opt-outs shrink what strangers can look up today. Moving 2FA off SMS limits the damage from breaches you can't undo. After that, review app permissions and the phone number field on each social profile."
           }
         }
       ]
@@ -197,8 +197,8 @@
 
         <header class="article-header">
           <p class="eyebrow">Phone Number Risks</p>
-          <h1>How Your Phone Number Gets Exposed</h1>
-          <p class="lead">Your phone number gets exposed through eight main paths, from sign-up forms to recycled numbers. Some leaks are your choice, like a sign-up. Others happen without you, like a friend's contact upload or a carrier breach. This guide maps each path, what it links to your number, and how to cut it.</p>
+          <h1>How Your Phone Number Gets Exposed (and How to Stop It)</h1>
+          <p class="lead">Ever wondered how a stranger got your number? It usually leaks through one of eight paths, from sign-up forms to recycled numbers. Some leaks come from you, like a sign-up, and others don't, like a friend's contact upload or a carrier breach. I'll show you each path, what it ties to your number, and how to cut it off.</p>
           <div class="byline">
             <img src="/img/daniel-moore-320.webp" alt="Daniel Moore" width="48" height="48">
             <p>
@@ -211,82 +211,82 @@
         <aside class="takeaways" aria-labelledby="takeaways-title">
           <h2 id="takeaways-title">Key takeaways</h2>
           <ul>
-            <li>The FTC says Twitter used phone numbers from over 140 million users for ad targeting between 2014 and 2019.</li>
-            <li>Meta says scrapers abused its contact importer to collect data on more than 530 million users before September 2019.</li>
+            <li>Twitter used phone numbers from over 140 million users to target ads between 2014 and 2019, the FTC says.</li>
+            <li>Meta says malicious actors abused its contact importer to collect data on more than 530 million users before September 2019.</li>
             <li>The 2021 T-Mobile breach exposed phone numbers and other data of more than 79 million consumers.</li>
-            <li>People-search opt-outs work, but the FTC warns your data can reappear when public records change.</li>
-            <li>Princeton researchers found 171 of 259 recycled numbers still linked to accounts on popular websites.</li>
+            <li>You can opt out of people-search sites, but the FTC warns your data can come back when public records change.</li>
+            <li>Princeton researchers found 171 of 259 recycled numbers still tied to accounts on popular websites.</li>
           </ul>
         </aside>
 
         <nav class="toc" aria-labelledby="toc-title">
           <h2 id="toc-title">On this page</h2>
           <ol>
-            <li><a href="#sign-ups-and-platform-data-sharing">Sign-ups and platform data sharing</a></li>
-            <li><a href="#contact-uploads-and-contact-discovery">Contact uploads and contact discovery</a></li>
-            <li><a href="#data-brokers-and-people-search-sites">Data brokers and people-search sites</a></li>
-            <li><a href="#data-breaches-and-scraped-datasets">Data breaches and scraped datasets</a></li>
-            <li><a href="#public-records-and-online-profiles">Public records and online profiles</a></li>
-            <li><a href="#caller-id-cnam-and-reverse-lookup">Caller ID, CNAM, and reverse lookup</a></li>
-            <li><a href="#apps-and-third-party-sdks">Apps and third-party SDKs</a></li>
-            <li><a href="#recycled-phone-numbers">Recycled phone numbers</a></li>
+            <li><a href="#sign-ups-and-platform-data-sharing">How sign-ups and platform data sharing leak your number</a></li>
+            <li><a href="#contact-uploads-and-contact-discovery">How contact uploads and contact discovery expose you</a></li>
+            <li><a href="#data-brokers-and-people-search-sites">Data brokers and people-search sites: how strangers look you up</a></li>
+            <li><a href="#data-breaches-and-scraped-datasets">Data breaches and scraped datasets: leaks you can't undo</a></li>
+            <li><a href="#public-records-and-online-profiles">What public records and online profiles give away</a></li>
+            <li><a href="#caller-id-cnam-and-reverse-lookup">Caller ID, CNAM, and reverse lookup: what your calls reveal</a></li>
+            <li><a href="#apps-and-third-party-sdks">Apps and third-party SDKs: the leak you can't see</a></li>
+            <li><a href="#recycled-phone-numbers">Recycled phone numbers: when your old number gets a new owner</a></li>
             <li><a href="#exposure-paths-at-a-glance">Exposure paths at a glance</a></li>
             <li><a href="#where-should-you-start">Where should you start?</a></li>
           </ol>
         </nav>
 
         <div class="article-body prose">
-<h2 id="sign-ups-and-platform-data-sharing">Sign-ups and platform data sharing</h2>
-<p>Every sign-up form that asks for your number creates a new copy of it in someone else's database. That copy can be reused for purposes you never agreed to. The clearest case comes from the FTC.</p>
-<p>In May 2022, the <a href="https://www.ftc.gov/news-events/news/press-releases/2022/05/ftc-charges-twitter-deceptively-using-account-security-data-sell-targeted-ads" rel="noopener">FTC charged Twitter</a> with misusing security data. More than 140 million users gave Twitter a phone number or email between 2014 and 2019. Twitter said it needed them for account security. It also let advertisers target ads with them, and the proposed order carried a $150 million penalty.</p>
-<p><strong>What gets linked:</strong> your number, your account identity, and often your ad profile. <strong>How to reduce it:</strong> give a number only where it is truly required. My guide on <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a> explains the real reasons behind the request. My <a href="/research/phone-verification-requirements/">phone verification requirements research</a> tracks which services demand one.</p>
+<h2 id="sign-ups-and-platform-data-sharing">How do sign-ups and platform data sharing leak your number?</h2>
+<p>Every time a sign-up form asks for your number, a new copy lands in someone else's database. That copy can get reused for things you never agreed to. The clearest example comes from the Federal Trade Commission (FTC).</p>
+<p>In May 2022, the <a href="https://www.ftc.gov/news-events/news/press-releases/2022/05/ftc-charges-twitter-deceptively-using-account-security-data-sell-targeted-ads" rel="noopener">FTC charged Twitter</a> with misusing security data. More than 140 million users gave Twitter a phone number or email between 2014 and 2019. Twitter said it needed them for account security. But it also let advertisers target ads with them, and the proposed order carried a $150 million penalty.</p>
+<p><strong>What gets linked:</strong> your number, your account identity, and often your ad profile. <strong>How to reduce it:</strong> only give your number where it's truly required. My guide on <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a> explains the real reasons behind the request. And my <a href="/research/phone-verification-requirements/">phone verification requirements research</a> tracks which services demand one.</p>
 
-<h2 id="contact-uploads-and-contact-discovery">Contact uploads and contact discovery</h2>
-<p>Other people expose your number when apps upload their address books. You do not need an account for this to happen. Messaging apps call this feature contact discovery.</p>
+<h2 id="contact-uploads-and-contact-discovery">How do contact uploads and contact discovery expose you?</h2>
+<p>Here's the uncomfortable part: other people can expose your number when apps upload their address books. You don't even need an account for this to happen. Messaging apps call this feature contact discovery, meaning they check your contacts to see who else uses the app.</p>
 <p>The <a href="https://www.whatsapp.com/legal/privacy-policy" rel="noopener">WhatsApp Privacy Policy</a> says users provide the phone numbers in their address book on a regular basis. That includes users of the service and other contacts. The policy also says other users may provide your phone number, name, and other information.</p>
-<p>Hashing numbers before upload does not fully hide them. <a href="https://signal.org/blog/private-contact-discovery/" rel="noopener">Signal wrote in September 2017</a> that the hash of a phone number can almost always be inverted. The reason is simple: the set of possible phone numbers is small.</p>
-<p>Contact tools also get abused at scale. <a href="https://about.fb.com/news/2021/04/facts-on-news-reports-about-facebook-data/" rel="noopener">Meta said on April 6, 2021</a> that malicious actors used its contact importer before September 2019. They scraped data on more than 530 million Facebook users. Ireland's <a href="https://www.dataprotection.ie/en/news-media/press-releases/data-protection-commission-announces-decision-in-facebook-data-scraping-inquiry" rel="noopener">Data Protection Commission fined Meta €265 million</a> in November 2022 over these tools.</p>
-<p><strong>What gets linked:</strong> your number, the name a friend saved you under, and your public profile. <strong>How to reduce it:</strong> you cannot clean other people's address books. I recommend hiding your number and profile details from people who are not your contacts.</p>
+<p>Hashing numbers before upload doesn't fully hide them. Hashing turns a number into a scrambled code that's meant to work one way only. But <a href="https://signal.org/blog/private-contact-discovery/" rel="noopener">Signal wrote in September 2017</a> that the hash of a phone number can almost always be inverted. The reason is simple: the set of possible phone numbers is small.</p>
+<p>Contact tools also get abused at scale. <a href="https://about.fb.com/news/2021/04/facts-on-news-reports-about-facebook-data/" rel="noopener">Meta said on April 6, 2021</a> that malicious actors used its contact importer before September 2019. They scraped data on more than 530 million Facebook users, which means they copied it in bulk. Ireland's <a href="https://www.dataprotection.ie/en/news-media/press-releases/data-protection-commission-announces-decision-in-facebook-data-scraping-inquiry" rel="noopener">Data Protection Commission fined Meta €265 million</a> in November 2022 over these tools.</p>
+<p><strong>What gets linked:</strong> your number, the name a friend saved you under, and your public profile. <strong>How to reduce it:</strong> you can't clean other people's address books. I recommend hiding your number and profile details from people who aren't your contacts.</p>
 
-<h2 id="data-brokers-and-people-search-sites">Data brokers and people-search sites</h2>
-<p>People-search sites compile your number with your address, relatives, and history, then sell the profile. Anyone can type in a phone number and get a name back. This is the path most strangers use.</p>
-<p>The <a href="https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information" rel="noopener">FTC explains</a> where these sites get data. They buy it from other data brokers and collect it from public social media profiles. They also pull government records such as property, voter registration, court, and professional license files.</p>
-<p>Opting out works, but it does not last forever. The FTC warns that your information can reappear if your public records change. It may also still appear in reports about relatives, neighbors, or associates.</p>
-<p><strong>What gets linked:</strong> name, age, current and past addresses, family members, and property records. <strong>How to reduce it:</strong> opt out site by site, then check back periodically. My step-by-step guide to <a href="/blog/remove-phone-number-from-data-brokers/">removing your phone number from data brokers</a> covers the major sites.</p>
+<h2 id="data-brokers-and-people-search-sites">Data brokers and people-search sites: how strangers look you up</h2>
+<p>People-search sites pull your number together with your address, relatives, and history, then sell the profile. Anyone can type in a phone number and get a name back. This is the path most strangers use.</p>
+<p>The <a href="https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information" rel="noopener">FTC explains</a> where these sites get their data. They buy it from other data brokers, which are companies that collect and sell personal details. They also collect it from public social media profiles. And they pull government records such as property, voter registration, court, and professional license files.</p>
+<p>Opting out works, but it doesn't last forever. The FTC warns that your information can show up again if your public records change. It may also still appear in reports about your relatives, neighbors, or associates.</p>
+<p><strong>What gets linked:</strong> name, age, current and past addresses, family members, and property records. <strong>How to reduce it:</strong> opt out site by site, then check back every so often. My step-by-step guide to <a href="/blog/remove-phone-number-from-data-brokers/">removing your phone number from data brokers</a> covers the major sites.</p>
 
-<h2 id="data-breaches-and-scraped-datasets">Data breaches and scraped datasets</h2>
-<p>Breaches expose your number in bulk, and the copies never fully disappear. Attackers combine breached numbers with names and addresses to build convincing scams. Three verified incidents show the scale.</p>
+<h2 id="data-breaches-and-scraped-datasets">Data breaches and scraped datasets: leaks you can't undo</h2>
+<p>Breaches expose your number in bulk, and those copies never fully go away. A data breach is when someone gets into a company's systems and takes its data. Attackers combine breached numbers with names and addresses to build convincing scams. Here are three verified incidents that show the scale.</p>
 <ul>
-<li><strong>Facebook scrape, published 2021.</strong> Troy Hunt <a href="https://www.troyhunt.com/the-facebook-phone-numbers-are-now-searchable-in-have-i-been-pwned/" rel="noopener">loaded over 500 million phone numbers</a> from this dataset into Have I Been Pwned in April 2021.</li>
+<li><strong>Facebook scrape, published 2021.</strong> Troy Hunt <a href="https://www.troyhunt.com/the-facebook-phone-numbers-are-now-searchable-in-have-i-been-pwned/" rel="noopener">loaded over 500 million phone numbers</a> from this dataset into Have I Been Pwned in April 2021. Have I Been Pwned is a site that lets you check if your data showed up in known breaches.</li>
 <li><strong>T-Mobile, 2021.</strong> The <a href="https://www.atg.wa.gov/news/news-releases/ag-ferguson-files-lawsuit-against-t-mobile-massive-data-breach" rel="noopener">Washington Attorney General</a> says the breach ran from March to August 12, 2021. It exposed data of more than 79 million consumers, including phone numbers, names, and addresses.</li>
-<li><strong>AT&amp;T, disclosed 2024.</strong> On March 30, 2024, <a href="https://prnewswire.com/news-releases/att-addresses-recent-data-set-released-on-the-dark-web-302103937.html" rel="noopener">AT&amp;T said</a> a data set on the dark web contained AT&amp;T data fields. It covered 7.6 million current and 65.4 million former account holders. The data appeared to be from 2019 or earlier.</li>
+<li><strong>AT&amp;T, disclosed 2024.</strong> On March 30, 2024, <a href="https://prnewswire.com/news-releases/att-addresses-recent-data-set-released-on-the-dark-web-302103937.html" rel="noopener">AT&amp;T said</a> a data set on the dark web contained AT&amp;T data fields. It covered 7.6 million current and 65.4 million former account holders. The data appeared to be from 2019 or earlier. The dark web is a hidden part of the internet that normal browsers can't reach.</li>
 </ul>
-<p><a href="https://haveibeenpwned.com/" rel="noopener">Have I Been Pwned</a> lists 1,060 breached websites as of December 8, 2026. I explain what happens to that data next in <a href="/blog/phone-number-dark-web/">is your phone number on the dark web</a>.</p>
-<p><strong>What gets linked:</strong> number, name, address, account details, and sometimes Social Security numbers. <strong>How to reduce it:</strong> you cannot undo a breach. You can make the leaked number less useful by moving 2FA off SMS and locking your carrier account.</p>
+<p><a href="https://haveibeenpwned.com/" rel="noopener">Have I Been Pwned</a> lists 1,060 breached websites as of December 8, 2026. Want to know what happens to that data next? I explain it in <a href="/blog/phone-number-dark-web/">is your phone number on the dark web</a>.</p>
+<p><strong>What gets linked:</strong> number, name, address, account details, and sometimes Social Security numbers. <strong>How to reduce it:</strong> you can't undo a breach, but you can make the leaked number less useful. Move your two-factor authentication (2FA), the extra login step, off SMS and lock your carrier account.</p>
 
-<h2 id="public-records-and-online-profiles">Public records and online profiles</h2>
-<p>Anything you publish with your number attached becomes searchable and scrapeable. That includes social profiles, business listings, résumés, and classified ads. Public records add another layer you do not control.</p>
-<p>The FTC lists voter registration, property, and court records among the government sources people-search sites use. The <a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">FBI advises</a> against displaying your phone number and address on public websites. It gives that advice in a 2022 warning about SIM swap fraud.</p>
-<p><strong>What gets linked:</strong> your real name, location, employer, and sometimes your face. <strong>How to reduce it:</strong> remove the number from public profiles and old listings. Google's <a href="https://support.google.com/websearch/answer/12719076?hl=en" rel="noopener">Results about you</a> tool monitors Search for your phone number. It only removes results from Google Search, not from the source page.</p>
+<h2 id="public-records-and-online-profiles">What do public records and online profiles give away?</h2>
+<p>Anything you post with your number attached becomes searchable and scrapeable. That includes social profiles, business listings, résumés, and classified ads. Public records add another layer you don't control.</p>
+<p>The FTC lists voter registration, property, and court records among the government sources people-search sites use. The <a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">FBI advises</a> against displaying your phone number and address on public websites. It gives that advice in a 2022 warning about SIM swap fraud. A SIM swap is when someone gets your number moved to a SIM card they control.</p>
+<p><strong>What gets linked:</strong> your real name, location, employer, and sometimes your face. <strong>How to reduce it:</strong> take the number off public profiles and old listings. Google's <a href="https://support.google.com/websearch/answer/12719076?hl=en" rel="noopener">Results about you</a> tool watches Search for your phone number. Just know it only removes results from Google Search, not from the source page.</p>
 
-<h2 id="caller-id-cnam-and-reverse-lookup">Caller ID, CNAM, and reverse lookup</h2>
-<p>Each outgoing call can reveal your number and sometimes your name. The receiving carrier looks up a name tied to your number in a Caller ID Name (CNAM) database. Reverse lookup apps add their own databases on top.</p>
-<p>An <a href="https://docs.fcc.gov/public/attachments/FCC-25-76A1.pdf" rel="noopener">FCC notice released October 29, 2025</a> describes how this works. Terminating providers query CNAM databases to find the subscriber name associated with the number. The FCC notes these legacy databases are reportedly not reliably accurate and are subject to manipulation.</p>
-<p>You can block your number on individual calls. Under <a href="https://www.law.cornell.edu/cfr/text/47/64.1601" rel="noopener">47 CFR 64.1601</a>, carriers must treat *67 as a request to withhold your number. Exceptions include 911 calls and called parties that subscribe to ANI-based services.</p>
-<p><strong>What gets linked:</strong> your number and the name on your account. <strong>How to reduce it:</strong> use *67 for calls to unknown parties. Caller ID apps may also list you. <a href="https://truecallercare.freshdesk.com/support/solutions/articles/81000392599-how-do-i-deactivate-unlist-my-phone-number-" rel="noopener">Truecaller</a> lets you unlist after deactivating, within up to 24 hours. Numbers marked as spam cannot be unlisted.</p>
+<h2 id="caller-id-cnam-and-reverse-lookup">Caller ID, CNAM, and reverse lookup: what your calls reveal</h2>
+<p>Every call you make can reveal your number and sometimes your name. The receiving carrier looks up a name tied to your number in a Caller ID Name (CNAM) database. Reverse lookup apps, which turn a number into a name, add their own databases on top.</p>
+<p>An <a href="https://docs.fcc.gov/public/attachments/FCC-25-76A1.pdf" rel="noopener">FCC notice released October 29, 2025</a> describes how this works. Terminating providers, the carriers on the receiving end, query CNAM databases to find the subscriber name tied to the number. The FCC notes these legacy databases are reportedly not reliably accurate and are subject to manipulation.</p>
+<p>You can block your number on individual calls. Under <a href="https://www.law.cornell.edu/cfr/text/47/64.1601" rel="noopener">47 CFR 64.1601</a>, a federal rule, carriers must treat *67 as a request to withhold your number. Exceptions include 911 calls and called parties that subscribe to ANI-based services. ANI, or Automatic Number Identification, is a separate system that can deliver your number even when caller ID is blocked.</p>
+<p><strong>What gets linked:</strong> your number and the name on your account. <strong>How to reduce it:</strong> use *67 when you call unknown parties. Caller ID apps may also list you. <a href="https://truecallercare.freshdesk.com/support/solutions/articles/81000392599-how-do-i-deactivate-unlist-my-phone-number-" rel="noopener">Truecaller</a> lets you unlist after deactivating, within up to 24 hours, but numbers marked as spam can't be unlisted.</p>
 
-<h2 id="apps-and-third-party-sdks">Apps and third-party SDKs</h2>
-<p>Apps can collect your number directly or through code from third-party companies, called SDKs. You often cannot see which SDK took what. The app store disclosure is your best clue.</p>
+<h2 id="apps-and-third-party-sdks">Apps and third-party SDKs: the leak you can't see</h2>
+<p>Apps can collect your number directly or through code from third-party companies, called SDKs. An SDK, or software development kit, is a ready-made package developers add to their app. You often can't see which SDK took what, so the app store disclosure is your best clue.</p>
 <p><a href="https://support.google.com/googleplay/android-developer/answer/10787469?hl=en" rel="noopener">Google Play requires a Data safety section</a> for every app. It must cover data collected through any third-party libraries or SDKs. Phone number is a listed data type under Personal info, and the disclosure shows on the store listing.</p>
-<p><strong>What gets linked:</strong> number, device data, and app activity. <strong>How to reduce it:</strong> read the Data safety section before installing. I recommend denying contact and phone permissions to apps that do not need them.</p>
+<p><strong>What gets linked:</strong> number, device data, and app activity. <strong>How to reduce it:</strong> read the Data safety section before you install. I recommend denying contact and phone permissions to apps that don't need them.</p>
 
-<h2 id="recycled-phone-numbers">Recycled phone numbers</h2>
-<p>When you give up a number, your carrier eventually assigns it to someone else. Accounts still tied to that number then point to a stranger. The new owner can receive your login codes.</p>
-<p><a href="https://recyclednumbers.cs.princeton.edu/" rel="noopener">Princeton researchers</a> sampled 259 available numbers at two US carriers. They found 171 linked to accounts on at least one of six popular websites. Of 200 recycled numbers they held for a week, 19 still received sensitive messages such as passcodes.</p>
-<p><strong>What gets linked:</strong> your old accounts and their recovery flows. <strong>How to reduce it:</strong> update every account before you drop a number. My guide on <a href="/blog/recycled-phone-numbers/">recycled phone numbers and account takeover</a> has the full checklist.</p>
+<h2 id="recycled-phone-numbers">Recycled phone numbers: when your old number gets a new owner</h2>
+<p>When you give up a number, your carrier eventually hands it to someone else. Any accounts still tied to that number now point to a stranger. And that new owner can receive your login codes.</p>
+<p><a href="https://recyclednumbers.cs.princeton.edu/" rel="noopener">Princeton researchers</a> sampled 259 available numbers at two US carriers. They found 171 linked to accounts on at least one of six popular websites. They also held 200 recycled numbers for a week, and 19 still received sensitive messages such as passcodes.</p>
+<p><strong>What gets linked:</strong> your old accounts and their recovery flows, the steps for getting back in. <strong>How to reduce it:</strong> update every account before you drop a number. My guide on <a href="/blog/recycled-phone-numbers/">recycled phone numbers and account takeover</a> has the full checklist.</p>
 
 <h2 id="exposure-paths-at-a-glance">Exposure paths at a glance</h2>
-<p>Most exposure comes from places that store your number, not from your phone itself. The table below summarizes each path, what leaks, and the most effective way to cut it.</p>
+<p>Most exposure comes from places that store your number, not from your phone itself. The table below sums up each path, what leaks, and the most effective way to cut it.</p>
 <div class="table-wrap">
 <table>
 <caption>Phone number exposure paths and fixes (verified December 8, 2026)</caption>
@@ -307,9 +307,10 @@
 </div>
 
 <h2 id="where-should-you-start">Where should you start?</h2>
-<p>Start with the paths you can still close, then harden accounts against the paths you cannot. Breaches and contact uploads are permanent. People-search listings, public profiles, and app permissions are fixable this week.</p>
-<p>I recommend three steps in order. First, opt out of the major people-search sites. Second, move key accounts to an authenticator app or passkey. My guide to <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps</a> compares the options. Third, turn on your carrier's free lock using my <a href="/blog/sim-swap-protection/">SIM swap protection playbook</a>.</p>
-<p>To see where your number already sits, use my guide to <a href="/blog/find-accounts-linked-to-phone-number/">finding accounts linked to your phone number</a>. For the wider picture, my hub on <a href="/">phone verification privacy</a> connects every guide on this site.</p>
+<p>Start with the paths you can still close, then protect your accounts against the ones you can't. Breaches and contact uploads are permanent. But people-search listings, public profiles, and app permissions are things you can fix this week.</p>
+<p>Here's the order I recommend. First, opt out of the major people-search sites. Second, move key accounts to an authenticator app or passkey. Third, turn on your carrier's free lock using my <a href="/blog/sim-swap-protection/">SIM swap protection playbook</a>.</p>
+<p>An authenticator app creates login codes on your device, and a passkey lets you sign in without a password. My guide to <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps</a> compares the options.</p>
+<p>Want to see where your number already sits? Use my guide to <a href="/blog/find-accounts-linked-to-phone-number/">finding accounts linked to your phone number</a>. For the bigger picture, my hub on <a href="/">phone verification privacy</a> connects every guide on this site.</p>
         </div>
 
         <section class="faq-section" aria-labelledby="faq-title">
@@ -317,19 +318,19 @@
           <div class="faq">
             <details>
               <summary>How did a stranger get my phone number?</summary>
-              <p>The most likely routes are people-search sites, a data breach, or a contact list someone uploaded to an app. People-search sites let anyone search by name, phone number, or address. Breach datasets like the 2021 Facebook scrape held over 500 million phone numbers. You usually cannot prove which path was used.</p>
+              <p>It most likely came from a people-search site, a data breach, or a contact list someone uploaded to an app. People-search sites let anyone search by name, phone number, or address. Breach datasets like the 2021 Facebook scrape held over 500 million phone numbers. Sadly, you usually can't prove which path was used.</p>
             </details>
             <details>
               <summary>Can I stop other people from uploading my number?</summary>
-              <p>No, you cannot control what sits in other people's address books. WhatsApp's privacy policy says users upload the phone numbers in their address book on a regular basis. That includes contacts who do not use the service. You can only limit what your own profile shows to people who have your number.</p>
+              <p>No, you can't control what's in other people's address books. WhatsApp's privacy policy says users upload the phone numbers in their address book on a regular basis. That includes contacts who don't use the service. What you can do is limit what your own profile shows to people who have your number.</p>
             </details>
             <details>
               <summary>Does blocking caller ID hide my number completely?</summary>
-              <p>No. Dialing *67 asks your carrier to withhold your number on that call under FCC rule 47 CFR 64.1601. The rule has exceptions, including 911 calls and called parties that subscribe to ANI-based services. Treat *67 as a courtesy filter, not as anonymity.</p>
+              <p>No. Dialing *67 asks your carrier to withhold your number on that call under FCC rule 47 CFR 64.1601. The rule has exceptions, including 911 calls and called parties that subscribe to ANI-based services. So think of *67 as a courtesy filter, not as anonymity.</p>
             </details>
             <details>
               <summary>Which exposure path should I fix first?</summary>
-              <p>I recommend starting with people-search opt-outs and your account security settings. Opt-outs shrink what strangers can look up today. Moving 2FA off SMS limits damage from breaches you cannot undo. Then review app permissions and the phone number field on each social profile.</p>
+              <p>I'd start with people-search opt-outs and your account security settings. Opt-outs shrink what strangers can look up today. Moving 2FA off SMS limits the damage from breaches you can't undo. After that, review app permissions and the phone number field on each social profile.</p>
             </details>
           </div>
         </section>
@@ -376,17 +377,17 @@
           <li class="card">
             <p class="card-topic">Protection Guides</p>
             <h3><a href="/blog/remove-phone-number-from-data-brokers/">How to Remove Your Phone Number from Data Broker Sites</a></h3>
-            <p>Verified opt-out steps for major people-search sites. Includes state deletion tools and what to recheck.</p>
+            <p>Verified opt-out steps for the major people-search sites. You'll also find state deletion tools and what to recheck.</p>
           </li>
           <li class="card">
             <p class="card-topic">Phone Number Risks</p>
             <h3><a href="/blog/phone-number-dark-web/">Is Your Phone Number on the Dark Web? How to Check</a></h3>
-            <p>What a dark web leak really means, which checking tools still work, and what to do after.</p>
+            <p>What a dark web leak really means for you, which checking tools still work, and what to do next.</p>
           </li>
           <li class="card">
             <p class="card-topic">Phone Number Risks</p>
             <h3><a href="/blog/what-can-someone-do-with-your-phone-number/">What Can Someone Do With Your Phone Number?</a></h3>
-            <p>Real risks like SIM swaps, smishing, and people-search lookups. Plus the myths and what to do now.</p>
+            <p>The real risks, like SIM swaps, smishing (scam texts), and people-search lookups. Plus the myths, and what to do now.</p>
           </li>
         </ul>
       </div>

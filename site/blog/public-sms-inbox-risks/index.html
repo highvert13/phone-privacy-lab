@@ -41,7 +41,7 @@
     {
       "@type": "BlogPosting",
       "@id": "https://phoneprivacylab.com/blog/public-sms-inbox-risks/#article",
-      "headline": "Public SMS Inbox Risks: Why Shared Numbers Expose Accounts",
+      "headline": "Public SMS Inbox Risks: Why Shared Numbers Expose Your Accounts",
       "description": "Public SMS inbox risks explained: anyone can read your code, reset your password, or lose you the account. See the study data and safer private options.",
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
@@ -106,7 +106,7 @@
           "name": "Are public SMS inbox websites safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, not for any account you want to keep. Every text sent to the number appears on an open page. Anyone who visits can copy your code or request a password reset to the same number."
+            "text": "No, not for any account you want to keep. Every text sent to the number shows up on an open page. Anyone who visits can copy your code or request a password reset to the same number."
           }
         },
         {
@@ -114,7 +114,7 @@
           "name": "Can someone take over an account I verified with a shared number?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if the account still uses that number for recovery. A stranger can enter the number on the reset page and read the code on the public site. The researchers behind the Your Code is 0000 study describe this account takeover risk."
+            "text": "Yes, as long as the account still uses that number for recovery. A stranger can enter the number on the reset page and read the code on the public site. The researchers behind the Your Code is 0000 study describe this account takeover risk."
           }
         },
         {
@@ -122,7 +122,7 @@
           "name": "Why do apps reject numbers from public inbox sites?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Many of these numbers are VoIP lines, and platforms link VoIP to fraud. OpenAI does not support VoIP or Google Voice numbers. Microsoft says VoIP numbers cannot be added for sign-in or verification codes."
+            "text": "Many of these numbers are VoIP lines, meaning internet-based numbers, and platforms link VoIP to fraud. OpenAI doesn't support VoIP or Google Voice numbers. Microsoft says VoIP numbers can't be added for sign-in or verification codes."
           }
         },
         {
@@ -130,7 +130,7 @@
           "name": "What is a safer alternative to a public SMS inbox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use a second number you control, an email sign-up, or an authenticator app or passkey where offered. Each keeps codes private to you. A number you control also lets you recover the account later."
+            "text": "Use a second number you control, an email sign-up, or an authenticator app or passkey where offered. Each one keeps your codes private. A number you control also lets you recover the account later."
           }
         }
       ]
@@ -189,8 +189,8 @@
 
         <header class="article-header">
           <p class="eyebrow">Verification Privacy</p>
-          <h1>Public SMS Inbox Risks: Why Shared Numbers Expose Accounts</h1>
-          <p class="lead">A public SMS inbox shows every incoming text on an open web page. That means anyone can read your verification code, and anyone can reset your password later. Platforms also block many of these numbers. For any account you want to keep, a private option is the only safe choice.</p>
+          <h1>Public SMS Inbox Risks: Why Shared Numbers Expose Your Accounts</h1>
+          <p class="lead">Thinking about using a public SMS inbox to get past a sign-up form? Here's the catch: every incoming text shows up on an open web page. So anyone can read your verification code, and anyone can reset your password later. Platforms also block many of these numbers, so a private option is the only safe choice for accounts you keep.</p>
           <div class="byline">
             <img src="/img/daniel-moore-320.webp" alt="Daniel Moore" width="48" height="48">
             <p>
@@ -203,11 +203,11 @@
         <aside class="takeaways" aria-labelledby="takeaways-title">
           <h2 id="takeaways-title">Key takeaways</h2>
           <ul>
-            <li>Public SMS inbox sites post every incoming text on a page that any visitor can read.</li>
+            <li>Public SMS inbox sites post every incoming text on a page any visitor can read.</li>
             <li>One study logged over 70 million messages on 17,141 shared numbers across 29 sites.</li>
             <li>Anyone can request a password reset to the same number and read the code.</li>
-            <li>Many platforms reject VoIP numbers, and you cannot recover an account once the number is gone.</li>
-            <li>A second number you control, email sign-up, or an authenticator app keeps codes private.</li>
+            <li>Many platforms reject VoIP (internet-based) numbers, and you can't recover an account once the number is gone.</li>
+            <li>A second number you control, an email sign-up, or an authenticator app keeps your codes private.</li>
           </ul>
         </aside>
 
@@ -217,55 +217,55 @@
             <li><a href="#what-is-a-public-sms-inbox">What is a public SMS inbox?</a></li>
             <li><a href="#anyone-can-read-your-verification-code">Anyone can read your verification code</a></li>
             <li><a href="#anyone-can-reset-your-password-on-that-number">Anyone can reset your password on that number</a></li>
-            <li><a href="#platforms-block-shared-numbers">Platforms block shared numbers</a></li>
-            <li><a href="#you-cannot-recover-the-account-later">You cannot recover the account later</a></li>
-            <li><a href="#terms-of-service-and-legal-issues">Terms of service and legal issues</a></li>
-            <li><a href="#private-options-compared">Private options compared</a></li>
-            <li><a href="#when-a-public-inbox-is-acceptable">When a public inbox is acceptable</a></li>
+            <li><a href="#platforms-block-shared-numbers">Why platforms block shared numbers</a></li>
+            <li><a href="#you-cannot-recover-the-account-later">You can't recover the account later</a></li>
+            <li><a href="#terms-of-service-and-legal-issues">What about terms of service and legal issues?</a></li>
+            <li><a href="#private-options-compared">Private options compared: what to use instead</a></li>
+            <li><a href="#when-a-public-inbox-is-acceptable">When is a public inbox acceptable?</a></li>
           </ol>
         </nav>
 
         <div class="article-body prose">
 <h2 id="what-is-a-public-sms-inbox">What is a public SMS inbox?</h2>
-<p>A public SMS inbox is a free website that lists phone numbers and shows every text they receive. There is no login and no owner. Any visitor can open a number's page and read the latest messages.</p>
-<p>People use these pages to get past a sign-up form without sharing a real number. The appeal is clear: no cost and no personal details. The problem is that the number, and every code sent to it, belongs to everyone at once.</p>
-<p>That shared design breaks the basic promise of a verification code. A code proves that you control a number. On a public inbox, nobody controls it, so the code proves nothing and protects nothing. This is the weakest point in <a href="/">phone verification privacy</a>.</p>
+<p>A public SMS inbox is a free website that lists phone numbers and shows every text they receive. There's no login and no owner. Any visitor can open a number's page and read the latest messages.</p>
+<p>People use these pages to get past a sign-up form without sharing a real number. I get the appeal: no cost and no personal details. The problem is that the number, and every code sent to it, belongs to everyone at once.</p>
+<p>That shared design breaks the basic promise of a verification code. A code proves you control a number. But on a public inbox, nobody controls it, so the code proves nothing and protects nothing. That makes it the weakest point in <a href="/">phone verification privacy</a>.</p>
 
 <h2 id="anyone-can-read-your-verification-code">Anyone can read your verification code</h2>
-<p>Every code sent to a public inbox number is visible to every visitor of that page. Whoever reads it first can use it, and scrapers can collect it automatically.</p>
-<p>The scale is large. The 2023 study <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">Your Code is 0000</a> monitored 17,141 numbers on 29 public SMS gateways for close to 12 months. The researchers collected 70,951,728 messages from 212 services.</p>
+<p>Every code sent to a public inbox number is visible to everyone who opens that page. Whoever reads it first can use it. And scrapers, bots that copy web pages automatically, can collect it too.</p>
+<p>The scale is huge. The 2023 study <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">Your Code is 0000</a> monitored 17,141 numbers on 29 public SMS gateways for close to 12 months. Gateway is the researchers' word for these inbox sites. They collected 70,951,728 messages from 212 services.</p>
 <p>Most of that traffic is login material. The study found that 77.02% of messages contained a one-time code. The authors concluded these numbers are mainly used to create accounts on online platforms.</p>
-<p>Codes are not the only leak. The same study found services that put email addresses or usernames inside the text. Some healthcare messages included names, test results, and appointment details. Once posted, that data stays readable by anyone.</p>
+<p>And codes aren't the only leak. The same study found services that put email addresses or usernames inside the text. Some healthcare messages included names, test results, and appointment details. Once posted, that data stays readable by anyone.</p>
 
 <h2 id="anyone-can-reset-your-password-on-that-number">Anyone can reset your password on that number</h2>
 <p>If an account uses a shared number for recovery, a stranger can take it over. They enter the number on the reset page, read the code on the public site, and set a new password.</p>
-<div class="callout callout-warning"><p class="callout-title">Warning</p><p>The number stays on your account after sign-up. Months later, anyone who finds that number can trigger a reset. The code appears on a public page, and the account changes hands.</p></div>
-<p>Long-lived numbers make this worse. In the <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a>, 29% of numbers received messages for several months. Those long-lasting numbers accounted for over 81% of all collected messages. The authors warn that such numbers enable account takeover when still used for recovery.</p>
-<p>The study also notes that services lack effective protections against this abuse. In practice, the account is only as private as the busiest page that lists its number. The same logic drives the risk I describe in <a href="/blog/recycled-phone-numbers/">recycled phone numbers and account takeover</a>.</p>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>The number stays on your account after sign-up. Months later, anyone who finds that number can trigger a reset. The code shows up on a public page, and your account changes hands.</p></div>
+<p>Long-lived numbers make this worse. In the <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a>, 29% of numbers received messages for several months. Those long-lasting numbers made up over 81% of all collected messages. The authors warn that such numbers enable account takeover when they're still used for recovery.</p>
+<p>The study also notes that services lack effective protections against this abuse. In practice, your account is only as private as the busiest page that lists its number. The same logic drives the risk I describe in <a href="/blog/recycled-phone-numbers/">recycled phone numbers and account takeover</a>.</p>
 
-<h2 id="platforms-block-shared-numbers">Platforms block shared numbers</h2>
+<h2 id="platforms-block-shared-numbers">Why platforms block shared numbers</h2>
 <p>Many platforms reject the number types that public inbox sites rely on. A blocked number fails at sign-up, or worse, fails later when you need recovery.</p>
-<p>Public inbox numbers are often internet-based lines. The <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a> found more than 6,000 numbers, 36% of the dataset, registered with providers such as Google Voice or TextNow. The authors note these lines can be rented and canceled at any time.</p>
-<p>Platforms respond with blanket rules. <a href="https://help.openai.com/en/articles/8983024" rel="noopener">OpenAI's help center</a> says landlines, VoIP numbers, Google Voice numbers, and premium numbers are not supported. It explains these types are "often associated with higher instances of fraud or abuse."</p>
-<p><a href="https://support.microsoft.com/en-us/account-billing/update-your-mobile-device-to-receive-an-sms-verification-code-for-your-microsoft-account-7b6f884c-fb0e-436d-9f4a-fe27b5b10eb1" rel="noopener">Microsoft</a> states that VoIP numbers cannot be added to sign in or get verification codes. I explain how platforms detect line types in <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>. The <a href="/research/phone-verification-requirements/">phone verification requirements database</a> tracks current platform rules.</p>
+<p>Public inbox numbers are often internet-based lines, also called VoIP (Voice over Internet Protocol). The <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a> found more than 6,000 numbers, 36% of the dataset, registered with providers such as Google Voice or TextNow. The authors note these lines can be rented and canceled at any time.</p>
+<p>Platforms respond with blanket rules. <a href="https://help.openai.com/en/articles/8983024" rel="noopener">OpenAI's help center</a> says landlines, VoIP numbers, Google Voice numbers, and premium numbers aren't supported. It explains these types are "often associated with higher instances of fraud or abuse."</p>
+<p><a href="https://support.microsoft.com/en-us/account-billing/update-your-mobile-device-to-receive-an-sms-verification-code-for-your-microsoft-account-7b6f884c-fb0e-436d-9f4a-fe27b5b10eb1" rel="noopener">Microsoft</a> states that VoIP numbers can't be added to sign in or get verification codes. I explain how platforms detect line types in <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>. And the <a href="/research/phone-verification-requirements/">phone verification requirements database</a> tracks current platform rules.</p>
 
-<h2 id="you-cannot-recover-the-account-later">You cannot recover the account later</h2>
-<p>An account tied to a public inbox number has no reliable recovery path. You never controlled the number, so you cannot count on receiving its codes again.</p>
+<h2 id="you-cannot-recover-the-account-later">You can't recover the account later</h2>
+<p>An account tied to a public inbox number has no reliable recovery path. You never controlled the number, so you can't count on getting its codes again.</p>
 <p>These numbers and sites come and go. The <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a> found 9.1% of numbers appeared on more than one gateway. Of the 29 gateways first identified, 14 were missing from a later check.</p>
-<p>Recovery systems treat the phone number as a security factor, not just contact data. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a> (Sec. 3.1.3.3) says setting or changing a pre-registered number counts as binding a new authenticator. When that authenticator is public, the account's security is public too.</p>
-<p>Lockouts compound over time. If the platform asks for a code at a new login, you may never see it. Support teams usually require proof that you control the number on file, which you cannot give.</p>
+<p>Recovery systems treat your phone number as a security factor, not just contact data. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a> (Sec. 3.1.3.3) says setting or changing a pre-registered number counts as binding a new authenticator. In plain words, the number becomes one of your keys to the account. So when that key is public, the account's security is public too.</p>
+<p>Lockouts pile up over time. If the platform asks for a code at a new login, you may never see it. Support teams usually require proof that you control the number on file, and you can't give it.</p>
 
-<h2 id="terms-of-service-and-legal-issues">Terms of service and legal issues</h2>
-<p>The main conflict is with platform terms, not with owning or reading a number. Many terms expect you to register with a number that is yours and accurate.</p>
+<h2 id="terms-of-service-and-legal-issues">What about terms of service and legal issues?</h2>
+<p>The main conflict is with platform terms, not with owning or reading a number. Many terms expect you to register with a number that's yours and accurate.</p>
 <ul>
 <li><strong>WhatsApp.</strong> Its <a href="https://www.whatsapp.com/legal/terms-of-service" rel="noopener">terms</a> require "your current mobile phone number" and accurate registration information. They also ban creating accounts "through unauthorized or automated means."</li>
 <li><strong>Google Voice.</strong> Its <a href="https://support.google.com/voice/answer/9230450?hl=en" rel="noopener">acceptable use policy</a> says "Do not create multiple user accounts." It also bans accounts created "under false or fraudulent pretenses."</li>
 <li><strong>OpenAI.</strong> Its <a href="https://help.openai.com/en/articles/8983024" rel="noopener">help center</a> excludes VoIP and Google Voice numbers from phone verification.</li>
 </ul>
-<p>A shared number can make your registration inaccurate under such terms. The practical result is often a closed or locked account. I am not a lawyer, so read the terms of each service and get legal advice for specific cases.</p>
+<p>A shared number can make your registration inaccurate under those terms. In practice, that often means a closed or locked account. I'm not a lawyer, so read the terms of each service and get legal advice for specific cases.</p>
 
-<h2 id="private-options-compared">Private options compared</h2>
-<p>Private options keep your codes visible only to you. They differ mainly in recovery and in how long they last.</p>
+<h2 id="private-options-compared">Private options compared: what to use instead</h2>
+<p>Private options keep your codes visible only to you. They mostly differ in recovery and in how long they last.</p>
 <div class="table-wrap">
 <table>
 <caption>Verification options by privacy and recovery</caption>
@@ -276,20 +276,21 @@
 <tr><th scope="row">Public SMS inbox</th><td>Anyone who opens the page</td><td>No; you never control the number</td><td>Nothing you want to keep</td></tr>
 <tr><th scope="row">Second number you control</th><td>Only you</td><td>Yes, while you keep the line active</td><td>Lasting low-stakes accounts</td></tr>
 <tr><th scope="row">Private paid number</th><td>Only the buyer</td><td>Only while the number stays yours</td><td>One-off sign-ups</td></tr>
-<tr><th scope="row">Email sign-up</th><td>Only you, through your inbox</td><td>Yes, through the email account</td><td>Services that do not require a phone</td></tr>
+<tr><th scope="row">Email sign-up</th><td>Only you, through your inbox</td><td>Yes, through the email account</td><td>Services that don't require a phone</td></tr>
 <tr><th scope="row">Authenticator app or passkey</th><td>Only you, on your device</td><td>Yes, with saved backup codes</td><td>2FA on lasting accounts</td></tr>
 </tbody>
 </table>
 </div>
-<p>A <a href="/blog/second-number-for-sign-ups/">second number for sign-ups</a> is the most durable phone option. You hold the line, so recovery codes still reach you years later. Keep it active, or it can be reassigned.</p>
-<p>Private paid numbers also exist for single sign-ups. I also write for SMSFAST, a paid verification service. Such numbers keep the code private. Check how long the number stays yours before you tie a lasting account to it.</p>
-<p>Where a service offers it, skip the phone entirely. The <a href="https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts" rel="noopener">FTC</a> calls authenticator apps safer than texts and security keys the strongest method. <a href="https://support.google.com/accounts/answer/13548313?hl=en" rel="noopener">Google</a> says passkeys give stronger protection against phishing. <a href="https://www.cisa.gov/MFA" rel="noopener">CISA</a> calls FIDO the only widely available phishing-resistant authentication.</p>
-<p>My comparison of <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a> covers the switch. For why apps want a number at all, see <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</p>
+<p>A <a href="/blog/second-number-for-sign-ups/">second number for sign-ups</a> is the most durable phone option. You hold the line, so recovery codes still reach you years later. Just keep it active, or it can be reassigned.</p>
+<p>Private paid numbers also exist for single sign-ups. Full disclosure: I also write for SMSFAST, a paid verification service. Numbers like these keep the code private. Check how long the number stays yours before you tie a lasting account to it.</p>
+<p>Where a service offers it, skip the phone entirely. An authenticator app makes login codes on your device, and a passkey lets you sign in without a password. The <a href="https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts" rel="noopener">FTC</a> calls authenticator apps safer than texts and security keys the strongest method. A security key is a small physical device you plug in or tap.</p>
+<p><a href="https://support.google.com/accounts/answer/13548313?hl=en" rel="noopener">Google</a> says passkeys give stronger protection against phishing, which means tricking you into giving up your login. <a href="https://www.cisa.gov/MFA" rel="noopener">CISA</a>, the US cybersecurity agency, calls FIDO the only widely available phishing-resistant authentication. FIDO is the set of open standards behind passkeys and security keys.</p>
+<p>My comparison of <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a> covers the switch. Wondering why apps want a number at all? See <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</p>
 
-<h2 id="when-a-public-inbox-is-acceptable">When a public inbox is acceptable</h2>
-<p>A public inbox is acceptable only for an account you would happily hand to a stranger. That means no payment details, no personal data, and no link to your other accounts.</p>
-<p>Even then, assume the account is not yours. Do not reuse a password from anywhere else. Do not add a real name, photo, or email you care about.</p>
-<p>If you already used a shared number on an account you value, fix it now. Log in, replace the number with one you control, and turn on app-based 2FA. My guide on how to <a href="/blog/find-accounts-linked-to-phone-number/">find accounts linked to your phone number</a> helps you audit the rest.</p>
+<h2 id="when-a-public-inbox-is-acceptable">When is a public inbox acceptable?</h2>
+<p>A public inbox is acceptable only for an account you'd happily hand to a stranger. That means no payment details, no personal data, and no link to your other accounts.</p>
+<p>Even then, assume the account isn't yours. Don't reuse a password from anywhere else. And don't add a real name, photo, or email you care about.</p>
+<p>Already used a shared number on an account you value? Fix it now. Log in, replace the number with one you control, and turn on app-based two-factor authentication (2FA). My guide on how to <a href="/blog/find-accounts-linked-to-phone-number/">find accounts linked to your phone number</a> helps you audit the rest.</p>
         </div>
 
         <section class="faq-section" aria-labelledby="faq-title">
@@ -297,19 +298,19 @@
           <div class="faq">
             <details>
               <summary>Are public SMS inbox websites safe?</summary>
-              <p>No, not for any account you want to keep. Every text sent to the number appears on an open page. Anyone who visits can copy your code or request a password reset to the same number.</p>
+              <p>No, not for any account you want to keep. Every text sent to the number shows up on an open page. Anyone who visits can copy your code or request a password reset to the same number.</p>
             </details>
             <details>
               <summary>Can someone take over an account I verified with a shared number?</summary>
-              <p>Yes, if the account still uses that number for recovery. A stranger can enter the number on the reset page and read the code on the public site. The researchers behind the <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">Your Code is 0000</a> study describe this account takeover risk.</p>
+              <p>Yes, as long as the account still uses that number for recovery. A stranger can enter the number on the reset page and read the code on the public site. The researchers behind the <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">Your Code is 0000</a> study describe this account takeover risk.</p>
             </details>
             <details>
               <summary>Why do apps reject numbers from public inbox sites?</summary>
-              <p>Many of these numbers are VoIP lines, and platforms link VoIP to fraud. <a href="https://help.openai.com/en/articles/8983024" rel="noopener">OpenAI</a> does not support VoIP or Google Voice numbers. Microsoft says VoIP numbers cannot be added for sign-in or verification codes.</p>
+              <p>Many of these numbers are VoIP lines, meaning internet-based numbers, and platforms link VoIP to fraud. <a href="https://help.openai.com/en/articles/8983024" rel="noopener">OpenAI</a> doesn't support VoIP or Google Voice numbers. Microsoft says VoIP numbers can't be added for sign-in or verification codes.</p>
             </details>
             <details>
               <summary>What is a safer alternative to a public SMS inbox?</summary>
-              <p>Use a second number you control, an email sign-up, or an authenticator app or passkey where offered. Each keeps codes private to you. A number you control also lets you recover the account later.</p>
+              <p>Use a second number you control, an email sign-up, or an authenticator app or passkey where offered. Each one keeps your codes private. A number you control also lets you recover the account later.</p>
             </details>
           </div>
         </section>
@@ -348,7 +349,7 @@
           <li class="card">
             <p class="card-topic">Protection Guides</p>
             <h3><a href="/blog/second-number-for-sign-ups/">When to Use a Second Number for Sign-Ups (and When Not To)</a></h3>
-            <p>A second number protects your main line on low-stakes accounts. Learn which accounts qualify and which must stay put.</p>
+            <p>A second number protects your main line on low-stakes accounts. You'll learn which accounts qualify and which must stay put.</p>
           </li>
           <li class="card">
             <p class="card-topic">Verification Privacy</p>
@@ -358,7 +359,7 @@
           <li class="card">
             <p class="card-topic">Phone Number Risks</p>
             <h3><a href="/blog/recycled-phone-numbers/">Recycled Phone Numbers and Account Takeover</a></h3>
-            <p>Recycled numbers can hand your login codes to a stranger. Learn the FCC aging rules and what to do first.</p>
+            <p>Recycled numbers can hand your login codes to a stranger. You'll learn the FCC aging rules and what to do first.</p>
           </li>
         </ul>
       </div>

@@ -147,8 +147,8 @@
 
         <header class="article-header">
           <p class="eyebrow">Research &amp; Data</p>
-          <h1>Phone Verification Requirements Database</h1>
-          <p class="lead">Eight of the 17 platforms in this database always require a phone number. These include WhatsApp, Telegram, Signal, Yahoo Mail, Claude, Uber, Venmo, and Airbnb. The other nine ask only in some flows, or never. Every row links to the official help page I checked.</p>
+          <h1>Phone Verification Requirements Database: Who Wants Your Number?</h1>
+          <p class="lead">Eight of the 17 platforms in this database always require your phone number. They're WhatsApp, Telegram, Signal, Yahoo Mail, Claude, Uber, Venmo, and Airbnb. The other nine ask only in some situations, or never. Every row links to the official help page I checked, so you can see it yourself.</p>
           <div class="byline">
             <img src="/img/daniel-moore-320.webp" alt="Daniel Moore" width="48" height="48">
             <p>
@@ -159,13 +159,13 @@
         </header>
 
         <aside class="takeaways" aria-labelledby="takeaways-title">
-          <h2 id="takeaways-title">Key findings</h2>
+          <h2 id="takeaways-title">Key findings at a glance</h2>
           <ul>
-            <li>8 of 17 platforms (47%) always require a phone number: WhatsApp, Telegram, Signal, Yahoo Mail, Claude, Uber, Venmo, and Airbnb.</li>
-            <li>2 platforms usually ask (Apple Account, eBay), 6 ask only in specific situations, and 1 never requires one (Proton Mail).</li>
-            <li>All 3 messengers in the database tie the account to a phone number. Signal and Telegram let you limit who sees it.</li>
-            <li>Only 1 of 4 email providers (Yahoo Mail) requires a mobile number at signup. Google, Microsoft, and Proton offer other routes.</li>
-            <li>The two AI tools differ sharply. Claude requires a number from every new user, while OpenAI says ChatGPT generally does not.</li>
+            <li>8 of 17 platforms (47%) always require your phone number: WhatsApp, Telegram, Signal, Yahoo Mail, Claude, Uber, Venmo, and Airbnb.</li>
+            <li>2 platforms usually ask (Apple Account, eBay). 6 ask only in specific situations, and 1 never requires one (Proton Mail).</li>
+            <li>All 3 messengers here tie your account to a phone number. Signal and Telegram let you limit who sees it.</li>
+            <li>Only 1 of 4 email providers (Yahoo Mail) requires a mobile number when you sign up. Google, Microsoft, and Proton give you other ways in.</li>
+            <li>The two AI tools are very different. Claude requires a number from every new user. OpenAI says ChatGPT generally doesn't.</li>
           </ul>
         </aside>
 
@@ -174,15 +174,15 @@
           <ol>
             <li><a href="#database">Which platforms require a phone number?</a></li>
             <li><a href="#patterns">What patterns does the data show?</a></li>
-            <li><a href="#methodology">How the database is built</a></li>
-            <li><a href="#corrections">How to report a correction</a></li>
+            <li><a href="#methodology">How do I build the database?</a></li>
+            <li><a href="#corrections">Found a mistake? How to report a correction</a></li>
             <li><a href="#changelog">Changelog</a></li>
           </ol>
         </nav>
 
         <div class="article-body prose">
 <h2 id="database">Which platforms require a phone number?</h2>
-<p>WhatsApp, Telegram, Signal, Yahoo Mail, Claude, Uber, Venmo, and Airbnb always require one. Use the filter to show only those platforms, or only the ones where a number is not always required. The filter state is saved in the page address, so you can share a filtered view.</p>
+<p>WhatsApp, Telegram, Signal, Yahoo Mail, Claude, Uber, Venmo, and Airbnb always require one. Use the filter to see only those platforms, or only the ones where a number isn't always required. Your filter is saved in the page address, so you can share exactly what you're looking at.</p>
 
 <div class="db-filter" data-db-filter role="group" aria-label="Filter platforms by phone requirement">
   <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -203,55 +203,55 @@
       </tr>
     </thead>
     <tbody>
-      <tr data-required="always"><th scope="row"><a href="https://www.whatsapp.com/usernames-faq/" rel="noopener">WhatsApp</a></th><td><span class="tag tag-always">Always</span></td><td>At registration; WhatsApp says you still need a number to register and use it</td><td>Usernames let you control who sees your number; with a username, your number is not shared with a business you contact first</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="always"><th scope="row"><a href="https://telegram.org/faq" rel="noopener">Telegram</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; each phone number is a separate account</td><td>Visible only to your contacts by default; change it in Settings, Privacy and Security, Phone Number</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="always"><th scope="row"><a href="https://signal.org/blog/phone-number-privacy-usernames/" rel="noopener">Signal</a></th><td><span class="tag tag-always">Always</span></td><td>At signup</td><td>Number no longer visible to everyone you chat with by default, per a February 2024 update; usernames start chats without sharing it</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://support.apple.com/en-us/108647" rel="noopener">Apple Account</a></th><td><span class="tag tag-sometimes">Usually</span></td><td>Required on the web signup form; device setup and App Store flows may ask for it to verify identity and recover the account</td><td>Codes can go to <a href="https://support.apple.com/en-us/102660" rel="noopener">trusted devices</a>; optional <a href="https://support.apple.com/en-us/102637" rel="noopener">security keys</a> become the only way to sign in</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://support.google.com/accounts/answer/114129?hl=en" rel="noopener">Google Account</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Before you create an account or sign in, when Google needs to confirm you are a real person</td><td>A <a href="https://support.google.com/accounts/answer/13548313?hl=en" rel="noopener">passkey</a> can replace your password and the 2-Step Verification step</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://support.microsoft.com/en-us/account-billing/how-to-create-a-new-microsoft-account-a84675c3-3e9e-17cf-2911-3d56b15c0aaf" rel="noopener">Microsoft account</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Phone is one signup method; an email address works instead</td><td>Microsoft <a href="https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure" rel="noopener">recommends passkeys</a> and is phasing out SMS for personal accounts</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="always"><th scope="row"><a href="https://help.yahoo.com/kb/info-required-create-yahoo-account-sln14992.html" rel="noopener">Yahoo Mail</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; you <a href="https://help.yahoo.com/kb/SLN2056.html" rel="noopener">verify the mobile number</a> through onscreen prompts</td><td>The help page lists no alternative; the number serves verification and account recovery</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://proton.me/support/human-verification" rel="noopener">Proton Mail</a></th><td><span class="tag tag-sometimes">Never</span></td><td>SMS is one optional human check at signup, next to CAPTCHA and email</td><td>Choose CAPTCHA or email instead; Proton says it stores only a cryptographic hash of the number</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://discord.com/safety/360043653152-four-steps-to-a-super-safe-server" rel="noopener">Discord</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Servers set to the Highest verification level require a verified phone number</td><td>The level is set per server; lower levels need only a verified email and time checks</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://help.snapchat.com/hc/en-us/articles/7012333136788-How-to-Create-a-Snapchat-Account" rel="noopener">Snapchat</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Phone is the default at signup; you can tap to sign up with email instead</td><td>Opt out of being found by your number under <a href="https://help.snapchat.com/hc/en-us/articles/7012351597076-Why-does-Snap-ask-for-my-phone-number" rel="noopener">Mobile Number in Settings</a></td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://www.linkedin.com/help/linkedin/answer/a1337715" rel="noopener">LinkedIn</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>You may be asked at signup, or <a href="https://www.linkedin.com/help/linkedin/answer/a1342405" rel="noopener">when LinkedIn suspects abuse</a></td><td>The verification number is not visible by default; it may help others find you if they upload contacts</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like" rel="noopener">OpenAI ChatGPT</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Not generally required for ChatGPT; required for Codex when prompted and for your first API key</td><td>Codes go by SMS or, in some countries, WhatsApp; email or an authenticator app cannot replace the step</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="always"><th scope="row"><a href="https://support.claude.com/en/articles/8287232-verify-your-phone-number" rel="noopener">Anthropic Claude</a></th><td><span class="tag tag-always">Always</span></td><td>Every new account; there is no way to skip the step</td><td>No alternative offered; VoIP, Google Voice, app numbers, and landlines are refused; one number verifies at most three accounts</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="always"><th scope="row"><a href="https://help.uber.com/en/riders/article/how-do-i-create-an-uber-account--?nodeId=fdfc0273-f67e-4545-9885-f89d0ca0aacf" rel="noopener">Uber</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; a valid email address and phone number are both required</td><td>No phone-free option on the help page</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="always"><th scope="row"><a href="https://help.venmo.com/cs/articles/requirements-vhel170" rel="noopener">Venmo</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; you need a U.S. cell phone that receives short code texts</td><td>The number cannot be on file with another Venmo account; new computers trigger an <a href="https://help.venmo.com/cs/articles/phone-and-email-verification-vhel283" rel="noopener">SMS check</a></td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="always"><th scope="row"><a href="https://www.airbnb.com/help/article/277" rel="noopener">Airbnb</a></th><td><span class="tag tag-always">Always</span></td><td>Guests before their first reservation; hosts before listing a home</td><td>No phone-free option on the help page</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
-      <tr data-required="sometimes"><th scope="row"><a href="https://www.ebay.com/help/account/account-getting-started/setup-verify?id=4191" rel="noopener">eBay</a></th><td><span class="tag tag-sometimes">Usually</span></td><td>At registration, as contact details next to your address</td><td>Account verification itself runs by email, not SMS, per the help page</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://www.whatsapp.com/usernames-faq/" rel="noopener">WhatsApp</a></th><td><span class="tag tag-always">Always</span></td><td>At registration; WhatsApp says you still need a number to sign up and use it</td><td>Usernames let you control who sees your number; if you message a business first with a username, it doesn't get your number</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://telegram.org/faq" rel="noopener">Telegram</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; each phone number is a separate account</td><td>Only your contacts can see it by default; change this in Settings, Privacy and Security, Phone Number</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://signal.org/blog/phone-number-privacy-usernames/" rel="noopener">Signal</a></th><td><span class="tag tag-always">Always</span></td><td>At signup</td><td>Since a February 2024 update, your number is no longer visible to everyone you chat with by default; usernames let you start chats without sharing it</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://support.apple.com/en-us/108647" rel="noopener">Apple Account</a></th><td><span class="tag tag-sometimes">Usually</span></td><td>Required on the web signup form; device setup and the App Store may ask for it to confirm who you are and to recover the account</td><td>Codes can go to your <a href="https://support.apple.com/en-us/102660" rel="noopener">trusted devices</a>; if you add optional <a href="https://support.apple.com/en-us/102637" rel="noopener">security keys</a>, they become the only way to sign in</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://support.google.com/accounts/answer/114129?hl=en" rel="noopener">Google Account</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Before you create an account or sign in, when Google needs to confirm you're a real person</td><td>A <a href="https://support.google.com/accounts/answer/13548313?hl=en" rel="noopener">passkey</a> can replace your password and the 2-Step Verification step</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://support.microsoft.com/en-us/account-billing/how-to-create-a-new-microsoft-account-a84675c3-3e9e-17cf-2911-3d56b15c0aaf" rel="noopener">Microsoft account</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Phone is one way to sign up; an email address works instead</td><td>Microsoft <a href="https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure" rel="noopener">recommends passkeys</a> and is phasing out SMS for personal accounts</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://help.yahoo.com/kb/info-required-create-yahoo-account-sln14992.html" rel="noopener">Yahoo Mail</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; you <a href="https://help.yahoo.com/kb/SLN2056.html" rel="noopener">verify the mobile number</a> by following the prompts on screen</td><td>The help page lists no alternative; the number is used for verification and account recovery</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://proton.me/support/human-verification" rel="noopener">Proton Mail</a></th><td><span class="tag tag-sometimes">Never</span></td><td>SMS is one optional way to prove you're human at signup, next to CAPTCHA and email</td><td>Pick CAPTCHA or email instead; Proton says it stores only a cryptographic hash of the number, a scrambled version rather than the number itself</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://discord.com/safety/360043653152-four-steps-to-a-super-safe-server" rel="noopener">Discord</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Servers set to the Highest verification level require a verified phone number</td><td>Each server sets its own level; lower levels need only a verified email and time checks</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://help.snapchat.com/hc/en-us/articles/7012333136788-How-to-Create-a-Snapchat-Account" rel="noopener">Snapchat</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Phone is the default at signup, but you can tap to sign up with email instead</td><td>Opt out of being found by your number under <a href="https://help.snapchat.com/hc/en-us/articles/7012351597076-Why-does-Snap-ask-for-my-phone-number" rel="noopener">Mobile Number in Settings</a></td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://www.linkedin.com/help/linkedin/answer/a1337715" rel="noopener">LinkedIn</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>You may be asked at signup, or <a href="https://www.linkedin.com/help/linkedin/answer/a1342405" rel="noopener">when LinkedIn suspects abuse</a></td><td>Your verification number isn't visible by default; it may help others find you if they upload their contacts</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like" rel="noopener">OpenAI ChatGPT</a></th><td><span class="tag tag-sometimes">Sometimes</span></td><td>Not generally required for ChatGPT; required for Codex when prompted and for your first API key</td><td>Codes come by SMS or, in some countries, WhatsApp; email or an authenticator app can't replace this step</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://support.claude.com/en/articles/8287232-verify-your-phone-number" rel="noopener">Anthropic Claude</a></th><td><span class="tag tag-always">Always</span></td><td>Every new account; you can't skip this step</td><td>No alternative offered; VoIP, Google Voice, app numbers, and landlines are refused; one number can verify up to three accounts</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://help.uber.com/en/riders/article/how-do-i-create-an-uber-account--?nodeId=fdfc0273-f67e-4545-9885-f89d0ca0aacf" rel="noopener">Uber</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; you need both a valid email address and a phone number</td><td>The help page shows no option without a phone</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://help.venmo.com/cs/articles/requirements-vhel170" rel="noopener">Venmo</a></th><td><span class="tag tag-always">Always</span></td><td>At signup; you need a U.S. cell phone that can receive short code texts</td><td>The number can't already be on file with another Venmo account; using a new computer triggers an <a href="https://help.venmo.com/cs/articles/phone-and-email-verification-vhel283" rel="noopener">SMS check</a></td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="always"><th scope="row"><a href="https://www.airbnb.com/help/article/277" rel="noopener">Airbnb</a></th><td><span class="tag tag-always">Always</span></td><td>Guests before their first reservation; hosts before listing a home</td><td>The help page shows no option without a phone</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
+      <tr data-required="sometimes"><th scope="row"><a href="https://www.ebay.com/help/account/account-getting-started/setup-verify?id=4191" rel="noopener">eBay</a></th><td><span class="tag tag-sometimes">Usually</span></td><td>At registration, as part of your contact details along with your address</td><td>The help page says account verification itself happens by email, not SMS</td><td><time datetime="2026-12-08">Dec 8, 2026</time></td></tr>
     </tbody>
   </table>
 </div>
 <p class="visually-hidden" aria-live="polite" data-db-status></p>
 
 <h2 id="patterns">What patterns does the data show?</h2>
-<p>The strongest pattern is that services tied to messaging, money, or physical trips require a number. All three messengers, plus Uber, Venmo, and Airbnb, ask before you can use the core service. Those six make up most of the eight "Always" rows.</p>
-<p>Email providers split. Yahoo Mail needs a mobile number at signup. Google asks only when it needs to confirm you are a real person, and Microsoft accepts an email address. Proton offers CAPTCHA and email as alternatives to SMS.</p>
-<p>AI tools show the widest gap. Claude requires phone verification for all new users and refuses VoIP numbers. OpenAI says ChatGPT generally does not need it, but Codex and the first API key do.</p>
-<p>Where a number is required, privacy controls still matter. Signal hides it by default, and Telegram limits it to your contacts. WhatsApp usernames give you control over who sees it. For the bigger picture, read my guide to <a href="/">phone verification privacy</a> and <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</p>
-<div class="callout"><p class="callout-title">Note</p><p>A platform that does not require a number may still recommend one for recovery. Consider an authenticator app or a passkey first. My comparison of <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a> explains the trade-offs.</p></div>
+<p>The clearest pattern? Services tied to messaging, money, or physical trips require a number. All three messengers, plus Uber, Venmo, and Airbnb, ask before you can use the main service. Those six make up most of the eight "Always" rows.</p>
+<p>Email providers are split. Yahoo Mail needs a mobile number at signup. Google asks only when it needs to confirm you're a real person, and Microsoft accepts an email address. Proton offers CAPTCHA, a quick test that proves you're human, and email as alternatives to SMS.</p>
+<p>AI tools show the widest gap. Claude requires phone verification for all new users and refuses VoIP numbers. VoIP numbers run over the internet instead of a regular phone line. OpenAI says ChatGPT generally doesn't need it, but Codex and the first API key (a developer access code) do.</p>
+<p>Even when a number is required, privacy controls still matter. Signal hides it by default, and Telegram limits it to your contacts. WhatsApp usernames give you control over who sees it. For the bigger picture, read my guide to <a href="/">phone verification privacy</a> and <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</p>
+<div class="callout"><p class="callout-title">Good to know</p><p>A platform that doesn't require a number may still suggest one for account recovery. Before you add it, consider an authenticator app or a passkey. My comparison of <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a> explains the trade-offs.</p></div>
 
-<h2 id="methodology">How the database is built</h2>
-<p>Each verdict comes from the platform's own help page, which I read before publication. I do not rely on forum posts, reviews, or third-party guides. The link in the Platform column is the page I checked on the date shown.</p>
-<h3>What each verdict means</h3>
+<h2 id="methodology">How do I build the database?</h2>
+<p>Each verdict comes from the platform's own help page, which I read before publishing. I don't rely on forum posts, reviews, or third-party guides. The link in the Platform column is the exact page I checked, on the date shown.</p>
+<h3>What does each verdict mean?</h3>
 <ul>
-  <li><strong>Always.</strong> You cannot use the core service without a verified phone number.</li>
-  <li><strong>Usually.</strong> The main signup flow asks for a number, but the help page shows exceptions.</li>
-  <li><strong>Sometimes.</strong> A number is asked only in specific situations, such as risk checks or certain features.</li>
-  <li><strong>Never.</strong> The help page offers a route that avoids giving a phone number.</li>
+  <li><strong>Always.</strong> You can't use the main service without a verified phone number.</li>
+  <li><strong>Usually.</strong> The main signup steps ask for a number, but the help page shows exceptions.</li>
+  <li><strong>Sometimes.</strong> You're asked for a number only in specific situations, like risk checks or certain features.</li>
+  <li><strong>Never.</strong> The help page offers a way in that doesn't need your phone number.</li>
 </ul>
-<p>The filter groups Usually, Sometimes, and Never under "Not always required." Requirements can vary by country, app version, and account history. The table reflects what each help page says, not every possible flow.</p>
-<h3>What I leave out</h3>
-<p>If I cannot load a platform's help page, or the page does not answer clearly, the platform is not listed. That is why some well-known services are missing from this first version. I prefer a shorter table to a guess.</p>
-<h3>How updates work</h3>
-<p>I re-check a row when a platform changes its rules or a reader reports a change. Each row then gets a new date in the Source checked column. The full process is in my <a href="/about/methodology/">research methodology</a>.</p>
+<p>The filter groups Usually, Sometimes, and Never under "Not always required." Requirements can differ by country, app version, and account history. The table shows what each help page says, not every possible path.</p>
+<h3>What do I leave out?</h3>
+<p>If I can't load a platform's help page, or it doesn't give a clear answer, I don't list the platform. That's why some well-known services are missing from this first version. I'd rather show you a shorter table than a guess.</p>
+<h3>How do updates work?</h3>
+<p>I re-check a row when a platform changes its rules or a reader reports a change. That row then gets a new date in the Source checked column. You'll find the full process in my <a href="/about/methodology/">research methodology</a>.</p>
 
-<h2 id="corrections">How to report a correction</h2>
-<p>Send corrections through the <a href="/contact/">contact form</a> and choose the topic "Research tip." Include the platform name and a link to the official page that shows the change. I check every report against the primary source before I update the table.</p>
+<h2 id="corrections">Found a mistake? How to report a correction</h2>
+<p>Spotted something out of date? Send it through the <a href="/contact/">contact form</a> and pick the topic "Research tip." Include the platform name and a link to the official page that shows the change. I check every report against the primary source before I update the table.</p>
 
 <h2 id="changelog">Changelog</h2>
-<p>Every change to the database is listed here, newest first.</p>
+<p>Every change to the database is listed here, with the newest first.</p>
 <ul>
   <li><strong><time datetime="2026-12-08">December 8, 2026</time>: first public version.</strong> 17 platforms, each checked against its official help page.</li>
 </ul>
@@ -292,7 +292,7 @@
           <img src="/img/daniel-moore-320.webp" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
           <div>
             <h2 id="author-box-title">About the author</h2>
-            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He checks every entry against the platform's official help pages and updates it when rules change. Read the <a href="/about/methodology/">research methodology</a>.</p>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He checks every entry against the platform's official help pages and updates it when rules change. Want to see how he works? Read the <a href="/about/methodology/">research methodology</a>.</p>
           </div>
         </section>
       </div>
@@ -300,22 +300,22 @@
 
     <section class="section section-alt" aria-labelledby="related-title">
       <div class="container">
-        <h2 id="related-title">Related research</h2>
+        <h2 id="related-title">Related research you might like</h2>
         <ul class="card-grid card-grid-3">
           <li class="card">
             <p class="card-topic">Verification Privacy</p>
             <h3><a href="/blog/why-platforms-ask-for-your-phone-number/">Why Platforms Ask for Your Phone Number</a></h3>
-            <p>Spam control, account recovery, 2FA, contact discovery, and ads, with the FTC evidence.</p>
+            <p>Spam control, account recovery, 2FA, contact discovery, and ads. You also get the FTC evidence.</p>
           </li>
           <li class="card">
             <p class="card-topic">Verification Privacy</p>
             <h3><a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs Authenticator Apps vs Passkeys</a></h3>
-            <p>What NIST SP 800-63B-4 and CISA say about each second factor.</p>
+            <p>What NIST SP 800-63B-4 and CISA say about each second login step.</p>
           </li>
           <li class="card">
             <p class="card-topic">Research &amp; Data</p>
             <h3><a href="/research/">All research from Phone Privacy Lab</a></h3>
-            <p>The research hub, related data articles, and a tracker of key phone security rules.</p>
+            <p>The research hub, related data articles, and a tracker of the key phone security rules.</p>
           </li>
         </ul>
       </div>

@@ -41,7 +41,7 @@
     {
       "@type": "BlogPosting",
       "@id": "https://phoneprivacylab.com/blog/sms-2fa-vs-authenticator-apps/#article",
-      "headline": "SMS 2FA vs Authenticator Apps vs Passkeys",
+      "headline": "SMS 2FA vs Authenticator Apps vs Passkeys: Which Should You Use?",
       "description": "SMS 2FA vs authenticator app vs passkeys: how each works, what NIST SP 800-63B-4 and CISA say, and how to switch without locking yourself out.",
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
@@ -106,7 +106,7 @@
           "name": "Is SMS two-factor authentication safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SMS two-factor authentication is safer than a password alone, but it is the weakest common second factor. CISA lists SMS codes as vulnerable to phishing, SS7 exploitation, and SIM swap attacks. NIST SP 800-63B-4 marks phone network codes as a restricted authenticator. Use it only until you can add an app or passkey."
+            "text": "It's safer than a password alone, but it's the weakest common second factor. CISA lists SMS codes as vulnerable to phishing, SS7 exploitation, and SIM swap attacks. NIST SP 800-63B-4 marks phone network codes as a restricted authenticator. Use it only until you can add an app or passkey."
           }
         },
         {
@@ -114,7 +114,7 @@
           "name": "Are authenticator apps phishing-proof?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, authenticator apps are not phishing-proof. NIST SP 800-63B-4 states that OTP authentication is not phishing-resistant, because you type the code by hand. A fake login page can capture your password and your 6-digit code together. CISA describes this as a widely used technique. Apps do remove SIM swap risk."
+            "text": "No, authenticator apps aren't phishing-proof. NIST SP 800-63B-4 states that OTP authentication isn't phishing-resistant, because you type the code by hand. A fake login page can capture your password and your 6-digit code together, a widely used technique per CISA. Apps do remove SIM swap risk, though."
           }
         },
         {
@@ -122,7 +122,7 @@
           "name": "Are passkeys better than 2FA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Passkeys are better than SMS or app codes against phishing. The FIDO Alliance describes passkeys as always strong and phishing-resistant. This is because each key works only with the site that created it. On Google accounts, signing in with a passkey skips the separate second step entirely. Keep a backup sign-in method for recovery."
+            "text": "Yes, passkeys beat SMS or app codes against phishing. Each key works only with the site that created it. The FIDO Alliance describes passkeys as always strong and phishing-resistant. On Google accounts, signing in with a passkey skips the separate second step, but keep a backup for recovery."
           }
         },
         {
@@ -138,7 +138,7 @@
           "name": "Should I remove my phone number after adding an authenticator app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Remove the phone number as a 2FA fallback when the service allows it and you have backup codes stored safely. A number left as a fallback lets SIM swap attackers skip your stronger method. Some services still need the number for account recovery, so decide account by account."
+            "text": "Remove it as a 2FA fallback when the service allows it and your backup codes are stored safely. A number left as a fallback lets SIM swap attackers skip your stronger method. Some services still need the number for account recovery, so decide account by account."
           }
         }
       ]
@@ -197,9 +197,9 @@
 
         <header class="article-header">
           <p class="eyebrow">Verification Privacy</p>
-          <h1>SMS 2FA vs Authenticator Apps vs Passkeys</h1>
-          <p class="lead">In the SMS 2FA vs authenticator app debate, the app wins on SIM swap exposure, but neither stops phishing. Only FIDO passkeys and hardware security keys are phishing-resistant, according to NIST and CISA. SMS codes still beat having no second factor, so upgrade carefully rather than switching 2FA off.</p>
-          <div class="byline">
+          <h1>SMS 2FA vs Authenticator Apps vs Passkeys: Which Should You Use?</h1>
+          <p class="lead">Torn between SMS 2FA and an authenticator app? Here's the short version: the app wins on SIM swap exposure, but neither one stops phishing. According to NIST and CISA, only FIDO passkeys and hardware security keys are phishing-resistant. SMS codes still beat having no second factor, so upgrade carefully instead of switching 2FA off.</p>
+<div class="byline">
             <img src="/img/daniel-moore-320.webp" alt="Daniel Moore" width="48" height="48">
             <p>
               By <a href="/about/" rel="author">Daniel Moore</a>, Privacy &amp; SMS Verification Researcher<br>
@@ -212,49 +212,49 @@
           <h2 id="takeaways-title">Key takeaways</h2>
           <ul>
             <li>NIST SP 800-63B-4 classifies SMS and voice codes over the phone network as a <strong>restricted</strong> authenticator.</li>
-            <li>Authenticator apps remove SIM swap and SS7 risk, but CISA lists app-based codes as vulnerable to phishing.</li>
-            <li>CISA calls FIDO/WebAuthn the only widely available phishing-resistant authentication, which covers passkeys and hardware security keys.</li>
-            <li>CISA states that any form of MFA is better than no MFA. Keep SMS until a stronger method is working.</li>
-            <li>Add the new method and save backup codes before you remove your phone number, never the other way around.</li>
+            <li>Authenticator apps remove SIM swap and SS7 risk. But CISA lists app-based codes as vulnerable to phishing.</li>
+            <li>CISA calls FIDO/WebAuthn the only widely available phishing-resistant authentication. That covers passkeys and hardware security keys.</li>
+            <li>CISA states that any form of MFA is better than no MFA. So keep SMS until a stronger method is working.</li>
+            <li>Add the new method and save backup codes before you remove your phone number. Never do it the other way around.</li>
           </ul>
-        </aside>
+</aside>
 
         <nav class="toc" aria-labelledby="toc-title">
           <h2 id="toc-title">On this page</h2>
           <ol>
-            <li><a href="#how-each-second-factor-works">How each second factor works</a></li>
+            <li><a href="#how-each-second-factor-works">How does each second factor work?</a></li>
             <li><a href="#sms-2fa-vs-authenticator-app-vs-passkeys-side-by-side">SMS 2FA vs authenticator app vs passkeys: side by side</a></li>
             <li><a href="#what-nist-sp-800-63b-4-says-about-sms-codes">What NIST SP 800-63B-4 says about SMS codes</a></li>
             <li><a href="#what-cisa-and-the-fido-alliance-recommend">What CISA and the FIDO Alliance recommend</a></li>
             <li><a href="#is-sms-2fa-safe-why-it-still-beats-no-2fa">Is SMS 2FA safe? Why it still beats no 2FA</a></li>
             <li><a href="#the-privacy-cost-of-sms-2fa">The privacy cost of SMS 2FA</a></li>
             <li><a href="#how-to-switch-from-sms-to-an-app-or-passkey-without-getting">How to switch from SMS to an app or passkey without getting locked out</a></li>
-            <li><a href="#what-happens-if-you-lose-the-phone-with-your-authenticator">What happens if you lose the phone with your authenticator</a></li>
+            <li><a href="#what-happens-if-you-lose-the-phone-with-your-authenticator">What happens if you lose the phone with your authenticator?</a></li>
             <li><a href="#passkeys-vs-2fa-which-method-should-you-use">Passkeys vs 2FA: which method should you use?</a></li>
           </ol>
-        </nav>
+</nav>
 
         <div class="article-body prose">
-<h2 id="how-each-second-factor-works">How each second factor works</h2>
-<p>Each two-factor method proves you hold something beyond your password, but they prove it in different ways. The differences decide which attacks each one stops. Here are the five methods you will meet on consumer accounts.</p>
+<h2 id="how-each-second-factor-works">How does each second factor work?</h2>
+<p>Two-factor authentication, or 2FA, means proving you have something besides your password. Each method proves it in a different way, and those differences decide which attacks it stops. Here are the five methods you'll run into on consumer accounts.</p>
 
 <h3>SMS and voice codes</h3>
-<p>The service sends a one-time code to your phone number by text or voice call. Google's 2-Step Verification, for example, sends <a href="https://support.google.com/accounts/answer/185839" rel="noopener">a 6-digit code to a number you provided earlier</a>. The code travels over the carrier network, so whoever controls the number receives it.</p>
+<p>The service sends a one-time code to your phone number by text or voice call. Google's 2-Step Verification, for example, sends <a href="https://support.google.com/accounts/answer/185839" rel="noopener">a 6-digit code to a number you provided earlier</a>. The code travels over the carrier network, so whoever controls the number gets it.</p>
 
 <h3>TOTP authenticator apps</h3>
-<p>An authenticator app computes codes locally from a shared secret and the current time. The algorithm is TOTP, defined in <a href="https://www.rfc-editor.org/rfc/rfc6238" rel="noopener">IETF RFC 6238 (May 2011)</a>, with a default time step of 30 seconds. You scan a QR code once, and the app and the site then generate matching codes. Google notes its Authenticator app <a href="https://support.google.com/accounts/answer/1066447" rel="noopener">still generates codes without internet or mobile service</a>.</p>
+<p>An authenticator app calculates codes right on your phone from a shared secret and the current time. The method is TOTP, defined in <a href="https://www.rfc-editor.org/rfc/rfc6238" rel="noopener">IETF RFC 6238 (May 2011)</a>, with a default time step of 30 seconds. You scan a QR code once, and then the app and the site generate matching codes. Google notes its Authenticator app <a href="https://support.google.com/accounts/answer/1066447" rel="noopener">still generates codes without internet or mobile service</a>.</p>
 
 <h3>Push approvals</h3>
 <p>A push approval sends a prompt to an app on your signed-in phone, and you tap to approve. CISA warns that plain push is open to <a href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf" rel="noopener">"push bombing,"</a> where attackers spam prompts until a user taps Accept. Number matching adds a step: you type a number shown on the login screen into the app.</p>
 
 <h3>Hardware security keys</h3>
-<p>A hardware security key is a small physical device that signs a cryptographic challenge from the site. CISA describes these as "roaming" FIDO authenticators that connect over USB or NFC. The key never reveals a code you could type into a fake page.</p>
+<p>A hardware security key is a small physical device that signs a cryptographic challenge from the site. In plain words, it does a math check that only works with the real site. CISA describes these as "roaming" FIDO authenticators that connect over USB or NFC. The key never reveals a code you could type into a fake page.</p>
 
 <h3>Passkeys</h3>
-<p>A passkey is a FIDO credential that replaces the password with a public and private key pair. The <a href="https://fidoalliance.org/passkeys/" rel="noopener">FIDO Alliance</a> says a passkey can live on a phone, a computer, or a hardware security key. You unlock it the same way you unlock your device, and biometric data stays on the device. Passkeys can sync across your devices or stay bound to one device.</p>
+<p>A passkey is a FIDO credential that replaces your password with a public and private key pair. The <a href="https://fidoalliance.org/passkeys/" rel="noopener">FIDO Alliance</a> says a passkey can live on a phone, a computer, or a hardware security key. You unlock it the same way you unlock your device, and biometric data stays on the device. Passkeys can sync across your devices or stay bound to one device.</p>
 
 <h2 id="sms-2fa-vs-authenticator-app-vs-passkeys-side-by-side">SMS 2FA vs authenticator app vs passkeys: side by side</h2>
-<p>The table compares methods on the risks that matter most for a personal account. Ratings come from the CISA fact sheet, NIST SP 800-63B-4, and the FIDO Alliance, not from my own testing.</p>
+<p>The table compares the methods on the risks that matter most for a personal account. Ratings come from the CISA fact sheet, NIST SP 800-63B-4, and the FIDO Alliance, not from my own testing.</p>
 <div class="table-wrap">
 <table>
 <caption>How common second factors compare on five practical risks</caption>
@@ -312,84 +312,84 @@
 </tbody>
 </table>
 </div>
-<p>CISA's own ranking places app codes and push with number matching above plain push. It places SMS and voice last, as a "last resort" option.</p>
+<p>CISA's own ranking puts app codes and push with number matching above plain push. It puts SMS and voice last, as a "last resort" option.</p>
 
 <h2 id="what-nist-sp-800-63b-4-says-about-sms-codes">What NIST SP 800-63B-4 says about SMS codes</h2>
-<p>NIST classifies codes sent over the phone network as a restricted authenticator. The current revision, <a href="https://csrc.nist.gov/pubs/sp/800/63/b/4/final" rel="noopener">SP 800-63B-4, was finalized in July 2025</a>. Section 3.1.3.3 says <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">"Use of the PSTN for out-of-band verification is restricted"</a>. PSTN means the public phone network, which covers both SMS and voice codes.</p>
-<p>Restricted does not mean banned. Under the guideline, a service that offers phone codes must do three things:</p>
+<p>NIST, the US standards agency, classifies codes sent over the phone network as a restricted authenticator. The current revision, <a href="https://csrc.nist.gov/pubs/sp/800/63/b/4/final" rel="noopener">SP 800-63B-4, was finalized in July 2025</a>. Section 3.1.3.3 says <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">"Use of the PSTN for out-of-band verification is restricted"</a>. PSTN means the public phone network, which covers both SMS and voice codes.</p>
+<p>Restricted doesn't mean banned. Under the guideline, a service that offers phone codes must do three things:</p>
 <ul>
-<li>Offer at least one alternative authenticator that is not restricted.</li>
+<li>Offer at least one alternative authenticator that isn't restricted.</li>
 <li>Give subscribers meaningful notice about the security risks of the restricted method.</li>
 <li>Develop a migration plan in case phone codes become unacceptable in the future.</li>
 </ul>
 <p>NIST's threat table describes the SIM swap scenario directly. An attacker who convinces the mobile operator to redirect the phone receives the SMS secret. NIST also says verifiers should watch for risk signals such as SIM change, device swap, and number porting.</p>
 
 <h3>NIST on phishing resistance</h3>
-<p>NIST draws a hard line: any method where you type a code by hand is not phishing-resistant. The guideline states that "OTP authentication is not phishing-resistant" and neither is out-of-band authentication. At Authentication Assurance Level 2 (AAL2), verifiers must offer at least one phishing-resistant option. AAL3 requires a phishing-resistant authenticator.</p>
-<p>Appendix B allows syncable authenticators, which include synced passkeys, at up to AAL2. Their keys are bound to the domain that created them. That binding is why a fake site cannot use them. AAL3 forbids syncable authenticators, so the highest level needs device-bound keys.</p>
+<p>NIST draws a hard line: any method where you type a code by hand isn't phishing-resistant. The guideline states that "OTP authentication is not phishing-resistant" and neither is out-of-band authentication. OTP just means a one-time password, like a 6-digit code. At Authentication Assurance Level 2 (AAL2), verifiers must offer at least one phishing-resistant option, and AAL3 requires one.</p>
+<p>Appendix B allows syncable authenticators, which include synced passkeys, at up to AAL2. Their keys are bound to the domain that created them. That binding is why a fake site can't use them. AAL3 forbids syncable authenticators, so the highest level needs device-bound keys.</p>
 
 <h2 id="what-cisa-and-the-fido-alliance-recommend">What CISA and the FIDO Alliance recommend</h2>
-<p>CISA calls phishing-resistant MFA "the gold standard" and urges migration to it as a high priority. Its October 2022 fact sheet adds that FIDO/WebAuthn is the only widely available phishing-resistant authentication. That category covers both passkeys and hardware security keys.</p>
-<p>CISA also explains why typed codes fail. In a widely used technique, a fake login portal collects the password and the 6-digit code from the authenticator app. The attacker then uses both on the real site before the code expires.</p>
+<p>CISA, the US cybersecurity agency, calls phishing-resistant MFA "the gold standard" and urges moving to it as a high priority. Its October 2022 fact sheet adds that FIDO/WebAuthn is the only widely available phishing-resistant authentication. That category covers both passkeys and hardware security keys.</p>
+<p>CISA also explains why typed codes fail. In a widely used technique, a fake login portal collects your password and the 6-digit code from your authenticator app. The attacker then uses both on the real site before the code expires.</p>
 <p>The FIDO Alliance states that passkeys are "always strong and phishing-resistant." It also says device-bound passkeys on hardware security keys offer the highest security assurance. For most people, that means synced passkeys for convenience and a hardware key for the most valuable accounts.</p>
 
 <h2 id="is-sms-2fa-safe-why-it-still-beats-no-2fa">Is SMS 2FA safe? Why it still beats no 2FA</h2>
-<p>SMS 2FA is not safe against targeted attacks, but it is far better than a password alone. CISA states that "any form of MFA is better than no MFA." Its fact sheet says SMS can serve as a temporary solution during a move to stronger MFA.</p>
-<p>With MFA on, a compromised password alone no longer opens the account, CISA explains. An SMS code also blocks password spraying, which CISA names as one technique MFA stops. The attacker then needs your number, through a SIM swap, SS7 abuse, or a phishing page.</p>
-<p>My recommendation: never turn off SMS 2FA just because it is weak. Turn it off only after a stronger method is active and tested. If you stay on SMS for now, lock down your carrier account using my <a href="/blog/sim-swap-protection/">SIM swap protection playbook</a>.</p>
+<p>SMS 2FA isn't safe against targeted attacks, but it's far better than a password alone. CISA states that "any form of MFA is better than no MFA." MFA, or multi-factor authentication, is the broader name for 2FA. Its fact sheet says SMS can serve as a temporary solution while you move to stronger MFA.</p>
+<p>With MFA on, a stolen password alone no longer opens the account, CISA explains. An SMS code also blocks password spraying, which CISA names as one technique MFA stops. The attacker then needs your number, through a SIM swap, SS7 abuse, or a phishing page.</p>
+<p>So here's my advice: never turn off SMS 2FA just because it's weak. Turn it off only after a stronger method is active and tested. If you stay on SMS for now, lock down your carrier account with my <a href="/blog/sim-swap-protection/">SIM swap protection playbook</a>.</p>
 
 <div class="callout callout-warning"><p class="callout-title">Warning</p><p>A phone number left on the account as a fallback can undo your upgrade. If an attacker can pick "send a text instead," your passkey only protects the front door.</p></div>
 
 <h2 id="the-privacy-cost-of-sms-2fa">The privacy cost of SMS 2FA</h2>
 <p>SMS 2FA ties every protected account to your phone number. That one number becomes a shared identifier across every service that holds it. I cover the business reasons in <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</p>
-<p>Numbers also change hands. If you drop a number, the carrier can reassign it, and the next owner may receive your codes. The risks are explained in <a href="/blog/recycled-phone-numbers/">recycled phone numbers and account takeover</a>. An authenticator app or passkey has no number to recycle, which is a real gain for <a href="/">phone verification privacy</a>.</p>
+<p>Numbers also change hands. If you drop a number, the carrier can reassign it, and the next owner may get your codes. I explain those risks in <a href="/blog/recycled-phone-numbers/">recycled phone numbers and account takeover</a>. An authenticator app or passkey has no number to recycle, which is a real gain for <a href="/">phone verification privacy</a>.</p>
 
 <h2 id="how-to-switch-from-sms-to-an-app-or-passkey-without-getting">How to switch from SMS to an app or passkey without getting locked out</h2>
-<p>The safe order is to add the new method first, confirm it works, and only then remove SMS. Follow these steps on each important account, starting with your primary email.</p>
+<p>The safe order is simple: add the new method first, confirm it works, and only then remove SMS. Follow these steps on each important account, starting with your primary email.</p>
 <ol>
-<li><strong>Start with email.</strong> Your email account resets most other passwords, so upgrade it first.</li>
+<li><strong>Start with email.</strong> Your email account resets most of your other passwords, so upgrade it first.</li>
 <li><strong>Add a passkey or authenticator app.</strong> Open the account's security settings and enroll the new method. Keep SMS active for now.</li>
 <li><strong>Save backup codes.</strong> Google provides a set of 10 single-use backup codes, and each works once. Generating a new set deactivates the old one, so store the latest set offline.</li>
 <li><strong>Register a second device.</strong> Add a passkey on a second device or a second hardware key. If you use Google Authenticator, consider syncing codes to your Google Account so they restore on a new phone.</li>
-<li><strong>Test a full sign-in.</strong> Sign out, then sign back in using only the new method. Do this before touching SMS.</li>
+<li><strong>Test a full sign-in.</strong> Sign out, then sign back in using only the new method. Do this before you touch SMS.</li>
 <li><strong>Remove the phone number as a 2FA fallback.</strong> Do this where the service allows it. Some services keep the number for account recovery, which I treat as a separate decision.</li>
 <li><strong>Repeat for financial, cloud storage, and social accounts.</strong> Note which ones still require SMS.</li>
 </ol>
 
 <h3>Keep the number for recovery or remove it?</h3>
-<p>Keeping a recovery number trades some SIM swap risk for an easier way back into the account. I recommend removing it from accounts where you hold two passkeys or keys plus backup codes. Keep it where it is the only recovery path, and protect it with a carrier PIN or port-out lock.</p>
+<p>Keeping a recovery number trades some SIM swap risk for an easier way back into your account. I recommend removing it from accounts where you hold two passkeys or keys plus backup codes. Keep it where it's the only recovery path, and protect it with a carrier PIN or port-out lock.</p>
 
-<h2 id="what-happens-if-you-lose-the-phone-with-your-authenticator">What happens if you lose the phone with your authenticator</h2>
-<p>You recover with whatever backup you set up beforehand, which is why step 3 matters. Google lets you sign in with a backup code when your phone is gone. Google Authenticator codes synced to your Google Account reappear when you sign in on a new phone.</p>
-<p>Unsynced codes are a harder case. Google's help page says you must visit each site, remove the old codes, and link the new device. For passkeys, the FIDO Alliance says a hardware security key can serve as a recovery credential. That matters if you lose every synced device.</p>
+<h2 id="what-happens-if-you-lose-the-phone-with-your-authenticator">What happens if you lose the phone with your authenticator?</h2>
+<p>You recover with whatever backup you set up beforehand, which is why step 3 matters so much. Google lets you sign in with a backup code when your phone is gone. Google Authenticator codes synced to your Google Account reappear when you sign in on a new phone.</p>
+<p>Unsynced codes are harder. Google's help page says you must visit each site, remove the old codes, and link the new device. For passkeys, the FIDO Alliance says a hardware security key can serve as a recovery credential. That matters if you lose every synced device.</p>
 <div class="callout"><p class="callout-title">Note</p><p>Google also advises securing a lost phone right away, for example with a remote wipe. That stops anyone from reading codes stored on it.</p></div>
 
 <h2 id="passkeys-vs-2fa-which-method-should-you-use">Passkeys vs 2FA: which method should you use?</h2>
 <p>Use a passkey wherever a service offers one, and an authenticator app everywhere else. On Google accounts, signing in with a passkey <a href="https://support.google.com/accounts/answer/185839" rel="noopener">bypasses the separate second step</a>, because the passkey already proves possession. So the passkeys vs 2FA question is less a contest than an upgrade path.</p>
-<p>Here is how I rank the options for a typical personal account:</p>
+<p>Here's how I rank the options for a typical personal account:</p>
 <ul>
 <li><strong>Best:</strong> passkeys or hardware security keys, with at least two registered per account.</li>
 <li><strong>Good:</strong> a TOTP authenticator app, or push approval with number matching.</li>
-<li><strong>Acceptable for now:</strong> plain push approvals, if you never approve a prompt you did not start.</li>
+<li><strong>Acceptable for now:</strong> plain push approvals, if you never approve a prompt you didn't start.</li>
 <li><strong>Last resort:</strong> SMS or voice codes, which CISA describes the same way.</li>
 </ul>
 <p>Accounts that hold money, email, or cloud backups deserve the top tier first. Everything else can follow over a few weeks.</p>
         </div>
 
-        <section class="faq-section" aria-labelledby="faq-title">
+<section class="faq-section" aria-labelledby="faq-title">
           <h2 id="faq-title">Frequently asked questions</h2>
           <div class="faq">
             <details>
               <summary>Is SMS two-factor authentication safe?</summary>
-              <p>SMS two-factor authentication is safer than a password alone, but it is the weakest common second factor. CISA lists SMS codes as vulnerable to phishing, SS7 exploitation, and SIM swap attacks. NIST SP 800-63B-4 marks phone network codes as a restricted authenticator. Use it only until you can add an app or passkey.</p>
+              <p>It's safer than a password alone, but it's the weakest common second factor. CISA lists SMS codes as vulnerable to phishing, SS7 exploitation, and SIM swap attacks. NIST SP 800-63B-4 marks phone network codes as a restricted authenticator. Use it only until you can add an app or passkey.</p>
             </details>
             <details>
               <summary>Are authenticator apps phishing-proof?</summary>
-              <p>No, authenticator apps are not phishing-proof. NIST SP 800-63B-4 states that OTP authentication is not phishing-resistant, because you type the code by hand. A fake login page can capture your password and your 6-digit code together. CISA describes this as a widely used technique. Apps do remove SIM swap risk.</p>
+              <p>No, authenticator apps aren't phishing-proof. NIST SP 800-63B-4 states that OTP authentication isn't phishing-resistant, because you type the code by hand. A fake login page can capture your password and your 6-digit code together, a widely used technique per CISA. Apps do remove SIM swap risk, though.</p>
             </details>
             <details>
               <summary>Are passkeys better than 2FA?</summary>
-              <p>Passkeys are better than SMS or app codes against phishing. The FIDO Alliance describes passkeys as always strong and phishing-resistant. This is because each key works only with the site that created it. On Google accounts, signing in with a passkey skips the separate second step entirely. Keep a backup sign-in method for recovery.</p>
+              <p>Yes, passkeys beat SMS or app codes against phishing. Each key works only with the site that created it. The FIDO Alliance describes passkeys as always strong and phishing-resistant. On Google accounts, signing in with a passkey skips the separate second step, but keep a backup for recovery.</p>
             </details>
             <details>
               <summary>What happens if I lose the phone with my authenticator?</summary>
@@ -397,10 +397,10 @@
             </details>
             <details>
               <summary>Should I remove my phone number after adding an authenticator app?</summary>
-              <p>Remove the phone number as a 2FA fallback when the service allows it and you have backup codes stored safely. A number left as a fallback lets SIM swap attackers skip your stronger method. Some services still need the number for account recovery, so decide account by account.</p>
+              <p>Remove it as a 2FA fallback when the service allows it and your backup codes are stored safely. A number left as a fallback lets SIM swap attackers skip your stronger method. Some services still need the number for account recovery, so decide account by account.</p>
             </details>
           </div>
-        </section>
+</section>
 
 
 
@@ -436,19 +436,19 @@
           <li class="card">
             <p class="card-topic">Phone Number Risks</p>
             <h3><a href="/blog/sim-swap-protection/">SIM Swap and Port-Out Fraud: Prevention Playbook</a></h3>
-            <p>How SIM swap and port-out fraud work, the warning signs, AT&amp;T and Verizon locks, and a recovery plan.</p>
+            <p>How SIM swap and port-out fraud work, the warning signs, AT&amp;T and Verizon locks, and your recovery plan.</p>
           </li>
           <li class="card">
             <p class="card-topic">Phone Number Risks</p>
             <h3><a href="/blog/recycled-phone-numbers/">Recycled Phone Numbers and Account Takeover</a></h3>
-            <p>Recycled phone numbers can hand your accounts and login codes to a stranger. Learn the FCC aging rules, the Princeton findings, and what to do first.</p>
+            <p>Recycled phone numbers can hand your accounts and login codes to a stranger. You'll learn the FCC aging rules, the Princeton findings, and what to do first.</p>
           </li>
           <li class="card">
             <p class="card-topic">Verification Privacy</p>
             <h3><a href="/blog/why-platforms-ask-for-your-phone-number/">Why Platforms Ask for Your Phone Number</a></h3>
-            <p>Why do apps ask for your phone number? Spam control, account recovery, 2FA, contact discovery and ads. See the FTC evidence and how to decide.</p>
+            <p>Ever wondered why apps want your phone number? Spam control, account recovery, 2FA, contact discovery and ads. See the FTC evidence and how to decide.</p>
           </li>
-        </ul>
+</ul>
       </div>
     </section>
   </main>
