@@ -17,20 +17,20 @@
   <meta property="og:image" content="https://phoneprivacylab.com/img/og-home.png">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/img/favicon.svg?v=f390f92587" type="image/svg+xml">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f1417" media="(prefers-color-scheme: dark)">
   <link rel="alternate" type="application/rss+xml" title="Phone Privacy Lab" href="/rss.xml">
 
   <script>(function(){var d=document.documentElement;d.classList.remove("no-js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){d.setAttribute("data-theme",t)}}catch(e){}})();</script>
 
-  <link rel="stylesheet" href="/css/tokens.css?v=20261208c">
-  <link rel="stylesheet" href="/css/base.css?v=20261208c">
-  <link rel="stylesheet" href="/css/layout.css?v=20261208c">
-  <link rel="stylesheet" href="/css/components.css?v=20261208c">
-  <link rel="stylesheet" href="/css/print.css?v=20261208c" media="print">
-  <script type="module" src="/js/main.js?v=20261208c"></script>
-  <link rel="stylesheet" href="/css/article.css?v=20261208c">
+  <link rel="stylesheet" href="/css/tokens.css?v=0a21ebc1a2">
+  <link rel="stylesheet" href="/css/base.css?v=1055b286c6">
+  <link rel="stylesheet" href="/css/layout.css?v=b715b83ec2">
+  <link rel="stylesheet" href="/css/components.css?v=838d493c8b">
+  <link rel="stylesheet" href="/css/print.css?v=6d0a1d395c" media="print">
+  <script type="module" src="/js/main.js?v=49f1de9e0c"></script>
+  <link rel="stylesheet" href="/css/article.css?v=90cae81e0a">
 
   <script type="application/ld+json">
 {
@@ -160,7 +160,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#line-type-lookup",
           "name": "Line type lookup",
-          "description": "A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Platforms run it at sign up to decide whether to accept a number. See VoIP vs non-VoIP numbers.",
+          "description": "A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Platforms run it at sign-up to decide whether to accept a number. See VoIP vs non-VoIP numbers.",
           "url": "https://phoneprivacylab.com/resources/#line-type-lookup",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -180,7 +180,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#non-fixed-voip",
           "name": "Non-fixed VoIP",
-          "description": "A non-fixed VoIP number is one you get online, and it works on any device with internet. It needs no fixed hardware, and Google Voice is a common example. Many platforms refuse these numbers for verification.",
+          "description": "A non-fixed VoIP number is one you get online that works on any device with internet access. It needs no fixed hardware. Google Voice is a common example. Many platforms refuse these numbers for verification.",
           "url": "https://phoneprivacylab.com/resources/#non-fixed-voip",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -240,7 +240,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#phishing-resistant-authenticator",
           "name": "Phishing-resistant authenticator",
-          "description": "NIST defines phishing resistance as a sign-in protocol's ability to keep secrets away from an impostor site. A protocol is just the set of steps used to sign in. It requires cryptographic authentication, where your device proves who you are with secret keys. Codes you type by hand, from SMS or an app, don't qualify.",
+          "description": "NIST defines phishing resistance as a sign-in protocol's ability to keep secrets away from an impostor site. A protocol is just the set of steps used to sign in. Phishing resistance requires cryptographic authentication, where your device proves who you are with secret keys. Codes you type by hand, from SMS or an app, don't qualify.",
           "url": "https://phoneprivacylab.com/resources/#phishing-resistant-authenticator",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -260,7 +260,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#reassigned-numbers-database",
           "name": "Reassigned Numbers Database",
-          "description": "The Reassigned Numbers Database lets callers check if a number changed owners before they call or text. It's built for callers, and it doesn't protect your online accounts.",
+          "description": "The Reassigned Numbers Database lets callers check whether a number has changed owners before they call or text. It's built for callers, and it doesn't protect your online accounts.",
           "url": "https://phoneprivacylab.com/resources/#reassigned-numbers-database",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -270,7 +270,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#restricted-authenticator",
           "name": "Restricted authenticator (NIST)",
-          "description": "In NIST SP 800-63B-4, a restricted authenticator is one NIST limits because threats against it have grown. Phone network codes by SMS or voice were the only one at publication. Providers that use them must offer an unrestricted alternative.",
+          "description": "In NIST SP 800-63B-4, a restricted authenticator is one NIST limits because threats against it have grown. At publication, phone network codes sent by SMS or voice were the only example. Providers that use them must offer an unrestricted alternative.",
           "url": "https://phoneprivacylab.com/resources/#restricted-authenticator",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -280,7 +280,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#sim-swap",
           "name": "SIM swap",
-          "description": "A SIM swap is when an attacker talks your carrier into moving your number onto a SIM they control. Then they can get your texts and login codes. See the SIM swap prevention playbook.",
+          "description": "A SIM swap is when an attacker talks your carrier into moving your number onto a SIM they control. Then they can receive your texts and login codes. See the SIM swap prevention playbook.",
           "url": "https://phoneprivacylab.com/resources/#sim-swap",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -300,7 +300,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#ss7",
           "name": "SS7 (Signaling System 7)",
-          "description": "SS7 is a signaling system that phone networks use to swap call information. The FCC has sought comment on SS7 and Diameter weaknesses used to track devices. See what someone can do with your number.",
+          "description": "SS7 is a signaling system that phone networks use to exchange call information. The FCC has sought comment on SS7 and Diameter weaknesses used to track devices. See what someone can do with your number.",
           "url": "https://phoneprivacylab.com/resources/#ss7",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -331,7 +331,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/css/design.css?v=20261208c">
+  <link rel="stylesheet" href="/css/design.css?v=061ab58f13">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -339,7 +339,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/" aria-label="Phone Privacy Lab home">
-        <img src="/img/favicon.svg" alt="" width="32" height="32">
+        <img src="/img/favicon.svg?v=f390f92587" alt="" width="32" height="32">
         <span>Phone Privacy Lab</span>
       </a>
 
@@ -406,10 +406,10 @@
   <li><strong><a href="https://consumercomplaints.fcc.gov/hc/en-us" rel="noopener">FCC Consumer Complaint Center</a>.</strong> You can file informal complaints about phone service here, including unwanted calls and texts. It's free to file.</li>
   <li><strong>Spam texts.</strong> The <a href="https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages" rel="noopener">FTC says to forward spam texts to 7726</a>. Your wireless provider can then help block similar messages.</li>
 </ul>
-<p>Did someone just take over your number? Start with the steps in my <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a>. Call your carrier before you file any report.</p>
+<p>Did someone just take over your number? Start with the steps in my SIM swap prevention playbook. Call your carrier before you file any report.</p>
 
 <h2 id="carrier-protection">How to lock your number: carrier number lock and port-out protection</h2>
-<p>AT&amp;T and Verizon both offer free locks that keep your number from leaving your account. Porting out means moving your number to another carrier. I only list features I confirmed on each carrier's own pages.</p>
+<p>AT&amp;T and Verizon both offer free locks that keep your number from leaving your account. Porting out means moving your number to another carrier. I list only features I confirmed on each carrier's own pages.</p>
 <ul>
   <li><strong>AT&amp;T <a href="https://www.att.com/support/article/wireless/000102016/" rel="noopener">Wireless Account Lock</a>.</strong> A free feature in the AT&amp;T app that limits changes to your account. AT&amp;T's <a href="https://www.att.com/support/article/wireless/KM1447526" rel="noopener">transfer PIN page</a> says you can't transfer your number while it's on.</li>
   <li><strong>Verizon <a href="https://www.verizon.com/about/account-security/unauthorized-port-outs" rel="noopener">Number Lock</a>.</strong> It's free, and a locked line can't be ported out until you turn the lock off. Only Account Owners or Account Managers can change it.</li>
@@ -423,15 +423,15 @@
   <li><strong><a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B-4</a>.</strong> The federal guideline on authentication. It treats codes sent over the phone network as a restricted authenticator, a login method NIST limits.</li>
   <li><strong><a href="https://www.cisa.gov/MFA" rel="noopener">CISA: More than a Password</a>.</strong> CISA's MFA page says any MFA beats none. MFA means using more than one proof to sign in. CISA calls FIDO/WebAuthn the only widely available phishing-resistant option.</li>
 </ul>
-<p>I compare these methods in <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a>. That guide also shows you how to switch without losing access.</p>
+<p>I compare these methods in SMS 2FA vs authenticator apps vs passkeys. That guide also shows you how to switch without losing access.</p>
 
 <h2 id="data-broker-opt-out">Data broker and search result removal: get your number off the web</h2>
-<p>Two official tools help take your phone number out of public view. One deletes your records at data brokers, and the other hides Google results.</p>
+<p>Two official tools help take your phone number out of public view. One deletes your records at data brokers, and the other removes Google Search results.</p>
 <ul>
   <li><strong><a href="https://privacy.ca.gov/drop/" rel="noopener">California DROP</a>.</strong> A free platform for California residents. One request goes to over 600 registered data brokers.</li>
   <li><strong><a href="https://support.google.com/websearch/answer/12719076?hl=en" rel="noopener">Google Results about you</a>.</strong> It finds Search results that show your phone number, address, or email, and lets you ask for removal. Google notes the info stays on the source site.</li>
 </ul>
-<p>Want to opt out site by site? Follow my guide to <a href="/blog/remove-phone-number-from-data-brokers/">removing your phone number from data broker sites</a>. Plan to check your listings again, because they can come back.</p>
+<p>Want to opt out site by site? Follow my guide to removing your phone number from data broker sites. Plan to check your listings again, because they can come back.</p>
 
 <h2 id="tool-categories">Security tool categories: what can help you?</h2>
 <p>Three kinds of tools make your accounts depend less on your phone number. The examples below are neutral and not ranked. I don't have a business relationship with any of them.</p>
@@ -446,7 +446,7 @@
 <p>These short definitions cover the terms I use most on the site. Each term has its own link, so you can share just one definition.</p>
 <dl>
   <dt id="two-factor-authentication">2FA (two-factor authentication)</dt>
-  <dd>Two-factor authentication asks you for two different proofs before you sign in, like a password and a code. It's the most common form of MFA. See <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps</a>.</dd>
+  <dd>Two-factor authentication asks you for two different proofs before you sign in, like a password and a code. It's the most common form of MFA. See SMS 2FA vs authenticator apps.</dd>
 
   <dt id="authenticator-app">Authenticator app</dt>
   <dd>An authenticator app makes time-based one-time codes on your device, so each code works only for a short time. The codes never travel over the phone network, so a SIM swap can't intercept them.</dd>
@@ -461,7 +461,7 @@
   <dd>Contact discovery is how an app finds which of your contacts already use it. It compares the phone numbers in your address book with its list of users. See <a href="/blog/why-platforms-ask-for-your-phone-number/">why platforms ask for your phone number</a>.</dd>
 
   <dt id="data-broker">Data broker</dt>
-  <dd>A data broker is a company that collects personal details and sells or licenses them to others. Licensing means letting others use the data for a fee. Phone numbers are a common field in their records. See <a href="/blog/remove-phone-number-from-data-brokers/">how to remove your number from data brokers</a>.</dd>
+  <dd>A data broker is a company that collects personal details and sells or licenses them to others. Licensing means letting others use the data for a fee. Phone numbers are a common field in their records. See how to remove your number from data brokers.</dd>
 
   <dt id="drop">DROP (Delete Request and Opt-out Platform)</dt>
   <dd>DROP is California's free tool for sending one deletion request to registered data brokers. It's open to California residents.</dd>
@@ -470,19 +470,19 @@
   <dd>An eSIM is a digital SIM built into your phone instead of a removable card. On its own, it doesn't stop SIM swap fraud, because a carrier can move it to another device.</dd>
 
   <dt id="line-type-lookup">Line type lookup</dt>
-  <dd>A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Platforms run it at sign up to decide whether to accept a number. See <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</dd>
+  <dd>A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Platforms run it at sign-up to decide whether to accept a number. See VoIP vs non-VoIP numbers.</dd>
 
   <dt id="mfa">MFA (multifactor authentication)</dt>
   <dd>MFA asks for two or more authenticators, or proofs of identity, before it lets you into an account. CISA says people who turn it on are significantly less likely to be hacked.</dd>
 
   <dt id="non-fixed-voip">Non-fixed VoIP</dt>
-  <dd>A non-fixed VoIP number is one you get online, and it works on any device with internet. It needs no fixed hardware, and Google Voice is a common example. Many platforms refuse these numbers for verification.</dd>
+  <dd>A non-fixed VoIP number is one you get online that works on any device with internet access. It needs no fixed hardware. Google Voice is a common example. Many platforms refuse these numbers for verification.</dd>
 
   <dt id="number-lock">Number lock</dt>
   <dd>A number lock is a free carrier setting that stops your number from being moved to another carrier. Verizon calls it Number Lock. At AT&amp;T, Wireless Account Lock blocks transfers.</dd>
 
   <dt id="number-recycling">Number recycling (reassignment)</dt>
-  <dd>Number recycling is when a carrier gives a disconnected number to a new customer. Under FCC rules, carriers can reassign a residential (home) number after 45 to 90 days. See <a href="/blog/recycled-phone-numbers/">recycled phone numbers</a>.</dd>
+  <dd>Number recycling is when a carrier gives a disconnected number to a new customer. Under FCC rules, carriers can reassign a residential (home) number after 45 to 90 days. See recycled phone numbers.</dd>
 
   <dt id="otp">OTP (one-time password)</dt>
   <dd>A one-time password is a code that works for a single sign-in or for a short time. It can come by text message or from an authenticator app.</dd>
@@ -494,31 +494,31 @@
   <dd>A people-search site sells reports about people to anyone who searches. The FTC says a report can start from a single detail, like your phone number.</dd>
 
   <dt id="phishing-resistant-authenticator">Phishing-resistant authenticator</dt>
-  <dd>NIST defines phishing resistance as a sign-in protocol's ability to keep secrets away from an impostor site. A protocol is just the set of steps used to sign in. It requires cryptographic authentication, where your device proves who you are with secret keys. Codes you type by hand, from SMS or an app, don't qualify.</dd>
+  <dd>NIST defines phishing resistance as a sign-in protocol's ability to keep secrets away from an impostor site. A protocol is just the set of steps used to sign in. Phishing resistance requires cryptographic authentication, where your device proves who you are with secret keys. Codes you type by hand, from SMS or an app, don't qualify.</dd>
 
   <dt id="port-out-fraud">Port-out fraud</dt>
-  <dd>Port-out fraud is when a criminal moves your number to a different carrier without your consent. Your calls and texts then go to the criminal. See the <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a>.</dd>
+  <dd>Port-out fraud is when a criminal moves your number to a different carrier without your consent. Your calls and texts then go to the criminal. See the SIM swap prevention playbook.</dd>
 
   <dt id="reassigned-numbers-database">Reassigned Numbers Database</dt>
-  <dd>The <a href="https://www.reassigned.us/" rel="noopener">Reassigned Numbers Database</a> lets callers check if a number changed owners before they call or text. It's built for callers, and it doesn't protect your online accounts.</dd>
+  <dd>The <a href="https://www.reassigned.us/" rel="noopener">Reassigned Numbers Database</a> lets callers check whether a number has changed owners before they call or text. It's built for callers, and it doesn't protect your online accounts.</dd>
 
   <dt id="restricted-authenticator">Restricted authenticator (NIST)</dt>
-  <dd>In NIST SP 800-63B-4, a restricted authenticator is one NIST limits because threats against it have grown. Phone network codes by SMS or voice were the only one at publication. Providers that use them must offer an unrestricted alternative.</dd>
+  <dd>In NIST SP 800-63B-4, a restricted authenticator is one NIST limits because threats against it have grown. At publication, phone network codes sent by SMS or voice were the only example. Providers that use them must offer an unrestricted alternative.</dd>
 
   <dt id="sim-swap">SIM swap</dt>
-  <dd>A SIM swap is when an attacker talks your carrier into moving your number onto a SIM they control. Then they can get your texts and login codes. See the <a href="/blog/sim-swap-protection/">SIM swap prevention playbook</a>.</dd>
+  <dd>A SIM swap is when an attacker talks your carrier into moving your number onto a SIM they control. Then they can receive your texts and login codes. See the SIM swap prevention playbook.</dd>
 
   <dt id="smishing">Smishing</dt>
   <dd>Smishing is phishing by text message. Phishing means tricking you into giving up information. Scammers send fake texts to get personal or financial details, often through links to fake sites. The FTC says to forward spam texts to 7726.</dd>
 
   <dt id="ss7">SS7 (Signaling System 7)</dt>
-  <dd>SS7 is a signaling system that phone networks use to swap call information. The <a href="https://docs.fcc.gov/public/attachments/DA-24-308A1.pdf" rel="noopener">FCC has sought comment</a> on SS7 and Diameter weaknesses used to track devices. See <a href="/blog/what-can-someone-do-with-your-phone-number/">what someone can do with your number</a>.</dd>
+  <dd>SS7 is a signaling system that phone networks use to exchange call information. The <a href="https://docs.fcc.gov/public/attachments/DA-24-308A1.pdf" rel="noopener">FCC has sought comment</a> on SS7 and Diameter weaknesses used to track devices. See what someone can do with your number.</dd>
 
   <dt id="syncable-authenticator">Syncable authenticator</dt>
   <dd>NIST uses this term for a credential whose keys can be copied between devices, like a synced passkey. NIST doesn't allow syncable authenticators at its highest assurance level, AAL3.</dd>
 
   <dt id="voip">VoIP (Voice over Internet Protocol)</dt>
-  <dd>VoIP carries calls over an internet connection instead of a traditional phone line. Platforms often treat VoIP numbers differently from mobile numbers during verification. See <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</dd>
+  <dd>VoIP carries calls over an internet connection instead of a traditional phone line. Platforms often treat VoIP numbers differently from mobile numbers during verification. See VoIP vs non-VoIP numbers.</dd>
 </dl>
 <p>For the bigger picture, start with my hub on <a href="/">phone verification privacy</a>. Is a term missing? Suggest it through the <a href="/contact/">contact page</a>.</p>
         </div>
@@ -556,7 +556,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <p class="brand brand-footer"><img src="/img/favicon.svg" alt="" width="28" height="28"> Phone Privacy Lab</p>
+        <p class="brand brand-footer"><img src="/img/favicon.svg?v=f390f92587" alt="" width="28" height="28"> Phone Privacy Lab</p>
         <p class="muted small">Independent research on phone verification privacy by Daniel Moore.</p>
       </div>
       <nav aria-label="Topics">
@@ -591,7 +591,7 @@
       </nav>
     </div>
     <div class="container footer-bottom">
-      <p class="small muted">Content on Phone Privacy Lab is for information only and is not legal or security advice. The author also writes for SMSFAST. <a href="/disclaimer/">Read the disclaimer</a>.</p>
+      <p class="small muted">Content on Phone Privacy Lab is for information only and is not legal or security advice. The author also writes for smsfast.com. <a href="/disclaimer/">Read the disclaimer</a>.</p>
       <p class="small muted">&copy; 2026 Daniel Moore</p>
     </div>
   </footer>

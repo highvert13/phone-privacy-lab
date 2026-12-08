@@ -90,12 +90,12 @@ h3 { letter-spacing: -0.01em; }
 
 .hero-portrait { position: relative; max-width: 24rem; width: 100%; }
 .portrait-ring {
-  padding: 6px; border-radius: 40% 60% 55% 45% / 45% 40% 60% 55%;
+  padding: 5px; border-radius: 34px;
   background: var(--grad);
   box-shadow: 0 30px 80px -30px rgba(124, 92, 255, 0.8);
 }
 .portrait-ring picture { display: block; }
-.portrait-ring img { border-radius: 40% 60% 55% 45% / 45% 40% 60% 55%; border: 0; width: 100%; height: auto; display: block; }
+.portrait-ring img { border-radius: 30px; border: 0; width: 100%; height: auto; display: block; }
 .hero-portrait figcaption { color: var(--ink-muted); }
 .float-chip {
   position: absolute; display: inline-flex; align-items: center; gap: 0.55rem;
@@ -119,7 +119,7 @@ h3 { letter-spacing: -0.01em; }
   list-style: none; padding: 0; margin: var(--space-7) 0 0;
   display: grid; gap: var(--space-4); grid-template-columns: repeat(2, 1fr);
 }
-@media (min-width: 900px) { .stat-tiles { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 900px) { .stat-tiles { grid-template-columns: repeat(3, 1fr); } }
 .stat-tiles li {
   padding: var(--space-5); border-radius: var(--radius);
   background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);
@@ -168,8 +168,8 @@ h3 { letter-spacing: -0.01em; }
   font-weight: 800; color: #fff; background: var(--grad);
 }
 .reason-list strong { display: block; font-size: 1.0625rem; margin-bottom: var(--space-1); }
-.section-wide .prose, .section-wide.prose { max-width: none; }
-.section-wide .reason-list { max-width: none; }
+
+
 
 /* Method steps (how I check) */
 .method-list { counter-reset: m; gap: var(--space-5); }
@@ -274,8 +274,35 @@ tbody tr:hover { background: color-mix(in srgb, var(--violet) 5%, transparent); 
 :root[data-theme="dark"] .kicker { color: #a996ff; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .kicker { color: #a996ff; } }
 
-.section-wide .prose > p, .section-wide .prose > h2 { max-width: 46rem; }
 
-@media (min-width: 1200px) { .section-wide .reason-list { grid-template-columns: repeat(5, 1fr); } }
-.section-wide .table-wrap { max-width: none; }
 
+
+
+
+
+/* Alignment: every section lines up with the container's left edge; text keeps a readable width */
+.section > .container.prose { max-width: var(--container); }
+.section > .container.prose > * { max-width: 46rem; }
+.section > .container.prose > .steps-grid,
+.section > .container.prose > .table-wrap,
+.section > .container.prose > .db-filter { max-width: 100%; }
+
+/* Tables size to their content instead of stretching */
+.table-wrap { width: fit-content; max-width: 100%; }
+table { width: auto; }
+
+/* Two-column sections */
+.split-text > :last-child { margin-bottom: 0; }
+.side-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-5); box-shadow: var(--shadow); }
+.side-card .table-wrap { width: 100%; margin-top: 0; box-shadow: none; }
+.side-card table { width: 100%; min-width: 0; }
+.side-card p { font-size: var(--fs-small); }
+.side-card p:last-child { margin-bottom: 0; }
+@media (min-width: 1024px) { .side-card, .split > .split-text:has(+ .reason-rows) { position: sticky; top: 6rem; } }
+
+/* Reasons as compact rows */
+.reason-rows { grid-template-columns: 1fr; gap: var(--space-3); margin: 0; }
+.reason-rows li { position: relative; padding: var(--space-4) var(--space-5) var(--space-4) 4.25rem; }
+.reason-rows li::before { position: absolute; left: var(--space-5); top: var(--space-4); margin: 0; }
+.reason-rows strong { margin: 0.15rem 0 var(--space-1); }
+[id] { scroll-margin-top: 6rem; }

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research &amp; Data: Phone Verification Analysis</title>
+  <meta name="description" content="Original research on phone verification: the verification requirements database, analysis of platform policies, and FCC, NIST, and FTC regulatory updates.">
+  <link rel="canonical" href="https://phoneprivacylab.com/blog/topic/research-data/">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Daniel Moore">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Phone Privacy Lab">
+  <meta property="og:title" content="Research &amp; Data">
+  <meta property="og:description" content="Original research on phone verification: the verification requirements database, analysis of platform policies, and FCC, NIST, and FTC regulatory updates.">
+  <meta property="og:url" content="https://phoneprivacylab.com/blog/topic/research-data/">
+  <meta property="og:image" content="https://phoneprivacylab.com/img/og-home.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1417" media="(prefers-color-scheme: dark)">
+  <link rel="alternate" type="application/rss+xml" title="Phone Privacy Lab" href="/rss.xml">
+
+  <script>(function(){var d=document.documentElement;d.classList.remove("no-js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){d.setAttribute("data-theme",t)}}catch(e){}})();</script>
+
+  <link rel="stylesheet" href="/css/tokens.css?v=20261208c">
+  <link rel="stylesheet" href="/css/base.css?v=20261208c">
+  <link rel="stylesheet" href="/css/layout.css?v=20261208c">
+  <link rel="stylesheet" href="/css/components.css?v=20261208c">
+  <link rel="stylesheet" href="/css/print.css?v=20261208c" media="print">
+  <script type="module" src="/js/main.js?v=20261208c"></script>
+  <link rel="stylesheet" href="/css/article.css?v=20261208c">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://phoneprivacylab.com/blog/topic/research-data/#webpage",
+      "url": "https://phoneprivacylab.com/blog/topic/research-data/",
+      "name": "Research & Data",
+      "description": "Original research on phone verification: the verification requirements database, analysis of platform policies, and FCC, NIST, and FTC regulatory updates.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-08",
+      "isPartOf": {
+        "@id": "https://phoneprivacylab.com/#website"
+      },
+      "publisher": {
+        "@id": "https://phoneprivacylab.com/#organization"
+      },
+      "author": {
+        "@id": "https://phoneprivacylab.com/about/#daniel-moore"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://phoneprivacylab.com/research/phone-verification-requirements/",
+            "name": "Phone Verification Requirements Database"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://phoneprivacylab.com/blog/recycled-phone-numbers/",
+            "name": "Recycled Phone Numbers and Account Takeover"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://phoneprivacylab.com/blog/sms-2fa-vs-authenticator-apps/",
+            "name": "SMS 2FA vs Authenticator Apps vs Passkeys"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://phoneprivacylab.com/blog/why-platforms-ask-for-your-phone-number/",
+            "name": "Why Platforms Ask for Your Phone Number"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://phoneprivacylab.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://phoneprivacylab.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Research & Data",
+          "item": "https://phoneprivacylab.com/blog/topic/research-data/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/css/design.css?v=20261208c">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Phone Privacy Lab home">
+        <img src="/img/favicon.svg" alt="" width="32" height="32">
+        <span>Phone Privacy Lab</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/newsletter/">Newsletter</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+        <form class="header-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="header-q">Search the site</label>
+          <input id="header-q" name="q" type="search" placeholder="Search" autocomplete="off">
+        </form>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="article">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li aria-current="page">Research &amp; Data</li>
+          </ol>
+        </nav>
+        <header class="article-header">
+          <h1>Research &amp; Data</h1>
+          <p class="lead">My own analysis of phone verification, the requirements database, and the latest updates from regulators.</p>
+          <p class="muted small">By <a href="/about/">Daniel Moore</a>. Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
+        </header>
+
+        <div class="prose">
+          <p>Research & Data is where I share my own analysis of phone verification. At its heart is the <a href="/research/phone-verification-requirements/">Phone Verification Requirements Database</a>. It tracks which platforms require a number, when they ask, and what alternatives you have.</p>
+          <p>I also follow updates from the FCC, NIST, and FTC, the regulators that shape these rules. Examples include the FCC's <a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">rules against SIM swap and port-out fraud</a>. They also include the <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B-4</a> guidance on SMS codes and FTC privacy cases. Each update tells you what changed and who it affects.</p>
+          <p>Every data point links to a primary source, meaning the original place the fact comes from. Think of a platform help page or an official publication. When a source changes, I update the entry and its date. The <a href="/about/methodology/">methodology</a> walks you through the full process.</p>
+          <p>This research is here for you to reuse. Journalists, researchers, and readers can cite any entry with its source link. Spot an outdated rule? The <a href="/contact/">contact page</a> explains how to send me a correction.</p>
+        </div>
+
+        <h2 id="articles">Articles in progress: what to read for now</h2>
+        <p>I'm still working on the first articles for this topic. Until they're out, these related articles and the database are your best bet.</p>
+        <ul class="card-grid card-grid-3">
+          <li class="card">
+            <p class="card-topic">Research &amp; Data</p>
+            <h3><a href="/research/phone-verification-requirements/">Phone Verification Requirements Database</a></h3>
+            <p>Which platforms require your phone number, when they ask, and what other options you have.</p>
+          </li>
+          <li class="card">
+            <p class="card-topic">Phone Number Risks</p>
+            <h3><a href="/blog/recycled-phone-numbers/">Recycled Phone Numbers and Account Takeover</a></h3>
+            <p>What happens to your accounts when your carrier hands your old number to someone else.</p>
+            <p><time datetime="2026-12-08">December 8, 2026</time></p>
+          </li>
+          <li class="card">
+            <p class="card-topic">Verification Privacy</p>
+            <h3><a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs Authenticator Apps vs Passkeys</a></h3>
+            <p>Which second login step you should use, and how to switch without locking yourself out.</p>
+            <p><time datetime="2026-12-08">December 8, 2026</time></p>
+          </li>
+          <li class="card">
+            <p class="card-topic">Verification Privacy</p>
+            <h3><a href="/blog/why-platforms-ask-for-your-phone-number/">Why Platforms Ask for Your Phone Number</a></h3>
+            <p>Spam control, account recovery, 2FA (a second login step), contact discovery, and ads, all backed by FTC evidence.</p>
+            <p><time datetime="2026-12-08">December 8, 2026</time></p>
+          </li>
+        </ul>
+
+        <h2 id="more-topics">Want to explore more topics?</h2>
+        <p>Take a look at the other topics on the blog. Or see <a href="/blog/">all articles</a> in one list.</p>
+        <ul>
+          <li><a href="/blog/topic/phone-number-risks/">Phone Number Risks</a></li>
+          <li><a href="/blog/topic/verification-privacy/">Verification Privacy</a></li>
+          <li><a href="/blog/topic/protection-guides/">Protection Guides</a></li>
+          <li><a href="/blog/topic/platform-deep-dives/">Platform Deep Dives</a></li>
+          <li><a href="/blog/topic/opinion/">Opinion &amp; Commentary</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand brand-footer"><img src="/img/favicon.svg" alt="" width="28" height="28"> Phone Privacy Lab</p>
+        <p class="muted small">Independent research on phone verification privacy by Daniel Moore.</p>
+      </div>
+      <nav aria-label="Topics">
+        <h2 class="footer-title">Topics</h2>
+        <ul>
+          <li><a href="/blog/topic/phone-number-risks/">Phone Number Risks</a></li>
+          <li><a href="/blog/topic/verification-privacy/">Verification Privacy</a></li>
+          <li><a href="/blog/topic/protection-guides/">Protection Guides</a></li>
+          <li><a href="/blog/topic/platform-deep-dives/">Platform Deep Dives</a></li>
+          <li><a href="/blog/topic/research-data/">Research &amp; Data</a></li>
+          <li><a href="/blog/topic/opinion/">Opinion &amp; Commentary</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Site">
+        <h2 class="footer-title">Site</h2>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/published/">Published</a></li>
+          <li><a href="/resources/">Resources</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Legal">
+        <h2 class="footer-title">Legal</h2>
+        <ul>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+          <li><a href="/disclaimer/">Disclaimer</a></li>
+          <li><a href="/rss.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p class="small muted">Content on Phone Privacy Lab is for information only and is not legal or security advice. The author also writes for smsfast.com. <a href="/disclaimer/">Read the disclaimer</a>.</p>
+      <p class="small muted">&copy; 2026 Daniel Moore</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.site-header, .site-nav, .theme-toggle, .newsletter, .db-filter, .cta-row, .skip-link { display: none !important; }
+body { color: #000; background: #fff; font-size: 12pt; }
+.section, .section-alt { background: none; padding-block: 1rem; }
+a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; }
+.faq details { display: block; }
+.card, .table-wrap { break-inside: avoid; }

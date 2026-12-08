@@ -1,6 +1,7 @@
 """Quick checks for the static site in ../site (Python 3.9+, standard library only).
 
-Run after any edit:  python tools/check_site.py
+Run after any edit:  python tools/check_site.py        (checks src/)
+                     python tools/check_site.py site   (checks the built site)
 
 Checks every HTML page for:
 - exactly one <h1>
@@ -16,7 +17,8 @@ import re
 import sys
 from pathlib import Path
 
-SITE = Path(__file__).resolve().parent.parent / "site"
+# default: the source pages in src/; pass "site" to check the built output
+SITE = Path(__file__).resolve().parent.parent / (sys.argv[1] if len(sys.argv) > 1 else "src")
 errors, warnings, style = [], [], []
 # SMSFAST commercial keywords: never a target keyword (title, H1, URL) on this site
 FORBIDDEN = ["receive sms online", "temporary phone number", "virtual numbers for verification", "virtual number for verification"]

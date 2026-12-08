@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoIP vs Non-VoIP Number: Why Platforms Reject Some</title>
+  <meta name="description" content="VoIP vs non-VoIP number explained: how platforms detect line type, why banks reject Google Voice, and which number type fits which account.">
+  <link rel="canonical" href="https://phoneprivacylab.com/blog/voip-vs-non-voip-numbers/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Daniel Moore">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Phone Privacy Lab">
+  <meta property="og:title" content="VoIP vs Non-VoIP Number: Why Platforms Reject Some">
+  <meta property="og:description" content="VoIP vs non-VoIP number explained: how platforms detect line type, why banks reject Google Voice, and which number type fits which account.">
+  <meta property="og:url" content="https://phoneprivacylab.com/blog/voip-vs-non-voip-numbers/">
+  <meta property="og:image" content="https://phoneprivacylab.com/img/og-home.png">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta property="article:modified_time" content="2026-12-10">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1417" media="(prefers-color-scheme: dark)">
+  <link rel="alternate" type="application/rss+xml" title="Phone Privacy Lab" href="/rss.xml">
+
+  <script>(function(){var d=document.documentElement;d.classList.remove("no-js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){d.setAttribute("data-theme",t)}}catch(e){}})();</script>
+
+  <link rel="stylesheet" href="/css/tokens.css?v=20261208c">
+  <link rel="stylesheet" href="/css/base.css?v=20261208c">
+  <link rel="stylesheet" href="/css/layout.css?v=20261208c">
+  <link rel="stylesheet" href="/css/components.css?v=20261208c">
+  <link rel="stylesheet" href="/css/print.css?v=20261208c" media="print">
+  <script type="module" src="/js/main.js?v=20261208c"></script>
+  <link rel="stylesheet" href="/css/article.css?v=20261208c">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://phoneprivacylab.com/blog/voip-vs-non-voip-numbers/#article",
+      "headline": "VoIP vs Non-VoIP Numbers: Why Your Number Might Get Rejected",
+      "description": "VoIP vs non-VoIP number explained: how platforms detect line type, why banks reject Google Voice, and which number type fits which account.",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://phoneprivacylab.com/blog/voip-vs-non-voip-numbers/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://phoneprivacylab.com/about/#daniel-moore",
+        "name": "Daniel Moore",
+        "url": "https://phoneprivacylab.com/about/"
+      },
+      "publisher": {
+        "@id": "https://phoneprivacylab.com/#organization"
+      },
+      "image": "https://phoneprivacylab.com/img/og-home.png",
+      "citation": [
+        "https://www.twilio.com/docs/lookup/v2-api/line-type-intelligence",
+        "https://www.law.cornell.edu/cfr/text/47/9.3",
+        "https://www.capitalone.com/support-center/bank/not-receiving-otp",
+        "https://login.gov/help/verify-your-identity/phone-number/",
+        "https://help.openai.com/en/articles/8983024",
+        "https://research.google/pubs/dialing-back-abuse-on-phone-verified-accounts/",
+        "https://support.google.com/voice/answer/9249103",
+        "https://support.google.com/voice/answer/115061",
+        "https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm",
+        "https://www.ic3.gov/PSA/2022/PSA220208"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://phoneprivacylab.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://phoneprivacylab.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Verification Privacy",
+          "item": "https://phoneprivacylab.com/blog/topic/verification-privacy/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "VoIP vs Non-VoIP Numbers",
+          "item": "https://phoneprivacylab.com/blog/voip-vs-non-voip-numbers/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I know if my number is VoIP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check who gave it to you. A number from an app or website, like Google Voice, is non-fixed VoIP. A number on a carrier SIM plan is mobile. Home phone service bundled with cable internet is usually fixed VoIP. Line type lookup tools return the same label platforms see."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my bank reject my Google Voice number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's because Google Voice is a non-fixed VoIP line. Capital One says VoIP and Wi-Fi-based services are not eligible to receive one-time codes. Banks see these numbers as weak proof of identity, since anyone with a Google account can get one online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a VoIP number more private than a mobile number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For sign-ups, yes, because it isn't your SIM line. It still sits inside a provider account, like a Google account, that holds your identity. It also fails verification at banks and government services, so it can't replace a mobile number there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can platforms see my carrier?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, platforms that run a carrier lookup can see your carrier name. For mobile numbers, Twilio Lookup returns the carrier name plus mobile country and network codes. Platforms don't see your account details, call history, or billing address through this lookup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I make a VoIP number pass verification?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no reliable way, and trying isn't a good idea. The line type comes from carrier data, not from anything you control. If a service rejects your number, use a carrier mobile number in your own name, as Login.gov advises."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/css/design.css?v=20261208c">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Phone Privacy Lab home">
+        <img src="/img/favicon.svg" alt="" width="32" height="32">
+        <span>Phone Privacy Lab</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/newsletter/">Newsletter</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+        <form class="header-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="header-q">Search the site</label>
+          <input id="header-q" name="q" type="search" placeholder="Search" autocomplete="off">
+        </form>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article">
+      <div class="container article-container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/blog/topic/verification-privacy/">Verification Privacy</a></li>
+            <li aria-current="page">VoIP vs Non-VoIP Numbers</li>
+          </ol>
+        </nav>
+
+        <header class="article-header">
+          <p class="eyebrow">Verification Privacy</p>
+          <h1>VoIP vs Non-VoIP Numbers: Why Your Number Might Get Rejected</h1>
+          <p class="lead">Ever had a site refuse your number for no clear reason? The VoIP vs non-VoIP number difference is usually why, and it comes down to how the line is issued. A mobile number lives on a carrier SIM and account. A VoIP number runs over the internet. Platforms spot the line type in seconds, and several reject non-fixed VoIP numbers as a fraud risk.</p>
+          <div class="byline">
+            <img src="/img/daniel-moore-320.webp" alt="Daniel Moore" width="48" height="48">
+            <p>
+              By <a href="/about/" rel="author">Daniel Moore</a>, Privacy &amp; SMS Verification Researcher<br>
+              <span class="muted">Published <time datetime="2026-12-10">December 10, 2026</time> · Updated <time datetime="2026-12-10">December 10, 2026</time> · 7 min read</span>
+            </p>
+          </div>
+        </header>
+
+        <aside class="takeaways" aria-labelledby="takeaways-title">
+          <h2 id="takeaways-title">Key takeaways</h2>
+          <ul>
+            <li>Line type lookup services such as <a href="https://www.twilio.com/docs/lookup/v2-api/line-type-intelligence" rel="noopener">Twilio Line Type Intelligence</a> label every number you enter. Labels include mobile, landline, fixedVoip, and nonFixedVoip.</li>
+            <li>Non-fixed VoIP numbers like Google Voice get refused most often. They're cheap to get, and they're linked to abuse.</li>
+            <li>Capital One, Login.gov, and OpenAI each say they don't accept VoIP numbers for codes or verification.</li>
+            <li>A VoIP number keeps your SIM number separate from your sign-ups. For banks and government ID checks, a mobile number is still the standard.</li>
+            <li>For money and identity accounts, I'd use a carrier mobile number with port-out protection. Save the VoIP number for low-stakes sign-ups.</li>
+          </ul>
+        </aside>
+
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ol>
+            <li><a href="#what-is-a-voip-number">What is a VoIP number?</a></li>
+            <li><a href="#fixed-voip-vs-non-fixed-voip">Fixed VoIP vs non-fixed VoIP</a></li>
+            <li><a href="#what-is-a-mobile-non-voip-number">What is a mobile (non-VoIP) number?</a></li>
+            <li><a href="#how-platforms-detect-line-type">How platforms detect line type</a></li>
+            <li><a href="#why-banks-and-platforms-reject-voip-numbers">Why banks and platforms reject VoIP numbers</a></li>
+            <li><a href="#google-voice-a-voip-number-built-on-a-real-one">Google Voice: a VoIP number built on a real one</a></li>
+            <li><a href="#privacy-tradeoffs-of-voip-vs-non-voip-numbers">Privacy tradeoffs of VoIP vs non-VoIP numbers</a></li>
+            <li><a href="#voip-vs-non-voip-number-comparison">VoIP vs non-VoIP number comparison</a></li>
+            <li><a href="#which-number-type-to-use-for-which-account">Which number type to use for which account</a></li>
+          </ol>
+        </nav>
+
+        <div class="article-body prose">
+<h2 id="what-is-a-voip-number">What is a VoIP number?</h2>
+<p>A VoIP number is a phone number that sends your calls over the internet instead of through a cell tower. VoIP stands for Voice over Internet Protocol. It looks like any other US number, but there's software and broadband behind it, not a SIM.</p>
+<p>US federal rules spell out the regulated version. Under <a href="https://www.law.cornell.edu/cfr/text/47/9.3" rel="noopener">47 CFR 9.3</a>, interconnected VoIP lets you make real-time, two-way voice calls. It needs broadband at your location and equipment that's compatible with internet protocol. It also lets you place calls to and receive calls from the public switched telephone network. That's just the regular phone system.</p>
+
+<h2 id="fixed-voip-vs-non-fixed-voip">Fixed VoIP vs non-fixed VoIP</h2>
+<p>Fixed VoIP is tied to a physical device or place. Non-fixed VoIP works anywhere you can get online and sign in. To a verification system, that split matters more than the word "VoIP" itself.</p>
+<p><a href="https://www.twilio.com/docs/lookup/v2-api/line-type-intelligence" rel="noopener">Twilio's Line Type Intelligence documentation</a> defines both groups. A fixedVoip number is a virtual number tied to physical hardware, and Twilio names Comcast and Vonage as examples. A nonFixedVoip number is one you get online with no hardware, like Google Voice or Enflick.</p>
+<ul>
+<li><strong>Fixed VoIP:</strong> phone service linked to a physical device, like a home phone line from your cable provider.</li>
+<li><strong>Non-fixed VoIP:</strong> an app or web number you claim online and use from any device with an internet connection.</li>
+</ul>
+<p>Non-fixed VoIP is the type that draws the most suspicion. It needs no hardware, and Google lists its basic Voice plan as no-charge.</p>
+
+<h2 id="what-is-a-mobile-non-voip-number">What is a mobile (non-VoIP) number?</h2>
+<p>A mobile number is a line from a wireless carrier, attached to a SIM or eSIM. An eSIM is just a SIM built into your phone instead of a plastic card. It's what most people mean by a "real" or non-VoIP number. Twilio describes a mobile line as a cell number that can generally receive SMS.</p>
+<p>The carrier account behind it usually holds a name, billing details, and a device. That paper trail is why platforms trust mobile numbers more. It's also why the FCC now regulates how carriers move them, which I cover in the privacy section below.</p>
+
+<h2 id="how-platforms-detect-line-type">How platforms detect line type</h2>
+<p>Platforms check your line type by sending your number to a carrier lookup API before they send you a code. An API is simply a way for one program to request data from another. The lookup returns a category, and the platform decides whether to accept it. All of this happens before any text goes out.</p>
+<p>Twilio Lookup is one well-documented example. Its <a href="https://www.twilio.com/docs/lookup/v2-api/line-type-intelligence" rel="noopener">Line Type Intelligence</a> response includes a type field with values such as:</p>
+<ul>
+<li><strong>mobile</strong> and <strong>landline</strong></li>
+<li><strong>fixedVoip</strong> and <strong>nonFixedVoip</strong></li>
+<li><strong>personal</strong>, <strong>tollFree</strong>, <strong>premium</strong>, <strong>sharedCost</strong>, <strong>uan</strong></li>
+<li><strong>voicemail</strong>, <strong>pager</strong>, and <strong>unknown</strong></li>
+</ul>
+<p>The same documentation says coverage is worldwide, with special approval needed for Canadian number data. You can't change the label from your side. It comes from carrier data that the lookup provider queries.</p>
+
+<h3>Can platforms see my carrier?</h3>
+<p>Yes, a platform running a carrier lookup can see your carrier name. Twilio's response includes the carrier name and a mobile country code. For mobile numbers, it also returns a mobile network code, and together they identify the operator.</p>
+<p>The lookup doesn't show your carrier account, billing address, or call records. It answers one narrow question: what kind of line is this, and who runs it?</p>
+
+<h3>How do I know if my number is VoIP?</h3>
+<p>You can usually tell by how you got the number. Here's a quick check:</p>
+<ol>
+<li>If an app or website gave it to you, like Google Voice, it's non-fixed VoIP.</li>
+<li>If it came bundled with cable or fiber internet at home, it's most likely fixed VoIP.</li>
+<li>If it sits on a SIM or eSIM from a wireless carrier plan, it's mobile.</li>
+</ol>
+<p>Still not sure? Ask your provider which kind of service you pay for. A wireless plan, a home phone bundle, and an app account are three different line types.</p>
+
+<h2 id="why-banks-and-platforms-reject-voip-numbers">Why banks and platforms reject VoIP numbers</h2>
+<p>Banks and platforms reject VoIP numbers because cheap, online-issued numbers are strongly linked to fraud and fake accounts. Your number is supposed to prove you're a real person they can reach. A number anyone can claim online in minutes doesn't prove much.</p>
+<p>Research backs this up. In a <a href="https://research.google/pubs/dialing-back-abuse-on-phone-verified-accounts/" rel="noopener">10-month study presented at ACM CCS 2014</a>, Google researchers bought 4,695 phone-verified accounts. They also analyzed a sample of 300,000 more. They found that abusers widely used free VoIP services to avoid paying for real phone numbers.</p>
+<p>Three official help centers state the rule directly. Here's what each one says:</p>
+<ul>
+<li><strong>Capital One:</strong> its <a href="https://www.capitalone.com/support-center/bank/not-receiving-otp" rel="noopener">One-time PIN support page</a> says VoIP or Wi-Fi-based services are not eligible to receive a code.</li>
+<li><strong>Login.gov:</strong> the federal sign-in service <a href="https://login.gov/help/verify-your-identity/phone-number/" rel="noopener">does not accept</a> Google Voice or similar VoIP numbers. The same goes for premium-rate numbers and most prepaid numbers. It also requires a US-based number.</li>
+<li><strong>OpenAI:</strong> its <a href="https://help.openai.com/en/articles/8983024" rel="noopener">phone verification article</a> lists landlines, VoIP, Google Voice, and premium numbers as unsupported. The stated reason is higher instances of fraud or abuse.</li>
+</ul>
+<p>Keep in mind these are three examples, not a universal rule. Policies differ by platform, and you can compare current rules in our <a href="/research/phone-verification-requirements/">phone verification requirements database</a>.</p>
+
+<h3>Why does my bank reject my Google Voice number?</h3>
+<p>Your bank rejects a Google Voice number because lookups label it non-fixed VoIP. Capital One's policy is the clearest public example. If your number gets rejected for verification, the line type is a far likelier cause than a typo.</p>
+<p>The fix is to register a carrier mobile number in your own name. Login.gov gives the same advice: try another number associated with your name.</p>
+
+<h2 id="google-voice-a-voip-number-built-on-a-real-one">Google Voice: a VoIP number built on a real one</h2>
+<p>Google Voice is the best-known non-fixed VoIP service, and it needs an existing phone line to work. Google's <a href="https://support.google.com/voice/answer/9249103" rel="noopener">subscription types page</a> says the free personal plan requires a phone number to forward calls. It also says single-user plans are only available in the US.</p>
+<p>During <a href="https://support.google.com/voice/answer/115061" rel="noopener">setup</a>, Google asks that your phone be on and able to get texts. Then it texts that phone a code. So a Google Voice number is a layer on top of a line you already have. It doesn't replace one.</p>
+
+<h2 id="privacy-tradeoffs-of-voip-vs-non-voip-numbers">Privacy tradeoffs of VoIP vs non-VoIP numbers</h2>
+<p>Each number type protects you from a different risk. A VoIP number hides your SIM line from the sites you join. A mobile number gives stronger proof of identity, but it's vulnerable to SIM swaps.</p>
+<h3>Is a VoIP number more private?</h3>
+<p>For sign-ups, yes, with limits. A VoIP number keeps your carrier number out of marketing lists and breached databases. It also isn't on your SIM, so a SIM swap on your carrier account doesn't take it directly.</p>
+<p>It isn't anonymous, though. A Google Voice number lives inside a Google account, which holds your identity and the linked phone. If someone takes over that account, the number goes with it.</p>
+<p>Mobile numbers have a different weak spot: the carrier account. A SIM swap is when someone talks your carrier into moving your number to their SIM card. Port-out fraud is the same trick, but the number gets moved to another carrier. The <a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">FBI's IC3</a> logged 1,611 SIM swap complaints in 2021, with adjusted losses above $68 million.</p>
+<p>In response, the FCC adopted <a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">SIM swap and port-out fraud rules</a>, which were published on December 8, 2023. Carriers must use secure authentication before redirecting a number. They must also notify you immediately of any SIM change or port-out request.</p>
+
+<h2 id="voip-vs-non-voip-number-comparison">VoIP vs non-VoIP number comparison</h2>
+<p>Here's how the three line types stack up side by side. The table covers the factors that decide verification and privacy.</p>
+<div class="table-wrap">
+<table>
+<caption>Mobile, fixed VoIP, and non-fixed VoIP numbers compared</caption>
+<thead>
+<tr><th scope="col">Factor</th><th scope="col">Mobile (carrier)</th><th scope="col">Fixed VoIP</th><th scope="col">Non-fixed VoIP</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Lookup label (Twilio)</th><td>mobile</td><td>fixedVoip</td><td>nonFixedVoip</td></tr>
+<tr><th scope="row">Tied to</th><td>SIM or eSIM on a carrier account</td><td>Hardware at one location</td><td>An online account</td></tr>
+<tr><th scope="row">Examples in Twilio docs</th><td>Wireless carrier lines</td><td>Comcast, Vonage</td><td>Google Voice, Enflick</td></tr>
+<tr><th scope="row">Bank and government verification</th><td>The type they expect (Login.gov still refuses most prepaid)</td><td>Refused where all VoIP is excluded, like at Capital One</td><td>Refused by Capital One, Login.gov, OpenAI</td></tr>
+<tr><th scope="row">Main privacy benefit</th><td>The line type verification systems expect</td><td>Separate from your mobile line</td><td>Keeps your SIM number away from sign-ups</td></tr>
+<tr><th scope="row">Main risk</th><td>SIM swap and port-out fraud</td><td>Tied to one physical device</td><td>Provider account takeover, rejection</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="which-number-type-to-use-for-which-account">Which number type to use for which account</h2>
+<p>Use a carrier mobile number for accounts that hold money or identity, and a VoIP number for low-stakes sign-ups. That split matches how platforms classify numbers. It also limits your exposure on each side.</p>
+<ul>
+<li><strong>Banks, payment apps, and government services:</strong> use your carrier mobile number. These services are the most likely to refuse VoIP, and a rejected number can lock you out of recovery.</li>
+<li><strong>Email and password manager accounts:</strong> use your mobile number for recovery, then add an authenticator app or passkey. See <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a>.</li>
+<li><strong>Shopping, newsletters, and loyalty programs:</strong> a VoIP number works where it's accepted and keeps your main number off marketing lists.</li>
+<li><strong>Marketplace listings and dating apps:</strong> a separate number limits who can link your profile to your real identity.</li>
+</ul>
+<p>Decide before you sign up, because changing the number on lots of accounts later is a chore. For the full decision guide, read <a href="/blog/second-number-for-sign-ups/">when to use a second number for sign-ups</a>. If your mobile number guards your bank, lock down the carrier account with our <a href="/blog/sim-swap-protection/">SIM swap protection playbook</a>.</p>
+<p>You don't need to crown one winner in the VoIP vs non-VoIP number debate. The goal is to match each line type to the account it protects. That matching is the heart of <a href="/">phone verification privacy</a>.</p>
+        </div>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <div class="faq">
+            <details>
+              <summary>How do I know if my number is VoIP?</summary>
+              <p>Check who gave it to you. A number from an app or website, like Google Voice, is non-fixed VoIP. A number on a carrier SIM plan is mobile. Home phone service bundled with cable internet is usually fixed VoIP. Line type lookup tools return the same label platforms see.</p>
+            </details>
+            <details>
+              <summary>Why does my bank reject my Google Voice number?</summary>
+              <p>It's because Google Voice is a non-fixed VoIP line. Capital One says VoIP and Wi-Fi-based services are not eligible to receive one-time codes. Banks see these numbers as weak proof of identity, since anyone with a Google account can get one online.</p>
+            </details>
+            <details>
+              <summary>Is a VoIP number more private than a mobile number?</summary>
+              <p>For sign-ups, yes, because it isn't your SIM line. It still sits inside a provider account, like a Google account, that holds your identity. It also fails verification at banks and government services, so it can't replace a mobile number there.</p>
+            </details>
+            <details>
+              <summary>Can platforms see my carrier?</summary>
+              <p>Yes, platforms that run a carrier lookup can see your carrier name. For mobile numbers, Twilio Lookup returns the carrier name plus mobile country and network codes. Platforms don't see your account details, call history, or billing address through this lookup.</p>
+            </details>
+            <details>
+              <summary>Can I make a VoIP number pass verification?</summary>
+              <p>There's no reliable way, and trying isn't a good idea. The line type comes from carrier data, not from anything you control. If a service rejects your number, use a carrier mobile number in your own name, as Login.gov advises.</p>
+            </details>
+          </div>
+        </section>
+
+
+
+        <section class="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://www.twilio.com/docs/lookup/v2-api/line-type-intelligence" rel="noopener">Lookup v2 API: Line Type Intelligence</a>, Twilio</li>
+            <li><a href="https://www.law.cornell.edu/cfr/text/47/9.3" rel="noopener">47 CFR 9.3 Definitions (interconnected VoIP service)</a>, Legal Information Institute, Cornell Law School</li>
+            <li><a href="https://www.capitalone.com/support-center/bank/not-receiving-otp" rel="noopener">One-time PIN Support</a>, Capital One</li>
+            <li><a href="https://login.gov/help/verify-your-identity/phone-number/" rel="noopener">Verify my phone number</a>, Login.gov</li>
+            <li><a href="https://help.openai.com/en/articles/8983024" rel="noopener">What does phone verification look like?</a>, OpenAI</li>
+            <li><a href="https://research.google/pubs/dialing-back-abuse-on-phone-verified-accounts/" rel="noopener">Dialing Back Abuse on Phone Verified Accounts</a>, Google Research (ACM CCS 2014)</li>
+            <li><a href="https://support.google.com/voice/answer/9249103" rel="noopener">Identify Google Voice subscription types</a>, Google Voice Help</li>
+            <li><a href="https://support.google.com/voice/answer/115061" rel="noopener">Set up Google Voice</a>, Google Voice Help</li>
+            <li><a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">Protecting Consumers From SIM-Swap and Port-Out Fraud; Final Rule</a>, Federal Register (FCC)</li>
+            <li><a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">Criminals Increasing SIM Swap Schemes to Steal Millions of Dollars from US Public</a>, FBI IC3</li>
+          </ol>
+        </section>
+
+        <section class="author-box" aria-labelledby="author-box-title">
+          <img src="/img/daniel-moore-320.webp" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
+          <div>
+            <h2 id="author-box-title">About the author</h2>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <section class="section section-alt" aria-labelledby="related-title">
+      <div class="container">
+        <h2 id="related-title">Related guides</h2>
+        <ul class="card-grid card-grid-3">
+          <li class="card">
+            <p class="card-topic">Protection Guides</p>
+            <h3><a href="/blog/second-number-for-sign-ups/">When to Use a Second Number for Sign-Ups (and When Not To)</a></h3>
+            <p>A second phone number for sign-ups protects your main number on low-stakes accounts. See which accounts qualify and which should stay on your main line.</p>
+          </li>
+          <li class="card">
+            <p class="card-topic">Phone Number Risks</p>
+            <h3><a href="/blog/sim-swap-protection/">SIM Swap and Port-Out Fraud: Prevention Playbook</a></h3>
+            <p>Learn how SIM swap and port-out fraud work and which warning signs to watch for. You'll also get AT&amp;T and Verizon locks and a recovery plan.</p>
+          </li>
+          <li class="card">
+            <p class="card-topic">Verification Privacy</p>
+            <h3><a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs Authenticator Apps vs Passkeys</a></h3>
+            <p>Learn how each second factor works and what NIST and CISA say. Then switch without locking yourself out.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand brand-footer"><img src="/img/favicon.svg" alt="" width="28" height="28"> Phone Privacy Lab</p>
+        <p class="muted small">Independent research on phone verification privacy by Daniel Moore.</p>
+      </div>
+      <nav aria-label="Topics">
+        <h2 class="footer-title">Topics</h2>
+        <ul>
+          <li><a href="/blog/topic/phone-number-risks/">Phone Number Risks</a></li>
+          <li><a href="/blog/topic/verification-privacy/">Verification Privacy</a></li>
+          <li><a href="/blog/topic/protection-guides/">Protection Guides</a></li>
+          <li><a href="/blog/topic/platform-deep-dives/">Platform Deep Dives</a></li>
+          <li><a href="/blog/topic/research-data/">Research &amp; Data</a></li>
+          <li><a href="/blog/topic/opinion/">Opinion &amp; Commentary</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Site">
+        <h2 class="footer-title">Site</h2>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/published/">Published</a></li>
+          <li><a href="/resources/">Resources</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Legal">
+        <h2 class="footer-title">Legal</h2>
+        <ul>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+          <li><a href="/disclaimer/">Disclaimer</a></li>
+          <li><a href="/rss.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p class="small muted">Content on Phone Privacy Lab is for information only and is not legal or security advice. The author also writes for smsfast.com. <a href="/disclaimer/">Read the disclaimer</a>.</p>
+      <p class="small muted">&copy; 2026 Daniel Moore</p>
+    </div>
+  </footer>
+</body>
+</html>

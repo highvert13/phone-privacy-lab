@@ -45,7 +45,7 @@
     {
       "url": "/published/",
       "title": "Published Work by Daniel Moore",
-      "description": "Articles and research by Daniel Moore on phone number privacy and SMS verification, on Phone Privacy Lab and SMSFAST.com, with dates and short summaries.",
+      "description": "Articles and research by Daniel Moore on phone number privacy and SMS verification, on Phone Privacy Lab and smsfast.com, with dates and short summaries.",
       "topic": "Page",
       "keywords": [
         "published",
@@ -78,7 +78,7 @@
     {
       "url": "/newsletter/",
       "title": "Phone Privacy Newsletter",
-      "description": "Get new phone privacy research, verification database updates, and platform policy changes by email. Email address only, unsubscribe in one click.",
+      "description": "Get new phone privacy research, verification database updates, and platform policy changes by email. Email address only; unsubscribe in one click.",
       "topic": "Page",
       "keywords": [
         "newsletter",
@@ -190,7 +190,7 @@
     {
       "url": "/blog/topic/opinion/",
       "title": "Opinion & Commentary",
-      "description": "Daniel Moore's commentary on SMS security news, carrier rules, and the shift from SMS codes to authenticator apps and passkeys, with facts sourced.",
+      "description": "Daniel Moore's commentary on SMS security news, carrier rules, and the shift from SMS codes to authenticator apps and passkeys, with sourced facts.",
       "topic": "Blog",
       "keywords": [
         "topic",
@@ -198,110 +198,15 @@
       ]
     },
     {
-      "url": "/blog/what-can-someone-do-with-your-phone-number/",
-      "title": "What Can Someone Do With Your Phone Number?",
-      "description": "What can someone do with your phone number? Real risks like SIM swaps, smishing, spoofing, and people-search lookups, plus the myths and what to do now.",
-      "topic": "Phone Number Risks",
-      "keywords": [
-        "smishing",
-        "spoofing",
-        "people search",
-        "phone number risks"
-      ]
-    },
-    {
-      "url": "/blog/how-your-phone-number-gets-exposed/",
-      "title": "How Your Phone Number Gets Exposed",
-      "description": "How your phone number gets exposed: sign-ups, contact uploads, data brokers, breaches, caller ID, app SDKs, and recycled numbers, with fixes for each.",
-      "topic": "Phone Number Risks",
-      "keywords": [
-        "exposure",
-        "data sharing",
-        "data brokers",
-        "breaches"
-      ]
-    },
-    {
-      "url": "/blog/phone-number-dark-web/",
-      "title": "Is Your Phone Number on the Dark Web? How to Check",
-      "description": "Is your phone number on the dark web? What leaks really mean, which checking tools still work in 2026, the risks, and the steps to take after a leak.",
-      "topic": "Phone Number Risks",
-      "keywords": [
-        "dark web",
-        "data breach",
-        "leak",
-        "breach check"
-      ]
-    },
-    {
-      "url": "/blog/sim-swap-protection/",
-      "title": "SIM Swap and Port-Out Fraud: Prevention Playbook",
-      "description": "How SIM swap and port-out fraud work, the warning signs, AT&T and Verizon locks, and a recovery plan.",
-      "topic": "Phone Number Risks",
-      "keywords": [
-        "sim swap",
-        "port-out fraud",
-        "carrier lock",
-        "fcc"
-      ]
-    },
-    {
-      "url": "/blog/recycled-phone-numbers/",
-      "title": "Recycled Phone Numbers and Account Takeover",
-      "description": "Recycled phone numbers can hand your accounts and login codes to a stranger. Learn the FCC aging rules, the Princeton findings, and what to do first.",
-      "topic": "Phone Number Risks",
-      "keywords": [
-        "recycled numbers",
-        "reassigned numbers",
-        "account takeover"
-      ]
-    },
-    {
       "url": "/blog/why-platforms-ask-for-your-phone-number/",
       "title": "Why Platforms Ask for Your Phone Number",
-      "description": "Why do apps ask for your phone number? Spam control, account recovery, 2FA, contact discovery and ads. See the FTC evidence and how to decide.",
+      "description": "Why do apps ask for your phone number? Spam control, account recovery, 2FA, contact discovery, and ads. See the FTC evidence and how to decide.",
       "topic": "Verification Privacy",
       "keywords": [
         "phone number request",
         "ftc",
         "contact discovery",
         "ads"
-      ]
-    },
-    {
-      "url": "/blog/sms-2fa-vs-authenticator-apps/",
-      "title": "SMS 2FA vs Authenticator Apps vs Passkeys",
-      "description": "How each second factor works, what NIST and CISA say, and how to switch without locking yourself out.",
-      "topic": "Verification Privacy",
-      "keywords": [
-        "2fa",
-        "mfa",
-        "authenticator",
-        "passkeys",
-        "nist"
-      ]
-    },
-    {
-      "url": "/blog/voip-vs-non-voip-numbers/",
-      "title": "VoIP vs Non-VoIP Numbers: Why Platforms Reject Some Numbers",
-      "description": "How platforms detect line type, why banks reject Google Voice, and which number type fits which account.",
-      "topic": "Verification Privacy",
-      "keywords": [
-        "voip",
-        "non-voip",
-        "google voice",
-        "line type"
-      ]
-    },
-    {
-      "url": "/blog/public-sms-inbox-risks/",
-      "title": "Public SMS Inbox Risks: Why Shared Numbers Expose Accounts",
-      "description": "Public SMS inbox risks explained: anyone can read your code, reset your password, or lose you the account. See the study data and safer private options.",
-      "topic": "Verification Privacy",
-      "keywords": [
-        "public sms inbox",
-        "shared numbers",
-        "account takeover"
       ]
     },
     {
@@ -313,40 +218,6 @@
         "phone number privacy",
         "checklist",
         "protect phone number"
-      ]
-    },
-    {
-      "url": "/blog/remove-phone-number-from-data-brokers/",
-      "title": "How to Remove Your Phone Number from Data Broker Sites",
-      "description": "Verified opt-out steps for Spokeo, Whitepages, Truecaller, Google Results about you, and California's DROP.",
-      "topic": "Protection Guides",
-      "keywords": [
-        "data brokers",
-        "opt out",
-        "people search",
-        "drop"
-      ]
-    },
-    {
-      "url": "/blog/second-number-for-sign-ups/",
-      "title": "When to Use a Second Number for Sign-Ups (and When Not To)",
-      "description": "A second phone number for sign ups protects your main number on low-stakes accounts. Learn which accounts qualify and which must stay on your main line.",
-      "topic": "Protection Guides",
-      "keywords": [
-        "second number",
-        "sign ups",
-        "secondary number"
-      ]
-    },
-    {
-      "url": "/blog/find-accounts-linked-to-phone-number/",
-      "title": "How to Find Accounts Linked to Your Phone Number",
-      "description": "Find accounts linked to your phone number with a 5-step audit of your password manager, inbox, and Google, Apple, Microsoft and Meta security pages.",
-      "topic": "Protection Guides",
-      "keywords": [
-        "linked accounts",
-        "account audit",
-        "phone number lookup"
       ]
     }
   ]

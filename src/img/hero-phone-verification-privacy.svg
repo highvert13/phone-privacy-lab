@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fd1c0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0b6e66" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <circle cx="240" cy="210" r="190" fill="url(#bg)"/>
+  <!-- phone -->
+  <rect x="150" y="50" width="180" height="320" rx="28" fill="#15191c"/>
+  <rect x="162" y="62" width="156" height="296" rx="18" fill="#f4f7f7"/>
+  <rect x="215" y="72" width="50" height="8" rx="4" fill="#15191c"/>
+  <!-- sms bubble -->
+  <rect x="178" y="110" width="124" height="64" rx="12" fill="#ffffff" stroke="#d9e0e3" stroke-width="2"/>
+  <rect x="192" y="124" width="60" height="8" rx="4" fill="#a3b1b8"/>
+  <text x="192" y="160" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#0b6e66" letter-spacing="3">482 913</text>
+  <!-- masked number -->
+  <rect x="178" y="196" width="124" height="34" rx="8" fill="#e1f2ef"/>
+  <text x="190" y="219" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#0b6e66">+1 ••• ••• ••42</text>
+  <!-- shield -->
+  <path d="M330 220l64 24v48c0 40-27 69-64 80-37-11-64-40-64-80v-48z" fill="#0b6e66"/>
+  <path d="M304 296l18 18 36-38" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- lock dots -->
+  <circle cx="110" cy="120" r="10" fill="#4fd1c0"/>
+  <circle cx="88" cy="300" r="6" fill="#0b6e66" fill-opacity="0.5"/>
+  <circle cx="410" cy="120" r="8" fill="#0b6e66" fill-opacity="0.4"/>
+</svg>
