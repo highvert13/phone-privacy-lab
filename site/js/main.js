@@ -1,0 +1,14 @@
+// Entry point: each module runs only when its markup is on the page.
+import { initTheme } from "./theme.js";
+import { initNav } from "./nav.js";
+
+initTheme();
+initNav();
+
+if (document.querySelector("[data-db-filter]")) {
+  import("./database.js").then((m) => m.initDatabaseFilter());
+}
+
+if (document.querySelector("[data-ajax-form]")) {
+  import("./forms.js").then((m) => m.initForms());
+}

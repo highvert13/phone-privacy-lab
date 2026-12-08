@@ -1,0 +1,89 @@
+/* Article template */
+.article { padding-block: var(--space-6) var(--space-8); }
+.article-container { max-width: 50rem; }
+
+.breadcrumbs ol { list-style: none; padding: 0; margin: 0 0 var(--space-5); display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--fs-small); color: var(--color-muted); }
+.breadcrumbs li + li::before { content: "/"; margin-right: var(--space-2); color: var(--color-border); }
+.breadcrumbs a { color: var(--color-muted); }
+
+.article-header h1 { margin-bottom: var(--space-4); }
+.article-header .lead { font-size: 1.1875rem; }
+
+.takeaways {
+  background: var(--color-accent-soft);
+  border-radius: var(--radius);
+  padding: var(--space-5);
+  margin-block: var(--space-6);
+}
+.takeaways h2, .toc h2 { font-size: var(--fs-h3); margin-bottom: var(--space-3); }
+.takeaways ul { margin: 0; padding-left: 1.2em; }
+.takeaways li { margin-bottom: var(--space-2); }
+
+.toc {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-5);
+  margin-bottom: var(--space-7);
+}
+.toc ol { margin: 0; padding-left: 1.2em; }
+.toc li { margin-bottom: var(--space-1); }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+
+.article-body { max-width: none; }
+.article-body h2 { margin-top: var(--space-7); scroll-margin-top: 5rem; }
+.article-body h3 { margin-top: var(--space-6); scroll-margin-top: 5rem; }
+.article-body ul, .article-body ol { padding-left: 1.3em; }
+.article-body li { margin-bottom: var(--space-2); }
+
+.callout {
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-bg-alt);
+  padding: var(--space-4) var(--space-5);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-block: var(--space-5);
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout-title { font-weight: 700; margin-bottom: var(--space-2); }
+.callout-warning { border-left-color: #c2410c; background: var(--color-warn-soft); }
+
+.article .faq-section, .article .sources, .article .disclosure-box { margin-top: var(--space-7); }
+.article .faq-section h2, .article .sources h2 { font-size: var(--fs-h2); }
+.sources ol { font-size: var(--fs-small); padding-left: 1.3em; }
+.sources li { margin-bottom: var(--space-2); word-break: break-word; }
+
+.disclosure-box { font-size: var(--fs-small); color: var(--color-muted); border: 1px dashed var(--color-border); border-radius: var(--radius-sm); padding: var(--space-4); }
+.disclosure-box p { margin: 0; }
+
+.author-box {
+  display: grid; grid-template-columns: 1fr; gap: var(--space-4);
+  margin-top: var(--space-7);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+.author-box img { width: 6rem; height: 6rem; border-radius: 50%; }
+.author-box h2 { font-size: var(--fs-h3); margin-bottom: var(--space-2); }
+.author-box p { margin: 0; font-size: var(--fs-small); }
+@media (min-width: 640px) { .author-box { grid-template-columns: 6rem 1fr; align-items: center; } }
+
+/* Contact form */
+.contact-form { margin-block: var(--space-5) var(--space-7); }
+.field { margin-bottom: var(--space-4); }
+.field label { display: block; font-weight: 650; font-size: var(--fs-small); margin-bottom: var(--space-2); }
+.field input, .field select, .field textarea {
+  width: 100%; min-height: 2.875rem;
+  padding: var(--space-2) var(--space-3);
+  font: inherit; color: var(--color-text); background: var(--color-surface);
+  border: 1px solid var(--color-border); border-radius: var(--radius-sm);
+}
+.field textarea { resize: vertical; }
+.field [aria-invalid="true"] { border-color: #c2410c; }
+.field-check { display: flex; gap: var(--space-3); align-items: flex-start; }
+.field-check input { width: 1.25rem; min-height: 1.25rem; margin-top: 0.3rem; flex-shrink: 0; }
+.field-check label { font-weight: 400; margin: 0; }
+.field-hidden { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.contact-form .form-status { margin-top: var(--space-3); }
+
+/* Simple content pages (404 etc.) */
+.page { padding-block: var(--space-8); }

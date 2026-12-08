@@ -1,0 +1,6 @@
+<!-- TODO: заменить на реальное фото Daniel Moore (AVIF/WebP + JPG через <picture>) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Daniel Moore">
+  <rect width="160" height="160" rx="80" fill="#e1f2ef"/>
+  <circle cx="80" cy="62" r="28" fill="#0b6e66"/>
+  <path d="M30 140c6-28 26-42 50-42s44 14 50 42" fill="#0b6e66"/>
+</svg>
