@@ -198,6 +198,30 @@
       ]
     },
     {
+      "url": "/blog/what-can-someone-do-with-your-phone-number/",
+      "title": "What Can Someone Do With Your Phone Number?",
+      "description": "What can someone do with your phone number? Real risks like SIM swaps, smishing, spoofing, and people-search lookups, plus the myths and what to do now.",
+      "topic": "Phone Number Risks",
+      "keywords": [
+        "smishing",
+        "spoofing",
+        "people search",
+        "phone number risks"
+      ]
+    },
+    {
+      "url": "/blog/sim-swap-protection/",
+      "title": "SIM Swap and Port-Out Fraud: Prevention Playbook",
+      "description": "How SIM swap and port-out fraud work, the warning signs, AT&T and Verizon locks, and a recovery plan.",
+      "topic": "Phone Number Risks",
+      "keywords": [
+        "sim swap",
+        "port-out fraud",
+        "carrier lock",
+        "fcc"
+      ]
+    },
+    {
       "url": "/blog/why-platforms-ask-for-your-phone-number/",
       "title": "Why Platforms Ask for Your Phone Number",
       "description": "Why do apps ask for your phone number? Spam control, account recovery, 2FA, contact discovery, and ads. See the FTC evidence and how to decide.",
