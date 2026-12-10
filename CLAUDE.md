@@ -22,7 +22,7 @@ src/
 ├── research/, research/phone-verification-requirements/ (база платформ), resources/ (глоссарий), search/
 ├── css/  tokens.css, base.css, layout.css, components.css, article.css, design.css (визуальный слой), print.css
 ├── js/   main.js (точка входа), theme.js, nav.js, database.js, forms.js, search.js
-├── img/, _headers (заголовки и noindex), robots.txt, search-index.json
+├── img/, _headers (заголовки безопасности; сайт открыт для индексации с 2026-12-10), robots.txt, search-index.json
 site/                               собранный сайт (генерируется, не править)
 tools/build.py                      сборка src -> site, расписание, счётчики, sitemap/rss
 tools/check_site.py                 проверка (по умолчанию src/; `python tools/check_site.py site` для собранного)

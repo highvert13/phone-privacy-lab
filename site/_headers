@@ -1,5 +1,4 @@
 /*
-  X-Robots-Tag: noindex
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Z511eU12gt/Mq5ptsQK9Pm2lY5FN3u0HSyS7npcJA/k='; style-src 'self'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self'; form-action 'self' mailto:; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   X-Content-Type-Options: nosniff
