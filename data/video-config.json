@@ -1,5 +1,5 @@
 {
-  "_help": "Settings for tools/fetch_videos.py. queries: searches per blog topic. require_any: a video must mention at least one of these words in its title or description. blocklist: words that drop a video. blocked_channels: channel names never proposed. trusted_handles: channels whose new uploads are proposed (they still must pass require_any). min_seconds/max_seconds: allowed length.",
+  "_help": "Settings for tools/fetch_videos.py. queries: searches per blog topic. require_any: a video must mention at least one of these words in its title or description. blocklist: words that drop a video. blocked_channels: channel names never proposed. trusted_handles: channels whose new uploads are proposed (they still must pass require_any). min_seconds/max_seconds: allowed length. selection: videos_per_day published automatically, max_per_topic_per_day, min_views and min_subscribers (skipped for trusted_channels). A video's queue position = priority first, then score.",
   "queries": {
     "phone-number-risks": [
       "SIM swap attack explained",
@@ -104,5 +104,34 @@
     "Tech Guide Genie",
     "Business Machines",
     "Fin Saint"
-  ]
+  ],
+  "selection": {
+    "videos_per_day": 3,
+    "max_per_topic_per_day": 1,
+    "min_views": 5000,
+    "min_subscribers": 10000,
+    "trusted_channels": [
+      "CTV News",
+      "NBCLA",
+      "NBC News",
+      "ABC News",
+      "CBS News",
+      "CBS Mornings",
+      "CNBC",
+      "PBS NewsHour",
+      "VICE",
+      "WIRED",
+      "KTLA 5",
+      "NDTV",
+      "News On 6/KOTV",
+      "Consumer Reports",
+      "Federal Trade Commission",
+      "CISAgov",
+      "Electronic Frontier Foundation",
+      "Naomi Brockwell TV",
+      "Techlore",
+      "Techlore Clips",
+      "All Things Secured"
+    ]
+  }
 }

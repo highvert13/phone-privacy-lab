@@ -1,6 +1,7 @@
-# Finds new YouTube videos on the blog's topics once a day and opens a review issue.
-# Needs the repository secret YOUTUBE_API_KEY (YouTube Data API v3). Without it the job does nothing.
-name: Find videos
+# Once a day: find new YouTube videos on the blog's topics, check them against the rules in
+# data/video-config.json, queue the ones that pass, publish the best few, rebuild the site.
+# Needs the repository secret YOUTUBE_API_KEY (YouTube Data API v3).
+name: Find and publish videos
 
 on:
   schedule:
@@ -9,14 +10,13 @@ on:
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: publish
   cancel-in-progress: false
 
 jobs:
-  fetch:
+  videos:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,27 +25,25 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Search YouTube
+      - name: Find and check new videos
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python tools/fetch_videos.py
 
-      - name: Open a review issue
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ -f data/video-report.md ]; then
-            gh label create videos --color 7C5CFF --description "YouTube videos to review" --force
-            gh issue create --label videos --title "Videos to review ($(date -u +%Y-%m-%d))" --body-file data/video-report.md
-            rm data/video-report.md
-          fi
+      - name: Publish today's videos
+        run: python tools/publish_videos.py
 
-      - name: Remember proposed videos
+      - name: Build site
+        run: |
+          python tools/build.py
+          python tools/check_site.py site
+
+      - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data site
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Video candidates ($(date -u +%Y-%m-%d))"
+          git commit -m "Videos ($(date -u +%Y-%m-%d))"
           git pull --rebase
           git push
