@@ -9,7 +9,7 @@ if (document.querySelector("[data-db-filter]")) {
   import("./database.js").then((m) => m.initDatabaseFilter());
 }
 
-if (document.querySelector("[data-ajax-form]")) {
+if (document.querySelector("[data-ajax-form], [data-mailto]")) {
   import("./forms.js").then((m) => m.initForms());
 }
 

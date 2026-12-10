@@ -80,7 +80,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#two-factor-authentication",
           "name": "2FA (two-factor authentication)",
-          "description": "Two-factor authentication asks you for two different proofs before you sign in, like a password and a code. It's the most common form of MFA. See SMS 2FA vs authenticator apps.",
+          "description": "Two-factor authentication asks you for two different proofs before you sign in, like a password and a code. It's a common form of MFA. See SMS 2FA vs authenticator apps.",
           "url": "https://phoneprivacylab.com/resources/#two-factor-authentication",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -100,7 +100,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#carrier-pin",
           "name": "Carrier PIN",
-          "description": "A carrier PIN or passcode protects your mobile account when you contact your carrier. It's not the same as a Number Transfer PIN, which a carrier issues only when you move your number. Never share either one with a caller.",
+          "description": "A carrier PIN or passcode protects your mobile account when you contact your carrier. It's not the same as a Number Transfer PIN, which a carrier gives you to move your number. Never share either one with a caller.",
           "url": "https://phoneprivacylab.com/resources/#carrier-pin",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -160,7 +160,7 @@
           "@type": "DefinedTerm",
           "@id": "https://phoneprivacylab.com/resources/#line-type-lookup",
           "name": "Line type lookup",
-          "description": "A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Platforms run it at sign-up to decide whether to accept a number. See VoIP vs non-VoIP numbers.",
+          "description": "A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Many platforms run it at sign-up to decide whether to accept a number. See VoIP vs non-VoIP numbers.",
           "url": "https://phoneprivacylab.com/resources/#line-type-lookup",
           "inDefinedTermSet": {
             "@id": "https://phoneprivacylab.com/resources/#glossary"
@@ -353,7 +353,6 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/research/">Research</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/newsletter/">Newsletter</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
         <form class="header-search" action="/search/" method="get" role="search">
@@ -382,7 +381,6 @@
         <header class="article-header">
           <h1>Phone Privacy Resources and Glossary</h1>
           <p class="lead">This page gathers the official sources I send readers to. You'll find where to report fraud, how to lock your number, and the key standards. At the end, there's a glossary of common phone privacy terms in plain words.</p>
-          <p class="muted small">Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
         </header>
 
         <nav class="toc" aria-labelledby="toc-title">
@@ -418,7 +416,7 @@
 <p>I couldn't load T-Mobile's official pages to verify them, so T-Mobile isn't listed here. Whatever your carrier, ask for a SIM change lock and a port-out lock.</p>
 
 <h2 id="standards">Standards and official guidance: who sets the rules?</h2>
-<p>Two US sources shape most advice on phone-based login security: NIST and CISA. NIST writes the federal standard for authentication, which is how you prove it's you. CISA publishes practical guidance you can act on.</p>
+<p>Two US sources shape a lot of the advice on phone-based login security: NIST and CISA. NIST writes the federal standard for authentication, which is how you prove it's you. CISA publishes practical guidance you can act on.</p>
 <ul>
   <li><strong><a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B-4</a>.</strong> The federal guideline on authentication. It treats codes sent over the phone network as a restricted authenticator, a login method NIST limits.</li>
   <li><strong><a href="https://www.cisa.gov/MFA" rel="noopener">CISA: More than a Password</a>.</strong> CISA's MFA page says any MFA beats none. MFA means using more than one proof to sign in. CISA calls FIDO/WebAuthn the only widely available phishing-resistant option.</li>
@@ -446,13 +444,13 @@
 <p>These short definitions cover the terms I use most on the site. Each term has its own link, so you can share just one definition.</p>
 <dl>
   <dt id="two-factor-authentication">2FA (two-factor authentication)</dt>
-  <dd>Two-factor authentication asks you for two different proofs before you sign in, like a password and a code. It's the most common form of MFA. See <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps</a>.</dd>
+  <dd>Two-factor authentication asks you for two different proofs before you sign in, like a password and a code. It's a common form of MFA. See <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps</a>.</dd>
 
   <dt id="authenticator-app">Authenticator app</dt>
   <dd>An authenticator app makes time-based one-time codes on your device, so each code works only for a short time. The codes never travel over the phone network, so a SIM swap can't intercept them.</dd>
 
   <dt id="carrier-pin">Carrier PIN</dt>
-  <dd>A carrier PIN or passcode protects your mobile account when you contact your carrier. It's not the same as a Number Transfer PIN, which a carrier issues only when you move your number. Never share either one with a caller.</dd>
+  <dd>A carrier PIN or passcode protects your mobile account when you contact your carrier. It's not the same as a Number Transfer PIN, which a carrier gives you to move your number. Never share either one with a caller.</dd>
 
   <dt id="cnam">CNAM (Caller ID Name)</dt>
   <dd>CNAM is the name you see next to an incoming phone number. The provider receiving the call looks it up in a CNAM database. The <a href="https://docs.fcc.gov/public/attachments/DOC-415059A1.pdf" rel="noopener">FCC notes</a> these databases reportedly aren't reliably accurate and can be manipulated.</dd>
@@ -470,7 +468,7 @@
   <dd>An eSIM is a digital SIM built into your phone instead of a removable card. On its own, it doesn't stop SIM swap fraud, because a carrier can move it to another device.</dd>
 
   <dt id="line-type-lookup">Line type lookup</dt>
-  <dd>A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Platforms run it at sign-up to decide whether to accept a number. See <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</dd>
+  <dd>A line type lookup checks what kind of line a number is, like mobile, landline, or VoIP. Many platforms run it at sign-up to decide whether to accept a number. See <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</dd>
 
   <dt id="mfa">MFA (multifactor authentication)</dt>
   <dd>MFA asks for two or more authenticators, or proofs of identity, before it lets you into an account. CISA says people who turn it on are significantly less likely to be hacked.</dd>
@@ -586,7 +584,6 @@
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
           <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/rss.xml">RSS</a></li>
         </ul>
       </nav>
     </div>

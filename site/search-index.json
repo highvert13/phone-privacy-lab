@@ -3,7 +3,7 @@
     {
       "url": "/",
       "title": "Phone Verification Privacy Research by Daniel Moore",
-      "description": "Daniel Moore is a privacy and SMS verification researcher. He tracks where your verified phone number ends up and how to verify accounts safely.",
+      "description": "Daniel Moore is a privacy and SMS verification researcher. He explains where your verified phone number can end up and how to verify accounts safely.",
       "topic": "Page",
       "keywords": [
         "home",
@@ -13,7 +13,7 @@
     {
       "url": "/blog/",
       "title": "Phone Privacy Blog by Daniel Moore",
-      "description": "Articles by Daniel Moore on phone number risks, verification privacy, and protection guides, each checked against platform help pages and primary sources.",
+      "description": "Articles by Daniel Moore on phone number risks, verification privacy, and protection guides, based on platform help pages and other primary sources.",
       "topic": "Blog",
       "keywords": [
         "blog",
@@ -23,7 +23,7 @@
     {
       "url": "/about/",
       "title": "About Daniel Moore",
-      "description": "Daniel Moore is a privacy and SMS verification researcher and founder of Phone Privacy Lab. See what he researches, how he works, and where he publishes.",
+      "description": "Daniel Moore is a privacy and SMS verification researcher and the author of Phone Privacy Lab. See what he researches, how he works, and where he publishes.",
       "topic": "Page",
       "keywords": [
         "about",
@@ -34,7 +34,7 @@
     {
       "url": "/about/methodology/",
       "title": "How I Research and Fact-Check Phone Privacy",
-      "description": "How Daniel Moore researches phone verification privacy: which sources count, how claims are checked, how the database is dated, and how errors are fixed.",
+      "description": "How Daniel Moore researches phone verification privacy: which sources count, how claims are checked, how the database is updated, and how errors are fixed.",
       "topic": "Page",
       "keywords": [
         "methodology",
@@ -45,7 +45,7 @@
     {
       "url": "/published/",
       "title": "Published Work by Daniel Moore",
-      "description": "Articles and research by Daniel Moore on phone number privacy and SMS verification, on Phone Privacy Lab and smsfast.com, with dates and short summaries.",
+      "description": "Articles and research by Daniel Moore on phone number privacy and SMS verification, on Phone Privacy Lab and smsfast.com, with a short summary of each.",
       "topic": "Page",
       "keywords": [
         "published",
@@ -66,23 +66,13 @@
     {
       "url": "/research/phone-verification-requirements/",
       "title": "Phone Verification Requirements Database",
-      "description": "Which platforms require a phone number? Verified data on 17 platforms: when each asks, how to limit exposure, and the official help page behind each row.",
+      "description": "Which platforms require a phone number? Sourced data on 17 platforms: when each asks, how to limit exposure, and the official help page behind each row.",
       "topic": "Research & Data",
       "keywords": [
         "database",
         "platforms",
         "requirements",
         "verification"
-      ]
-    },
-    {
-      "url": "/newsletter/",
-      "title": "Phone Privacy Newsletter",
-      "description": "Get new phone privacy research, verification database updates, and platform policy changes by email. Email address only; unsubscribe in one click.",
-      "topic": "Page",
-      "keywords": [
-        "newsletter",
-        "email updates"
       ]
     },
     {
@@ -110,7 +100,7 @@
     {
       "url": "/privacy-policy/",
       "title": "Privacy Policy",
-      "description": "How Phone Privacy Lab handles your data: no tracking cookies, no phone numbers collected, and only the details you send through the contact or newsletter forms.",
+      "description": "How Phone Privacy Lab handles your data: no tracking cookies, no phone numbers collected, and only the details you choose to send me by email.",
       "topic": "Legal",
       "keywords": [
         "privacy policy",
@@ -130,7 +120,7 @@
     {
       "url": "/disclaimer/",
       "title": "Disclaimer",
-      "description": "Phone Privacy Lab is not legal, financial, or security advice. Read how facts are dated, how I disclose outside writing work, and how to report errors.",
+      "description": "Phone Privacy Lab is not legal, financial, or security advice. Read how facts can change, how I disclose outside writing work, and how to report errors.",
       "topic": "Legal",
       "keywords": [
         "disclaimer",
@@ -190,7 +180,7 @@
     {
       "url": "/blog/topic/opinion/",
       "title": "Opinion & Commentary",
-      "description": "Daniel Moore's commentary on SMS security news, carrier rules, and the shift from SMS codes to authenticator apps and passkeys, with sourced facts.",
+      "description": "Daniel Moore's commentary on SMS security news, carrier rules, and the shift from SMS codes to authenticator apps and passkeys, with facts sourced.",
       "topic": "Blog",
       "keywords": [
         "topic",
@@ -212,7 +202,7 @@
     {
       "url": "/blog/sim-swap-protection/",
       "title": "SIM Swap and Port-Out Fraud: Prevention Playbook",
-      "description": "How SIM swap and port-out fraud work, the warning signs, AT&T and Verizon locks, and a recovery plan.",
+      "description": "SIM swap protection guide: how SIM swap and port-out fraud work, warning signs, AT&T and Verizon locks, FCC rules, and a recovery plan.",
       "topic": "Phone Number Risks",
       "keywords": [
         "sim swap",
@@ -224,7 +214,7 @@
     {
       "url": "/blog/why-platforms-ask-for-your-phone-number/",
       "title": "Why Platforms Ask for Your Phone Number",
-      "description": "Why do apps ask for your phone number? Spam control, account recovery, 2FA, contact discovery, and ads. See the FTC evidence and how to decide.",
+      "description": "Why do apps ask for your phone number? Spam control, account recovery, 2FA, contact discovery and ads. See the FTC evidence and how to decide.",
       "topic": "Verification Privacy",
       "keywords": [
         "phone number request",
@@ -236,7 +226,7 @@
     {
       "url": "/blog/sms-2fa-vs-authenticator-apps/",
       "title": "SMS 2FA vs Authenticator Apps vs Passkeys",
-      "description": "How each second factor works, what NIST and CISA say, and how to switch without locking yourself out.",
+      "description": "SMS 2FA vs authenticator app vs passkeys: how each works, what NIST SP 800-63B-4 and CISA say, and how to switch without locking yourself out.",
       "topic": "Verification Privacy",
       "keywords": [
         "2fa",
@@ -249,7 +239,7 @@
     {
       "url": "/blog/voip-vs-non-voip-numbers/",
       "title": "VoIP vs Non-VoIP Numbers: Why Platforms Reject Some Numbers",
-      "description": "How platforms detect line type, why banks reject Google Voice, and which number type fits which account.",
+      "description": "VoIP vs non-VoIP number explained: how platforms detect line type, why banks reject Google Voice, and which number type fits which account.",
       "topic": "Verification Privacy",
       "keywords": [
         "voip",
@@ -261,7 +251,7 @@
     {
       "url": "/blog/phone-number-privacy/",
       "title": "The Complete Guide to Phone Number Privacy",
-      "description": "How your number gets exposed, what someone can do with it, and a 7-step checklist to protect it.",
+      "description": "Phone number privacy explained: how your number gets exposed, what someone can do with it, and a 7-step checklist to protect it in 2026.",
       "topic": "Protection Guides",
       "keywords": [
         "phone number privacy",

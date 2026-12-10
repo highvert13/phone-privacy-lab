@@ -29,9 +29,9 @@
   <link rel="stylesheet" href="/css/tokens.css?v=0a21ebc1a2">
   <link rel="stylesheet" href="/css/base.css?v=1055b286c6">
   <link rel="stylesheet" href="/css/layout.css?v=b715b83ec2">
-  <link rel="stylesheet" href="/css/components.css?v=a2e69cd0f7">
+  <link rel="stylesheet" href="/css/components.css?v=838d493c8b">
   <link rel="stylesheet" href="/css/print.css?v=6d0a1d395c" media="print">
-  <script type="module" src="/js/main.js?v=49f1de9e0c"></script>
+  <script type="module" src="/js/main.js?v=ad18bb8db5"></script>
   <link rel="stylesheet" href="/css/article.css?v=90cae81e0a">
 
   <script type="application/ld+json">
@@ -59,7 +59,8 @@
       "image": "https://phoneprivacylab.com/img/og-home.png",
       "citation": [
         "https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm",
-        "https://www.nelsonmullins.com/insights/alerts/fcc-download/all/fcc-sim-swap-and-port-out-fraud-compliance-deadline-set-for-dec-17",
+        "https://www.federalregister.gov/documents/2026/11/17/2026-23400/protecting-consumers-from-sim-swap-and-port-out-fraud",
+        "https://www.federalregister.gov/documents/2026/11/18/2026-23522/protecting-consumers-from-sim-swap-and-port-out-fraud",
         "https://www.ic3.gov/PSA/2022/PSA220208",
         "https://www.verizon.com/about/account-security/sim-swapping",
         "https://www.verizon.com/about/account-security/unauthorized-port-outs",
@@ -109,7 +110,7 @@
           "name": "How do I know if I've been SIM swapped?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The clearest sign is your phone suddenly losing service while Wi-Fi still works. FINRA also lists alerts about a new device you didn't add, lockouts from online accounts, and unexpected transactions. If you see these together, call your carrier from another phone immediately. Ask whether a SIM change or port-out happened."
+            "text": "The clearest sign is your phone suddenly losing service while other devices nearby still work. FINRA also lists alerts about a new device you didn't add, lockouts from online accounts, and unexpected transactions. If you see these together, call your carrier from another phone immediately. Ask whether a SIM change or port-out happened."
           }
         },
         {
@@ -117,7 +118,7 @@
           "name": "How do I set a port-out PIN with my carrier?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You request a Number Transfer PIN only when leaving a carrier, so your real port-out protection is a lock. Verizon customers turn on Number Lock in My Verizon. AT&T customers turn on Wireless Account Lock in the AT&T app, which blocks transfer PIN requests. Never share either PIN with a caller."
+            "text": "You request a Number Transfer PIN only when leaving a carrier, so your real port-out protection is a lock. Verizon customers turn on Number Lock in My Verizon. AT&T customers turn on Wireless Account Lock in the AT&T app, which blocks number transfers. Never share either PIN with a caller."
           }
         },
         {
@@ -141,7 +142,7 @@
           "name": "Are the FCC SIM swap rules in effect?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not fully yet, as of December 8, 2026. The FCC adopted the rules on November 15, 2023, but core requirements waited for federal paperwork review. A November 2026 Bureau announcement set the compliance date for December 17, 2026, according to a Nelson Mullins legal alert. Until then, rely on your carrier's existing free locks."
+            "text": "Not fully yet, as of December 9, 2026. The FCC adopted the rules on November 15, 2023, but core requirements waited for federal paperwork review. Federal Register notices set compliance for December 17, 2026 (SIM changes) and December 18, 2026 (port-outs). Until then, rely on your carrier's existing free locks."
           }
         }
       ]
@@ -149,7 +150,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/css/design.css?v=6cc3af4de2">
+  <link rel="stylesheet" href="/css/design.css?v=4822f04b7d">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -171,7 +172,6 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/research/">Research</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/newsletter/">Newsletter</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
         <form class="header-search" action="/search/" method="get" role="search">
@@ -276,23 +276,23 @@
 <p>Only Account Owners or Account Managers can change these settings. Verizon says store and customer service staff can't turn SIM Protection off for you. After you disable it, a 15-minute delay applies before a new SIM can be activated.</p>
 <p><strong>AT&amp;T.</strong> AT&amp;T's <a href="https://www.att.com/support/article/wireless/000102016/" rel="noopener">Wireless Account Lock</a> is a free feature in the AT&amp;T app. For postpaid accounts, open the app, tap the person icon, and select Wireless account lock. Then swipe to lock, using the app on a device that's active on your wireless account.</p>
 <p>AT&amp;T says the lock blocks <a href="https://www.att.com/support/article/wireless/KM1001034/" rel="noopener">SIM and eSIM changes</a> and number transfers. Only users with primary or secondary access can toggle it on postpaid accounts. Prepaid customers confirm the change with a one-time code texted to the device.</p>
-<p><strong>T-Mobile and other carriers.</strong> I couldn't confirm T-Mobile's current feature names on its own pages, so I haven't listed them here. Ask your carrier for a SIM change lock and a port-out lock. Once the FCC rules apply, every wireless provider must offer both for free.</p>
+<p><strong>T-Mobile and other carriers.</strong> This guide doesn't cover T-Mobile's feature names. Ask your carrier for a SIM change lock and a port-out lock. Once the FCC rules apply, every wireless provider must offer a free lock against both.</p>
 <h3>Step 2: Treat the Number Transfer PIN as a one-time secret</h3>
 <p>A Number Transfer PIN is a short-lived code you request only when you're leaving a carrier. It's not a standing lock. If a criminal gets it, along with your account number, they can port your number.</p>
 <p><a href="https://www.verizon.com/support/port-out-faqs/" rel="noopener">Verizon's transfer PIN</a> expires after 7 days, and Number Lock must be off before you can move a number. <a href="https://www.att.com/support/article/wireless/KM1447526" rel="noopener">AT&amp;T's Number Transfer PIN</a> expires after 4 days, or 14 days for business accounts.</p>
-<p>At AT&amp;T, you request it in the app under Settings, then Transfer phone number, or by dialing *PORT. AT&amp;T says it will never call and ask for your passcode or port-out PIN.</p>
+<p>At AT&amp;T, you request it in the app under Settings, then Transfer phone number, or by dialing *PORT. Only users with primary online access can request it in the app or online.</p>
 <p>Did someone generate a transfer PIN you didn't request? Verizon's Number Lock page says to call *611 or 1-800-922-0204 immediately. I also recommend checking the email tied to your carrier account for any transfer PIN notice you didn't expect.</p>
 <h3>Step 3: Move two-factor authentication off SMS</h3>
-<p>Moving 2FA off text messages takes away the prize a SIM swapper is after. CISA's guidance says plainly not to use SMS as a second factor. It recommends FIDO hardware security keys first, and FIDO passkeys as an acceptable alternative.</p>
+<p>Moving 2FA off text messages takes away the prize a SIM swapper is after. CISA's guidance for highly targeted people says plainly not to use SMS as a second factor. It recommends FIDO hardware security keys first, and FIDO passkeys as an acceptable alternative.</p>
 <p>Start with your email account, because it resets everything else. Then move banks, brokerages, and crypto exchanges to an authenticator app, passkey, or security key. Remove the phone number as a recovery option where the service allows it. My comparison of <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a> covers the trade-offs in detail.</p>
 <h3>Step 4: Shrink what attackers know about you</h3>
 <p>Social engineering runs on personal details, so fewer exposed details mean fewer convincing impersonations. The FBI recommends using a unique password for every account and limiting what you share online. I also recommend keeping your main number off sign-up forms that don't need it. My hub on <a href="/">phone verification privacy</a> explains where your number tends to leak.</p>
 
 <h2 id="at-amp-t-vs-verizon-protections-compared">AT&amp;T vs Verizon: how do their protections compare?</h2>
-<p>AT&amp;T uses one lock for both attack paths, while Verizon splits SIM changes and port-outs into two toggles. The table below lists only details I confirmed on each carrier's own pages.</p>
+<p>AT&amp;T uses one lock for both attack paths, while Verizon splits SIM changes and port-outs into two toggles. The table below lists only details from each carrier's own help pages.</p>
 <div class="table-wrap">
 <table>
-<caption>Carrier SIM swap and port-out protections (verified December 8, 2026)</caption>
+<caption>Carrier SIM swap and port-out protections (per carrier help pages, December 2026)</caption>
 <thead>
 <tr><th scope="col">Feature</th><th scope="col">AT&amp;T</th><th scope="col">Verizon</th></tr>
 </thead>
@@ -324,7 +324,7 @@
 <li>Give victims a simple fraud reporting process and free documentation of the fraud on request.</li>
 </ul>
 <p>The compliance timeline has stretched over three years. The order took effect on January 8, 2024, but provisions with paperwork requirements waited for OMB review. OMB is the White House office that reviews federal paperwork rules.</p>
-<p>A <a href="https://www.nelsonmullins.com/insights/alerts/fcc-download/all/fcc-sim-swap-and-port-out-fraud-compliance-deadline-set-for-dec-17" rel="noopener">Nelson Mullins alert from November 20, 2026</a>, reports the new deadline. The FCC Wireline Competition Bureau set compliance for December 17, 2026. So as of today, compliance is scheduled to begin later this month.</p>
+<p>Two Federal Register notices set the deadlines. Carriers must comply with the <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23400/protecting-consumers-from-sim-swap-and-port-out-fraud" rel="noopener">SIM change rules by December 17, 2026</a>. The <a href="https://www.federalregister.gov/documents/2026/11/18/2026-23522/protecting-consumers-from-sim-swap-and-port-out-fraud" rel="noopener">port-out rules follow on December 18, 2026</a>. So when this guide was published, compliance was still about a week away.</p>
 <div class="callout"><p class="callout-title">Note</p><p>The rules make carriers offer locks, but they don't switch them on for you. You still have to do that yourself.</p></div>
 
 <h2 id="what-should-i-do-right-after-a-sim-swap">What should I do right after a SIM swap?</h2>
@@ -335,7 +335,7 @@
 <li><strong>Lock down your money.</strong> Call your bank, brokerage, and any crypto exchange. FINRA advises locking or freezing existing accounts and closing unauthorized new ones.</li>
 <li><strong>Replace SMS 2FA.</strong> Switch every account you recover to an authenticator app, passkey, or security key.</li>
 <li><strong>Place a fraud alert.</strong> FINRA recommends placing a fraud alert on your credit profiles.</li>
-<li><strong>Report it.</strong> The <a href="https://consumer.ftc.gov/articles/what-do-if-you-were-scammed" rel="noopener">FTC directs identity theft victims</a> to IdentityTheft.gov for a personalized recovery plan. File reports with the FBI IC3 and local law enforcement too.</li>
+<li><strong>Report it.</strong> If a scammer misused your personal information, the <a href="https://consumer.ftc.gov/articles/what-do-if-you-were-scammed" rel="noopener">FTC points you</a> to IdentityTheft.gov for a recovery plan. File reports with the FBI IC3 and local law enforcement too.</li>
 <li><strong>Document everything.</strong> Keep a dated log of calls, ticket numbers, and losses. The FCC rules require carriers to give victims fraud documentation at no cost.</li>
 </ol>
 <p>Once the number is back, ask whether it stays assigned to you long term. A canceled and reassigned number creates a separate risk. I cover it in recycled phone numbers and account takeover.</p>
@@ -350,11 +350,11 @@
           <div class="faq">
             <details>
               <summary>How do I know if I&#x27;ve been SIM swapped?</summary>
-              <p>The clearest sign is your phone suddenly losing service while Wi-Fi still works. FINRA also lists alerts about a new device you didn't add, lockouts from online accounts, and unexpected transactions. If you see these together, call your carrier from another phone immediately. Ask whether a SIM change or port-out happened.</p>
+              <p>The clearest sign is your phone suddenly losing service while other devices nearby still work. FINRA also lists alerts about a new device you didn't add, lockouts from online accounts, and unexpected transactions. If you see these together, call your carrier from another phone immediately. Ask whether a SIM change or port-out happened.</p>
             </details>
             <details>
               <summary>How do I set a port-out PIN with my carrier?</summary>
-              <p>You request a Number Transfer PIN only when leaving a carrier, so your real port-out protection is a lock. Verizon customers turn on Number Lock in My Verizon. AT&amp;T customers turn on Wireless Account Lock in the AT&amp;T app, which blocks transfer PIN requests. Never share either PIN with a caller.</p>
+              <p>You request a Number Transfer PIN only when leaving a carrier, so your real port-out protection is a lock. Verizon customers turn on Number Lock in My Verizon. AT&amp;T customers turn on Wireless Account Lock in the AT&amp;T app, which blocks number transfers. Never share either PIN with a caller.</p>
             </details>
             <details>
               <summary>What should I do right after a SIM swap?</summary>
@@ -366,7 +366,7 @@
             </details>
             <details>
               <summary>Are the FCC SIM swap rules in effect?</summary>
-              <p>Not fully yet, as of December 8, 2026. The FCC adopted the rules on November 15, 2023, but core requirements waited for federal paperwork review. A November 2026 Bureau announcement set the compliance date for December 17, 2026, according to a Nelson Mullins legal alert. Until then, rely on your carrier's existing free locks.</p>
+              <p>Not fully yet, as of December 9, 2026. The FCC adopted the rules on November 15, 2023, but core requirements waited for federal paperwork review. Federal Register notices set compliance for December 17, 2026 (SIM changes) and December 18, 2026 (port-outs). Until then, rely on your carrier's existing free locks.</p>
             </details>
           </div>
 </section>
@@ -377,7 +377,8 @@
           <h2 id="sources-title">Sources</h2>
           <ol>
             <li><a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">Protecting Consumers From SIM-Swap and Port-Out Fraud (Report and Order, 88 FR 85794)</a>, Federal Communications Commission via GovInfo</li>
-            <li><a href="https://www.nelsonmullins.com/insights/alerts/fcc-download/all/fcc-sim-swap-and-port-out-fraud-compliance-deadline-set-for-dec-17" rel="noopener">FCC SIM Swap and Port-Out Fraud Compliance Deadline Set for Dec. 17</a>, Nelson Mullins</li>
+            <li><a href="https://www.federalregister.gov/documents/2026/11/17/2026-23400/protecting-consumers-from-sim-swap-and-port-out-fraud" rel="noopener">Protecting Consumers From SIM-Swap and Port-Out Fraud (91 FR 73684)</a>, Federal Communications Commission via the Federal Register</li>
+            <li><a href="https://www.federalregister.gov/documents/2026/11/18/2026-23522/protecting-consumers-from-sim-swap-and-port-out-fraud" rel="noopener">Protecting Consumers From SIM-Swap and Port-Out Fraud (91 FR 74126)</a>, Federal Communications Commission via the Federal Register</li>
             <li><a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">Criminals Increasing SIM Swap Schemes to Steal Millions of Dollars from US Public (PSA I-020822-PSA)</a>, FBI Internet Crime Complaint Center</li>
             <li><a href="https://www.verizon.com/about/account-security/sim-swapping" rel="noopener">SIM Swapping</a>, Verizon</li>
             <li><a href="https://www.verizon.com/about/account-security/unauthorized-port-outs" rel="noopener">Unauthorized Port Outs</a>, Verizon</li>
@@ -395,7 +396,7 @@
           <img src="/img/daniel-moore-320.webp?v=ef0b1129c6" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
           <div>
             <h2 id="author-box-title">About the author</h2>
-            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the author of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
           </div>
         </section>
       </div>
@@ -453,7 +454,6 @@
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
           <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/rss.xml">RSS</a></li>
         </ul>
       </nav>
     </div>

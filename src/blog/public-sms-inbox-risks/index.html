@@ -122,7 +122,7 @@
           "name": "Why do apps reject numbers from public inbox sites?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Many of these numbers are VoIP lines, meaning internet-based numbers, and platforms link VoIP to fraud. OpenAI doesn't support VoIP or Google Voice numbers. Microsoft says VoIP numbers can't be added for sign-in or verification codes."
+            "text": "Many of these numbers are VoIP lines, meaning internet-based numbers, and some platforms link VoIP to fraud. OpenAI doesn't support VoIP or Google Voice numbers. Microsoft says VoIP numbers can't be added for sign-in or verification codes."
           }
         },
         {
@@ -160,7 +160,6 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/research/">Research</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/newsletter/">Newsletter</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
         <form class="header-search" action="/search/" method="get" role="search">
@@ -191,7 +190,7 @@
         <header class="article-header">
           <p class="eyebrow">Verification Privacy</p>
           <h1>Public SMS Inbox Risks: Why Shared Numbers Expose Your Accounts</h1>
-          <p class="lead">Thinking about using a public SMS inbox to get past a sign-up form? Here's the catch: every incoming text shows up on an open web page. So anyone can read your verification code, and anyone can reset your password later. Platforms also block many of these numbers, so a private option is the only safe choice for accounts you keep.</p>
+          <p class="lead">Thinking about using a public SMS inbox to get past a sign-up form? Here's the catch: every incoming text shows up on an open web page. So anyone can read your verification code, and anyone could reset your password later. Platforms also block many of these numbers, so a private option is the only safe choice for accounts you keep.</p>
           <div class="byline">
             <img src="/img/daniel-moore-320.webp" alt="Daniel Moore" width="48" height="48">
             <p>
@@ -236,7 +235,7 @@
 <p>Every code sent to a public inbox number is visible to everyone who opens that page. Whoever reads it first can use it. And scrapers, bots that copy web pages automatically, can collect it too.</p>
 <p>The scale is huge. The 2023 study <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">Your Code is 0000</a> monitored 17,141 numbers on 29 public SMS gateways for close to 12 months. "Gateway" is the researchers' term for these inbox sites. They collected 70,951,728 messages from 212 services.</p>
 <p>Most of that traffic is login material. The study found that 77.02% of messages contained a one-time code. The authors concluded that these numbers are mainly used to create accounts on online platforms.</p>
-<p>And codes aren't the only leak. The same study found services that put email addresses or usernames inside the text. Some healthcare messages included names, test results, and appointment details. Once posted, that data stays readable by anyone.</p>
+<p>And codes aren't the only leak. The same study found services that put email addresses or usernames inside the text. Some healthcare messages included names, COVID-19 test results, and appointment details. Once posted, that data stays readable by anyone.</p>
 
 <h2 id="anyone-can-reset-your-password-on-that-number">Anyone can reset your password on that number</h2>
 <p>If an account uses a shared number for recovery, a stranger can take it over. They enter the number on the reset page, read the code on the public site, and set a new password.</p>
@@ -246,15 +245,15 @@
 
 <h2 id="platforms-block-shared-numbers">Why platforms block shared numbers</h2>
 <p>Many platforms reject the number types that public inbox sites rely on. A blocked number fails at sign-up or, worse, later when you need to recover the account.</p>
-<p>Public inbox numbers are often internet-based lines, also called VoIP (Voice over Internet Protocol). The <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a> found more than 6,000 numbers, 36% of the dataset, registered with providers such as Google Voice or TextNow. The authors note these lines can be rented and canceled at any time.</p>
+<p>Public inbox numbers are often internet-based lines, also called VoIP (Voice over Internet Protocol). The <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a> notes that VoIP lines can be rented and canceled at any time. Over 6,000 numbers, 36% of the dataset, were also used to sign up for Google Voice or TextNow.</p>
 <p>Platforms respond with blanket rules. <a href="https://help.openai.com/en/articles/8983024" rel="noopener">OpenAI's help center</a> says landlines, VoIP numbers, Google Voice numbers, and premium numbers aren't supported. It explains that these types are "often associated with higher instances of fraud or abuse."</p>
 <p><a href="https://support.microsoft.com/en-us/account-billing/update-your-mobile-device-to-receive-an-sms-verification-code-for-your-microsoft-account-7b6f884c-fb0e-436d-9f4a-fe27b5b10eb1" rel="noopener">Microsoft</a> states that VoIP numbers can't be added to sign in or get verification codes. I explain how platforms detect line types in <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>. And the <a href="/research/phone-verification-requirements/">phone verification requirements database</a> tracks current platform rules.</p>
 
 <h2 id="you-cannot-recover-the-account-later">You can't recover the account later</h2>
 <p>An account tied to a public inbox number has no reliable recovery path. You never controlled the number, so you can't count on getting its codes again.</p>
-<p>These numbers and sites come and go. The <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a> found 9.1% of numbers appeared on more than one gateway. Of the 29 gateways first identified, 14 were missing from a later check.</p>
+<p>These numbers and sites come and go. The <a href="https://arxiv.org/html/2306.14497v1" rel="noopener">study</a> found 9.1% of numbers appeared on more than one gateway. When the authors searched again 18 months later, 14 of the original 29 gateways no longer turned up.</p>
 <p>Recovery systems treat your phone number as a security factor, not just contact data. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a> (Sec. 3.1.3.3) says setting or changing a pre-registered number counts as binding a new authenticator. In plain words, the number becomes one of your keys to the account. So when that key is public, the account's security is public too.</p>
-<p>Lockouts pile up over time. If the platform asks for a code when you log in again, you may never see it. Support teams usually require proof that you control the number on file, and you can't provide it.</p>
+<p>Lockouts pile up over time. If the platform asks for a code when you log in again, you may never see it. Support teams often ask for proof that you control the number on file, and you can't provide it.</p>
 
 <h2 id="terms-of-service-and-legal-issues">What about terms of service and legal issues?</h2>
 <p>The main conflict is with platform terms, not with owning or reading a number. Many terms expect you to register with an accurate number that belongs to you.</p>
@@ -263,7 +262,7 @@
 <li><strong>Google Voice.</strong> Its <a href="https://support.google.com/voice/answer/9230450?hl=en" rel="noopener">acceptable use policy</a> says "Do not create multiple user accounts." It also bans accounts created "under false or fraudulent pretenses."</li>
 <li><strong>OpenAI.</strong> Its <a href="https://help.openai.com/en/articles/8983024" rel="noopener">help center</a> excludes VoIP and Google Voice numbers from phone verification.</li>
 </ul>
-<p>A shared number can make your registration inaccurate under those terms. In practice, that often means a closed or locked account. I'm not a lawyer, so read the terms of each service and get legal advice for specific cases.</p>
+<p>A shared number can make your registration inaccurate under those terms. In practice, that can lead to a closed or locked account. I'm not a lawyer, so read the terms of each service and get legal advice for specific cases.</p>
 
 <h2 id="private-options-compared">Private options compared: what to use instead</h2>
 <p>Private options keep your codes visible only to you. They mostly differ in recovery and in how long they last.</p>
@@ -307,7 +306,7 @@
             </details>
             <details>
               <summary>Why do apps reject numbers from public inbox sites?</summary>
-              <p>Many of these numbers are VoIP lines, meaning internet-based numbers, and platforms link VoIP to fraud. <a href="https://help.openai.com/en/articles/8983024" rel="noopener">OpenAI</a> doesn't support VoIP or Google Voice numbers. Microsoft says VoIP numbers can't be added for sign-in or verification codes.</p>
+              <p>Many of these numbers are VoIP lines, meaning internet-based numbers, and some platforms link VoIP to fraud. <a href="https://help.openai.com/en/articles/8983024" rel="noopener">OpenAI</a> doesn't support VoIP or Google Voice numbers. Microsoft says VoIP numbers can't be added for sign-in or verification codes.</p>
             </details>
             <details>
               <summary>What is a safer alternative to a public SMS inbox?</summary>
@@ -337,7 +336,7 @@
           <img src="/img/daniel-moore-320.webp" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
           <div>
             <h2 id="author-box-title">About the author</h2>
-            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the author of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
           </div>
         </section>
       </div>
@@ -400,7 +399,6 @@
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
           <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/rss.xml">RSS</a></li>
         </ul>
       </nav>
     </div>

@@ -29,9 +29,9 @@
   <link rel="stylesheet" href="/css/tokens.css?v=0a21ebc1a2">
   <link rel="stylesheet" href="/css/base.css?v=1055b286c6">
   <link rel="stylesheet" href="/css/layout.css?v=b715b83ec2">
-  <link rel="stylesheet" href="/css/components.css?v=a2e69cd0f7">
+  <link rel="stylesheet" href="/css/components.css?v=838d493c8b">
   <link rel="stylesheet" href="/css/print.css?v=6d0a1d395c" media="print">
-  <script type="module" src="/js/main.js?v=49f1de9e0c"></script>
+  <script type="module" src="/js/main.js?v=ad18bb8db5"></script>
   <link rel="stylesheet" href="/css/article.css?v=90cae81e0a">
 
   <script type="application/ld+json">
@@ -146,7 +146,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/css/design.css?v=6cc3af4de2">
+  <link rel="stylesheet" href="/css/design.css?v=4822f04b7d">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -168,7 +168,6 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/research/">Research</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/newsletter/">Newsletter</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
         <form class="header-search" action="/search/" method="get" role="search">
@@ -199,7 +198,7 @@
         <header class="article-header">
           <p class="eyebrow">Verification Privacy</p>
           <h1>SMS 2FA vs Authenticator Apps vs Passkeys: Which Should You Use?</h1>
-          <p class="lead">Torn between SMS 2FA and an authenticator app? Here's the short version: the app wins on SIM swap exposure, but neither one stops phishing. According to NIST and CISA, only FIDO passkeys and hardware security keys are phishing-resistant. SMS codes still beat having no second factor, so upgrade carefully instead of switching 2FA off.</p>
+          <p class="lead">Torn between SMS 2FA and an authenticator app? Here's the short version: the app wins on SIM swap exposure, but neither one stops phishing. CISA calls FIDO passkeys and hardware security keys the only widely available phishing-resistant options. SMS codes still beat having no second factor, so upgrade carefully instead of switching 2FA off.</p>
 <div class="byline">
             <img src="/img/daniel-moore-320.webp?v=ef0b1129c6" alt="Daniel Moore" width="48" height="48">
             <p>
@@ -249,7 +248,7 @@
 <p>A push approval sends a prompt to an app on your signed-in phone, and you tap to approve. CISA warns that plain push is open to <a href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf" rel="noopener">"push bombing,"</a> where attackers spam prompts until a user taps Accept. Number matching adds a step: you type a number shown on the login screen into the app.</p>
 
 <h3>Hardware security keys</h3>
-<p>A hardware security key is a small physical device that signs a cryptographic challenge from the site. In plain words, it does a math check that only works with the real site. CISA describes these as "roaming" FIDO authenticators that connect over USB or NFC. The key never reveals a code you could type into a fake page.</p>
+<p>A hardware security key is a small physical device that signs a cryptographic challenge from the site. In plain words, it does a math check that only works with the real site. CISA notes that these FIDO authenticators can connect over USB or NFC. The key never reveals a code you could type into a fake page.</p>
 
 <h3>Passkeys</h3>
 <p>A passkey is a FIDO credential that replaces your password with a public and private key pair. The <a href="https://fidoalliance.org/passkeys/" rel="noopener">FIDO Alliance</a> says a passkey can live on a phone, a computer, or a hardware security key. You unlock it the same way you unlock your device, and biometric data stays on the device. Passkeys can sync across your devices or stay bound to one device.</p>
@@ -326,7 +325,7 @@
 <p>NIST's threat table describes the SIM swap scenario directly. An attacker who convinces the mobile operator to redirect the phone receives the SMS secret. NIST also says verifiers should watch for risk signals such as SIM change, device swap, and number porting.</p>
 
 <h3>NIST on phishing resistance</h3>
-<p>NIST draws a hard line: any method where you type a code by hand isn't phishing-resistant. The guideline states that "OTP authentication is not phishing-resistant" and neither is out-of-band authentication. OTP just means a one-time password, like a 6-digit code. At Authentication Assurance Level 2 (AAL2), verifiers must offer at least one phishing-resistant option, and AAL3 requires one.</p>
+<p>NIST is clear that codes you type by hand aren't phishing-resistant. The guideline states that "OTP authentication is not phishing-resistant" and neither is out-of-band authentication. OTP just means a one-time password, like a 6-digit code. At Authentication Assurance Level 2 (AAL2), verifiers must offer at least one phishing-resistant option, and AAL3 requires one.</p>
 <p>Appendix B allows syncable authenticators, which include synced passkeys, at up to AAL2. Their keys are bound to the domain that created them. That binding is why a fake site can't use them. AAL3 forbids syncable authenticators, so the highest level needs device-bound keys.</p>
 
 <h2 id="what-cisa-and-the-fido-alliance-recommend">What CISA and the FIDO Alliance recommend</h2>
@@ -424,7 +423,7 @@
           <img src="/img/daniel-moore-320.webp?v=ef0b1129c6" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
           <div>
             <h2 id="author-box-title">About the author</h2>
-            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the author of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
           </div>
         </section>
       </div>
@@ -482,7 +481,6 @@
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
           <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/rss.xml">RSS</a></li>
         </ul>
       </nav>
     </div>

@@ -29,9 +29,9 @@
   <link rel="stylesheet" href="/css/tokens.css?v=0a21ebc1a2">
   <link rel="stylesheet" href="/css/base.css?v=1055b286c6">
   <link rel="stylesheet" href="/css/layout.css?v=b715b83ec2">
-  <link rel="stylesheet" href="/css/components.css?v=a2e69cd0f7">
+  <link rel="stylesheet" href="/css/components.css?v=838d493c8b">
   <link rel="stylesheet" href="/css/print.css?v=6d0a1d395c" media="print">
-  <script type="module" src="/js/main.js?v=49f1de9e0c"></script>
+  <script type="module" src="/js/main.js?v=ad18bb8db5"></script>
   <link rel="stylesheet" href="/css/article.css?v=90cae81e0a">
 
   <script type="application/ld+json">
@@ -124,7 +124,7 @@
           "name": "Do platforms sell the number I verify with?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most large platforms say they don't sell it, but selling isn't the only risk. Google's policy says it shares data with affiliates and trusted businesses for processing. The FTC alleged Twitter let advertisers match security numbers for targeted ads from 2014 to 2019 without telling users."
+            "text": "Selling isn't the only risk. Google's policy, for example, says it shares data with affiliates and trusted businesses for processing. The FTC alleged Twitter let advertisers match security numbers for targeted ads from 2014 to 2019 without telling users."
           }
         },
         {
@@ -132,7 +132,7 @@
           "name": "Why does an app ask for my number after signup?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A request after signup usually means the platform's abuse systems flagged something. Google's help center says phone verification helps stop spammers and confirm you're a real person. A new device, a new location, a VPN, or fast activity can trigger the prompt. It can also be a nudge toward SMS 2FA."
+            "text": "A request after signup often means the platform wants extra proof you're a real person. Google's help center says phone verification helps stop spammers and confirm you're real. Platforms rarely publish their exact triggers. The prompt can also be a nudge toward SMS 2FA."
           }
         },
         {
@@ -148,7 +148,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/css/design.css?v=6cc3af4de2">
+  <link rel="stylesheet" href="/css/design.css?v=4822f04b7d">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -170,7 +170,6 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/research/">Research</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/newsletter/">Newsletter</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
         <form class="header-search" action="/search/" method="get" role="search">
@@ -215,7 +214,7 @@
           <h2 id="takeaways-title">Key takeaways</h2>
           <ul>
             <li>Platforms ask for a number for five main reasons: fake-account control, account recovery, SMS 2FA, contact discovery, and advertising.</li>
-            <li>A 2014 Google study found phone verification raises the cost of fake accounts. Still, abuse of VoIP numbers cut market prices for those accounts by 30 to 40 percent.</li>
+            <li>A 2014 Google study found phone verification raises the cost of fake accounts. Still, abuse of free VoIP numbers coincided with a 30 to 40 percent drop in market prices for those accounts.</li>
             <li>The FTC alleged that <a href="https://www.ftc.gov/news-events/news/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions-facebook" rel="noopener">Facebook</a> and Twitter used numbers collected for security to target ads.</li>
             <li>Before you verify, check the privacy policy for advertising use, contact upload, and affiliate sharing. Also check whether you can remove the number later.</li>
             <li>Want to keep your main number private? Use an authenticator app for 2FA, and consider a dedicated second number for low-stakes sign-ups.</li>
@@ -271,7 +270,7 @@
 <p>This use benefits you directly. The catch is that SMS recovery is only as safe as your carrier account. If an attacker takes over your number, they can take over the recovery channel too.</p>
 
 <h2 id="reason-3-sms-two-factor-authentication">Reason 3: SMS two-factor authentication</h2>
-<p>Many platforms collect your number so they can text you one-time codes as a second login step. That's two-factor authentication, or 2FA. SMS codes stop most password-only attacks, so they're better than no second factor at all.</p>
+<p>Many platforms collect your number so they can text you one-time codes as a second login step. That's two-factor authentication, or 2FA. SMS codes block attacks that rely on a stolen password alone, so they're better than no second factor at all.</p>
 <p>The US standard treats SMS as a weaker option, though. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>, Section 3.1.3.3, states that phone network authentication is "restricted." It requires verifiers to offer alternative authenticator types to all subscribers. It also tells them to weigh risk signals such as SIM change, device swap, and number porting.</p>
 <p>My advice is to treat SMS as a fallback, not your main factor. An authenticator app or passkey does the same job without exposing your number. I compare the options in <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a>.</p>
 
@@ -279,7 +278,7 @@
 <p>Messengers use your phone number as your address, so friends can find you without usernames. The app checks your address book against its user list. Then it shows which of your contacts already use the service.</p>
 <p>Signal described this model in a <a href="https://signal.org/blog/private-contact-discovery/" rel="noopener">September 2017 technical post</a>. Signal said the address book is the social graph that already lives on everyone's phone.</p>
 <p>Signal also warned that the common method, hashing phone numbers, offers weak protection. Hashing scrambles a number into a code. But phone numbers come from a small space, so their hashes can almost always be reversed.</p>
-<p>WhatsApp works the same way at the account level. Its <a href="https://www.whatsapp.com/legal/privacy-policy" rel="noopener">privacy policy</a> states you must provide a mobile number to create an account. It also says users can share their address book numbers on a regular basis. That includes numbers of people who never signed up for WhatsApp.</p>
+<p>WhatsApp works the same way at the account level. Its <a href="https://www.whatsapp.com/legal/privacy-policy" rel="noopener">privacy policy</a> states you must provide a mobile number to create an account. It also lets you upload your address book where the law allows. That can include numbers of people who never signed up for WhatsApp. WhatsApp says it handles those numbers so the people can't be identified.</p>
 <p>Here, part of the privacy cost falls on other people. When you upload your contacts, you share your friends' numbers, not just your own.</p>
 
 <h2 id="reason-5-advertising-and-data-matching">Reason 5: advertising and data matching</h2>
@@ -295,10 +294,10 @@
 <div class="callout callout-warning"><p class="callout-title">Warning</p><p>These cases show that "for security" in a signup prompt is a promise, not a technical barrier. The same database row can feed both your login and an ad system.</p></div>
 
 <h2 id="what-privacy-policies-typically-allow">What do privacy policies typically allow?</h2>
-<p>Most policies let the platform share your number with service providers and affiliates. That's true even when they say they don't sell it. This sharing is usually legal and often necessary, but it widens the circle of companies holding your number.</p>
+<p>Many policies let the platform share your number with service providers and affiliates. That can be true even when they say they don't sell it. This sharing is usually legal and often necessary, but it widens the circle of companies holding your number.</p>
 <p>Two real examples show the pattern:</p>
 <ul>
-<li><strong>Google:</strong> The <a href="https://policies.google.com/privacy?hl=en-US" rel="noopener">Google Privacy Policy</a> is effective November 30, 2026. It says Google doesn't share personal information outside Google, with four exceptions. One exception, "for external processing," covers affiliates and other trusted businesses that process data for Google.</li>
+<li><strong>Google:</strong> The <a href="https://policies.google.com/privacy?hl=en-US" rel="noopener">Google Privacy Policy</a> says Google doesn't share personal information outside Google, with four exceptions. One exception, "for external processing," covers affiliates and other trusted businesses that process data for Google.</li>
 <li><strong>WhatsApp:</strong> The <a href="https://www.whatsapp.com/legal/privacy-policy" rel="noopener">WhatsApp Privacy Policy</a> says WhatsApp works with third-party service providers and other Meta Companies to operate. It requires them to use your information on its behalf and under its instructions.</li>
 </ul>
 <p>If you live in California, the <a href="https://oag.ca.gov/privacy/ccpa" rel="noopener">CCPA</a>, the state's consumer privacy law, gives you more leverage. You can ask a business what it holds about you, request deletion, and opt out of sale or sharing. The California Attorney General's page says businesses can't deny you service for using these rights.</p>
@@ -357,11 +356,11 @@
             </details>
             <details>
               <summary>Do platforms sell the number I verify with?</summary>
-              <p>Most large platforms say they don't sell it, but selling isn't the only risk. Google's policy says it shares data with affiliates and trusted businesses for processing. The FTC alleged Twitter let advertisers match security numbers for targeted ads from 2014 to 2019 without telling users.</p>
+              <p>Selling isn't the only risk. Google's policy, for example, says it shares data with affiliates and trusted businesses for processing. The FTC alleged Twitter let advertisers match security numbers for targeted ads from 2014 to 2019 without telling users.</p>
             </details>
             <details>
               <summary>Why does an app ask for my number after signup?</summary>
-              <p>A request after signup usually means the platform's abuse systems flagged something. Google's help center says phone verification helps stop spammers and confirm you're a real person. A new device, a new location, a VPN, or fast activity can trigger the prompt. It can also be a nudge toward SMS 2FA.</p>
+              <p>A request after signup often means the platform wants extra proof you're a real person. Google's help center says phone verification helps stop spammers and confirm you're real. Platforms rarely publish their exact triggers. The prompt can also be a nudge toward SMS 2FA.</p>
             </details>
             <details>
               <summary>Is a phone number a good second factor?</summary>
@@ -393,7 +392,7 @@
           <img src="/img/daniel-moore-320.webp?v=ef0b1129c6" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
           <div>
             <h2 id="author-box-title">About the author</h2>
-            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the author of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
           </div>
         </section>
       </div>
@@ -451,7 +450,6 @@
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
           <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/rss.xml">RSS</a></li>
         </ul>
       </nav>
     </div>

@@ -181,7 +181,6 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/research/">Research</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/newsletter/">Newsletter</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
         <form class="header-search" action="/search/" method="get" role="search">
@@ -226,8 +225,8 @@
           <h2 id="takeaways-title">Key takeaways</h2>
           <ul>
             <li>Your phone number is a long-lived identifier. It links your bank, messengers, and account recovery, so exposure adds up over time.</li>
-            <li>CISA, the US cybersecurity agency, advises against SMS as a second factor. It recommends authenticator apps or FIDO passkeys instead.</li>
-            <li>Since the FCC's 2023 rules, US wireless carriers must offer you a free lock against SIM changes and port-outs.</li>
+            <li>CISA, the US cybersecurity agency, tells highly targeted people not to use SMS as a second factor. It favors FIDO security keys or passkeys instead.</li>
+            <li>FCC rules adopted in 2023 require US wireless carriers to offer you a free lock against SIM changes and port-outs.</li>
             <li>Data brokers and people-search sites are the main way your number becomes searchable. If you're in California, you can now delete broker records through DROP.</li>
             <li>A second number for sign-ups, tight messenger settings, and call filtering cut most of your everyday exposure.</li>
           </ul>
@@ -291,7 +290,7 @@
 <p>Most numbers get exposed through four channels: data brokers, breaches and scraping, contact syncing, and public listings. You rarely leak a number in one dramatic event. Instead, it spreads bit by bit from every form, app, and contact list it touches.</p>
 
 <h3>Data brokers and people-search sites</h3>
-<p>Data brokers are companies that collect and sell information about people they have no direct relationship with. That's close to the legal definition used by <a href="https://privacy.ca.gov/drop-for-data-brokers/" rel="noopener">California's privacy agency, CalPrivacy</a>. Brokers must register with CalPrivacy every year, and the agency lists this year's fee as $6,000.</p>
+<p>Data brokers are companies that collect and sell information about people they have no direct relationship with. That's close to the legal definition used by <a href="https://privacy.ca.gov/drop-for-data-brokers/" rel="noopener">California's privacy agency, CalPrivacy</a>. Brokers must register with CalPrivacy for each year they operate as brokers. The agency lists this year's fee as $6,000, plus a processing fee.</p>
 <p>People-search sites are the consumer face of this industry. In the Princeton study, 171 of 259 sampled carrier numbers returned hits on people-search services. Those hits exposed information about the numbers' previous owners.</p>
 
 <h3>Breaches and scraping</h3>
@@ -300,7 +299,7 @@
 
 <h3>Contact sync and messenger discovery</h3>
 <p>Contact sync exposes your number whenever someone else uploads their address book. You don't agree to that upload; your friend does. Messengers then use those uploaded numbers to show who's on the platform.</p>
-<p>That's why discovery settings matter. <a href="https://signal.org/blog/phone-number-privacy-usernames/" rel="noopener">Signal changed this in February 2024</a>, hiding phone numbers from other users by default. It also added a setting that stops people from finding you by number at all.</p>
+<p>That's why discovery settings matter. <a href="https://signal.org/blog/phone-number-privacy-usernames/" rel="noopener">Signal changed this in February 2024</a>. By default, it now hides your number from people who don't already have it saved. It also added a setting that stops people from finding you by number at all.</p>
 
 <h3>Marketplaces, listings, and apps</h3>
 <p>Any number you post in a public listing becomes copyable text for scrapers and scammers. Classified ads, rental listings, resumes, and social bios are common sources. Apps add another path when they ask for contact access and upload your address book to their servers.</p>
@@ -310,11 +309,11 @@
 
 <h3>1. Lock your carrier account against SIM swaps and port-outs</h3>
 <p>Start here: turn on your carrier's account lock and set a strong account PIN. A SIM swap moves your number to someone else's SIM card. A port-out moves it to a different carrier.</p>
-<p>The FCC regulates US phone carriers. Its <a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">rules published December 8, 2023</a> require carriers to offer every customer a free SIM change and port-out lock. Carriers must also notify you immediately of SIM change and port-out requests.</p>
+<p>The FCC regulates US phone carriers. Its <a href="https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26338.htm" rel="noopener">rules published December 8, 2023</a> require carriers to offer every customer a free SIM change and port-out lock. They also require carriers to notify you immediately of SIM change and port-out requests. Some parts only take effect after a federal paperwork review, so check what your carrier offers today.</p>
 <p>Feature names differ by carrier. Verizon calls its feature <a href="https://www.verizon.com/support/port-out-faqs/" rel="noopener">Number Lock</a> and notes it doesn't block SIM card or device changes. So check whether your carrier offers a separate SIM protection setting, and turn on both.</p>
 
 <h3>2. Move important logins from SMS to an authenticator app or passkey</h3>
-<p>Swap SMS codes for an authenticator app or a passkey on every account that matters. An authenticator app generates login codes on your phone, and a passkey is a sign-in key stored on your device. CISA, the US cybersecurity agency, says plainly in <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf" rel="noopener">its December 2024 guidance</a> not to use SMS as a second factor. CISA notes that SMS messages aren't encrypted.</p>
+<p>Swap SMS codes for an authenticator app or a passkey on every account that matters. An authenticator app generates login codes on your phone, and a passkey is a sign-in key stored on your device. CISA, the US cybersecurity agency, wrote <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf" rel="noopener">its December 2024 guidance</a> for highly targeted people. It says plainly not to use SMS as a second factor. CISA notes that SMS messages aren't encrypted.</p>
 <p>CISA ranks FIDO authentication highest because it's phishing-resistant, meaning a fake site can't trick it. Authenticator codes beat SMS, but they can still be phished. CISA also warns that adding an app doesn't automatically remove SMS, so turn off the SMS fallback yourself. My full comparison is in <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a>.</p>
 
 <h3>3. Use a second number for sign-ups</h3>
@@ -367,7 +366,7 @@
 <p>If your number is already public, focus on limiting what it unlocks instead of hiding it completely. Once a number shows up in a breach or broker listing, you can't fully pull it back. You can still make it far less useful to an attacker.</p>
 <p>I recommend working through the steps in this order. The list starts with what blocks account takeover and ends with the slower cleanup work.</p>
 <ol>
-<li><strong>Lock the carrier account.</strong> Turn on the free SIM change and port-out lock required by the FCC rules, and set a new account PIN.</li>
+<li><strong>Lock the carrier account.</strong> Turn on your carrier's free SIM change and port-out lock, and set a new account PIN.</li>
 <li><strong>Audit SMS logins.</strong> List every account that texts you codes. Switch the important ones to an authenticator app or passkey, then turn off the SMS option.</li>
 <li><strong>Check recovery settings.</strong> CISA notes that some services default to SMS during account recovery. Add a recovery email or backup codes where the service allows it.</li>
 <li><strong>Start removal requests.</strong> Submit broker opt-outs or a DROP request. Then turn on Google's Results about you alerts for new listings.</li>
@@ -454,7 +453,7 @@
           <img src="/img/daniel-moore-320.webp" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
           <div>
             <h2 id="author-box-title">About the author</h2>
-            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the author of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
           </div>
         </section>
       </div>
@@ -517,7 +516,6 @@
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
           <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/rss.xml">RSS</a></li>
         </ul>
       </nav>
     </div>

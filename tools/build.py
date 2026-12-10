@@ -82,6 +82,16 @@ def clean(text):
     # any other link to a scheduled article becomes plain text
     text = A_HIDDEN.sub(lambda m: m.group(1), text)
 
+    # article cards show the article's own publish date
+    def card_date(m):
+        card, slug = m.group(0), m.group(1)
+        if slug not in articles:
+            return card
+        d = dt.date.fromisoformat(articles[slug]["date"])
+        human = f"{d.strftime('%B')} {d.day}, {d.year}"
+        return re.sub(r'<time datetime="[^"]*">[^<]*</time>', f'<time datetime="{d.isoformat()}">{human}</time>', card)
+    text = re.sub(r'<li class="card[^"]*">(?:(?!</li>).)*?<h3><a href="/blog/([a-z0-9-]+)/"(?:(?!</li>).)*?</li>', card_date, text, flags=re.S)
+
     # empty card grids
     text = re.sub(r'<ul class="card-grid[^"]*">\s*</ul>', '<p class="muted">New guides on this topic are on the way.</p>', text)
 

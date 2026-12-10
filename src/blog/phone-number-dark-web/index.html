@@ -76,7 +76,7 @@
         "https://support.google.com/accounts/answer/183723?hl=en",
         "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
         "https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information",
-        "https://www.nelsonmullins.com/insights/alerts/fcc-download/all/fcc-sim-swap-and-port-out-fraud-compliance-deadline-set-for-dec-17"
+        "https://www.federalregister.gov/documents/2026/11/17/2026-23400/protecting-consumers-from-sim-swap-and-port-out-fraud"
       ]
     },
     {
@@ -140,7 +140,7 @@
           "name": "Should I change my phone number after a leak?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually not as a first step. A carrier lock and moving 2FA off SMS remove most of the risk. Changing numbers makes sense if scam calls or harassment become unmanageable. If you do switch, update every account first, because your old number will be reassigned."
+            "text": "Usually not as a first step. A carrier lock and moving 2FA off SMS cut the biggest risks. Changing numbers makes sense if scam calls or harassment become unmanageable. If you do switch, update every account first, because your old number can be reassigned."
           }
         }
       ]
@@ -170,7 +170,6 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/research/">Research</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/newsletter/">Newsletter</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
         <form class="header-search" action="/search/" method="get" role="search">
@@ -218,7 +217,7 @@
             <li>Have I Been Pwned took phone number search off its website on May 19, 2025.</li>
             <li>Google shut down its dark web report on February 16, 2026, and deleted the related data.</li>
             <li>Text-message scams cost consumers $470 million in 2024, according to the FTC.</li>
-            <li>You can't delete a leaked number from dumps, but a carrier lock and non-SMS two-factor sign-in blunt most attacks.</li>
+            <li>You can't delete a leaked number from dumps. A carrier lock and non-SMS two-factor sign-in blunt SIM swaps and account takeovers.</li>
           </ul>
         </aside>
 
@@ -237,7 +236,7 @@
 
         <div class="article-body prose">
 <h2 id="what-does-on-the-dark-web-really-mean">What does "on the dark web" really mean?</h2>
-<p>When people say your number is "on the dark web," they almost always mean it's in a leaked dataset. The dark web is a hidden part of the internet that normal browsers can't reach. Criminals copy, trade, or sell these leaked files. Nobody's watching your number in particular, since it's just one row among millions.</p>
+<p>When people say your number is "on the dark web," they almost always mean it's in a leaked dataset. The dark web is a hidden part of the internet that normal browsers can't reach. Criminals copy, trade, or sell these leaked files. Usually nobody's watching your number in particular, since it's just one row among millions.</p>
 <p>These files come in a few forms. <strong>Breach dumps</strong> are raw data stolen from one company. <strong>Scraped datasets</strong> are built by abusing a public feature, like a contact lookup tool. <strong>Combolists</strong> are files that Troy Hunt describes as combinations of email addresses or usernames and passwords.</p>
 <p>The scale is huge. In a <a href="https://www.troyhunt.com/telegram-combolists-and-361m-email-addresses/" rel="noopener">June 2024 analysis</a>, Hunt processed 122GB of combolist data from 518 Telegram channels. It held 361 million unique email addresses, and 151 million of them had never appeared in his service before.</p>
 <p>Phone numbers travel in the same channels. The <a href="https://www.atg.wa.gov/news/news-releases/ag-ferguson-files-lawsuit-against-t-mobile-massive-data-breach" rel="noopener">Washington Attorney General</a> says T-Mobile learned of its 2021 breach after data was offered for sale online. That breach included the phone numbers of more than 79 million consumers. In March 2024, <a href="https://about.att.com/story/2024/addressing-data-set-released-on-dark-web.html" rel="noopener">AT&amp;T confirmed</a> a dark web data set covering about 73 million current and former account holders.</p>
@@ -245,7 +244,7 @@
 <p>A leak rarely holds your number alone. The T-Mobile breach paired phone numbers with names, addresses, and driver's license data. That pairing is what makes your number valuable to criminals. For every way a number gets out, see my guide on <a href="/blog/how-your-phone-number-gets-exposed/">how your phone number gets exposed</a>.</p>
 
 <h2 id="how-can-you-check-if-your-number-leaked">How can you check if your number leaked?</h2>
-<p>Honestly, no free tool today checks a phone number against all known breaches. So you'll need an indirect approach. Check your email address, read breach notices, and keep an eye on search results for your number.</p>
+<p>Honestly, I don't know of any free tool that checks a phone number against all known breaches. So you'll need an indirect approach. Check your email address, read breach notices, and keep an eye on search results for your number.</p>
 <h3>Have I Been Pwned: email only on the website</h3>
 <p>Have I Been Pwned doesn't search phone numbers on its website anymore. Troy Hunt <a href="https://www.troyhunt.com/have-i-been-pwned-2-0-is-now-live/" rel="noopener">announced on May 19, 2025</a> that the rebuilt site dropped username and phone number search. He said the API still supports it, but you shouldn't expect any new data there. An API is a behind-the-scenes connection that other apps use to query the service.</p>
 <p>Phone search was always narrow. Hunt <a href="https://www.troyhunt.com/the-facebook-phone-numbers-are-now-searchable-in-have-i-been-pwned/" rel="noopener">added it in April 2021</a> for the Facebook dataset only, with over 500 million numbers. Numbers from other breaches were never searchable.</p>
@@ -261,7 +260,7 @@
 <p>Only one tool in this table checks your phone number today, and it covers Google Search, not breach data. The others either check email or have shut down.</p>
 <div class="table-wrap">
 <table>
-<caption>Leak checking tools and phone number support (verified December 8, 2026)</caption>
+<caption>Leak checking tools and phone number support (sources checked December 2026)</caption>
 <thead>
 <tr><th scope="col">Tool</th><th scope="col">Phone number check</th><th scope="col">What it covers</th><th scope="col">Status</th></tr>
 </thead>
@@ -278,17 +277,17 @@
 <h2 id="what-do-attackers-do-with-a-leaked-number">What do attackers do with a leaked number?</h2>
 <p>Attackers use a leaked number for three things: scam messages, SIM swaps, and account recovery abuse. A number alone rarely empties an account. But paired with a name and address, it makes every attack more convincing.</p>
 <h3>Smishing and scam calls</h3>
-<p>Scam texts, also called smishing, are the most common outcome. The <a href="https://www.ftc.gov/news-events/news/press-releases/2025/04/new-ftc-data-show-top-text-message-scams-2024-overall-losses-text-scams-hit-470-million" rel="noopener">FTC reported</a> $470 million in 2024 losses from scams that started with a text. That's about five times the 2020 figure. Top scams include fake package alerts, fake job offers, fake fraud alerts, and unpaid toll texts.</p>
+<p>Scam texts, also called smishing, are a common outcome. The <a href="https://www.ftc.gov/news-events/news/press-releases/2025/04/new-ftc-data-show-top-text-message-scams-2024-overall-losses-text-scams-hit-470-million" rel="noopener">FTC reported</a> $470 million in 2024 losses from scams that started with a text. That's about five times the 2020 figure. Top scams include fake package alerts, fake job offers, fake fraud alerts, and unpaid toll texts.</p>
 <h3>SIM swap fraud</h3>
 <p>A SIM swap is when an attacker gets your number moved to a SIM card they control. The <a href="https://www.ic3.gov/PSA/2022/PSA220208" rel="noopener">FBI's Internet Crime Complaint Center (IC3)</a> received 1,611 SIM swap complaints in 2021, with adjusted losses above $68 million. From 2018 to 2020, it received 320 complaints, with about $12 million in losses.</p>
-<p>The FBI lists three methods: impersonating the victim, bribing a carrier employee, and phishing employees with malware. Phishing means tricking someone into clicking a bad link or handing over secrets. Leaked personal data feeds the first method. The FBI's advice: never give your account PIN to a caller, and reach your carrier only through its official number.</p>
+<p>The FBI lists three methods: impersonating the victim, bribing a carrier employee, and phishing employees with malware. Phishing means tricking someone into clicking a bad link or handing over secrets. Leaked personal data feeds the first method. The FBI's advice: don't share your account PIN over the phone, and verify calls through your carrier's official number.</p>
 <h3>Account recovery abuse</h3>
 <p>Once attackers control your number, they request password resets and intercept your SMS codes, the FBI says. The <a href="https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself" rel="noopener">FTC adds</a> that thieves use details you post online to answer security questions. My guide on <a href="/blog/what-can-someone-do-with-your-phone-number/">what someone can do with your phone number</a> separates real risks from myths.</p>
 
 <h2 id="what-to-do-after-your-number-leaks">What should you do after your number leaks?</h2>
 <p>Lock your carrier account first, then take SMS out of your important logins. These two steps defuse the SIM swap and recovery attacks. The rest is cleanup and reporting.</p>
 <ol>
-<li><strong>Lock your carrier account.</strong> <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf" rel="noopener">CISA</a>, the US cybersecurity agency, calls a telco PIN a critical step against SIM swapping. A telco PIN is a passcode on your phone account. Verizon offers free <a href="https://www.verizon.com/about/account-security/sim-swapping" rel="noopener">SIM Protection</a> and Number Lock, and AT&amp;T offers free <a href="https://www.att.com/support/article/wireless/000102016/" rel="noopener">Wireless Account Lock</a>. My <a href="/blog/sim-swap-protection/">SIM swap protection playbook</a> has the steps.</li>
+<li><strong>Lock your carrier account.</strong> <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf" rel="noopener">CISA</a>, the US cybersecurity agency, recommends a telco PIN to help stop SIM swapping. A telco PIN is a passcode on your phone account. Verizon offers free <a href="https://www.verizon.com/about/account-security/sim-swapping" rel="noopener">SIM Protection</a>, and AT&amp;T offers free <a href="https://www.att.com/support/article/wireless/000102016/" rel="noopener">Wireless Account Lock</a>. My <a href="/blog/sim-swap-protection/">SIM swap protection playbook</a> has the steps.</li>
 <li><strong>Move 2FA off SMS.</strong> 2FA, or two-factor authentication, is the extra code you enter after your password. CISA's guidance for highly targeted people says not to use SMS as a second factor. The FTC recommends an authentication app or a security key. Start with your email account.</li>
 <li><strong>Review your recovery phone.</strong> <a href="https://support.google.com/accounts/answer/183723?hl=en" rel="noopener">Google uses your recovery phone</a> to send codes when you're locked out. Make sure it's a number you control, and note that changes can take up to 7 days.</li>
 <li><strong>Report scam texts.</strong> The <a href="https://www.ftc.gov/news-events/news/press-releases/2025/04/new-ftc-data-show-top-text-message-scams-2024-overall-losses-text-scams-hit-470-million" rel="noopener">FTC says</a> to forward spam texts to 7726 and report scams at ReportFraud.ftc.gov.</li>
@@ -300,11 +299,11 @@
 <p>You can't remove your phone number from breach dumps or dark web markets. Copies spread faster than any takedown. So be skeptical of any service that promises to delete your data from the dark web.</p>
 <p>Have I Been Pwned states the limit plainly in its <a href="https://haveibeenpwned.com/FAQs" rel="noopener">FAQ</a>. It calls an address appearing in a breach "an immutable historic fact." In plain words, it happened and can't be undone. Opting out only hides the result from public search there.</p>
 <p>Public listings are fixable, but only partly. The FTC notes that a people-search listing can reappear after you opt out if your public records change. My guide to <a href="/blog/remove-phone-number-from-data-brokers/">removing your phone number from data brokers</a> covers that cleanup.</p>
-<p>Changing your number is the only way to make the leak irrelevant. But that comes at a cost, because carriers reassign old numbers. Read about <a href="/blog/recycled-phone-numbers/">recycled phone numbers</a> before you switch.</p>
+<p>Changing your number is the most direct way to make the leaked number matter less. But that comes at a cost, because carriers reassign old numbers. Read about <a href="/blog/recycled-phone-numbers/">recycled phone numbers</a> before you switch.</p>
 
 <h2 id="my-bottom-line">My bottom line</h2>
 <p>Assume your number has leaked, and protect your accounts as if it has. Checking tools are weaker than they were in 2024, and none covers every breach.</p>
-<p>Here's my advice: a carrier lock, non-SMS 2FA for email and banking, and a quick review of your recovery settings. FCC rules requiring carriers to offer free account locks have a <a href="https://www.nelsonmullins.com/insights/alerts/fcc-download/all/fcc-sim-swap-and-port-out-fraud-compliance-deadline-set-for-dec-17" rel="noopener">compliance date of December 17, 2026</a>. That's the deadline carriers must meet. For the wider framework, see my hub on <a href="/">phone verification privacy</a>.</p>
+<p>Here's my advice: a carrier lock, non-SMS 2FA for email and banking, and a quick review of your recovery settings. FCC rules requiring carriers to offer free account locks have a <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23400/protecting-consumers-from-sim-swap-and-port-out-fraud" rel="noopener">compliance date of December 17, 2026</a> for SIM changes. The port-out rules follow on <a href="https://www.federalregister.gov/documents/2026/11/18/2026-23522/protecting-consumers-from-sim-swap-and-port-out-fraud" rel="noopener">December 18, 2026</a>. For the wider framework, see my hub on <a href="/">phone verification privacy</a>.</p>
         </div>
 
         <section class="faq-section" aria-labelledby="faq-title">
@@ -324,7 +323,7 @@
             </details>
             <details>
               <summary>Should I change my phone number after a leak?</summary>
-              <p>Usually not as a first step. A carrier lock and moving 2FA off SMS remove most of the risk. Changing numbers makes sense if scam calls or harassment become unmanageable. If you do switch, update every account first, because your old number will be reassigned.</p>
+              <p>Usually not as a first step. A carrier lock and moving 2FA off SMS cut the biggest risks. Changing numbers makes sense if scam calls or harassment become unmanageable. If you do switch, update every account first, because your old number can be reassigned.</p>
             </details>
           </div>
         </section>
@@ -352,7 +351,7 @@
             <li><a href="https://www.att.com/support/article/wireless/000102016/" rel="noopener">Learn about Wireless Account Lock</a>, AT&amp;T</li>
             <li><a href="https://support.google.com/accounts/answer/183723?hl=en" rel="noopener">Set up recovery options</a>, Google Account Help</li>
             <li><a href="https://consumer.ftc.gov/articles/what-do-if-you-were-scammed" rel="noopener">What To Do if You Were Scammed</a>, FTC</li>
-            <li><a href="https://www.nelsonmullins.com/insights/alerts/fcc-download/all/fcc-sim-swap-and-port-out-fraud-compliance-deadline-set-for-dec-17" rel="noopener">FCC SIM Swap and Port-Out Fraud Compliance Deadline Set for Dec. 17</a>, Nelson Mullins</li>
+            <li><a href="https://www.federalregister.gov/documents/2026/11/17/2026-23400/protecting-consumers-from-sim-swap-and-port-out-fraud" rel="noopener">Protecting Consumers From SIM-Swap and Port-Out Fraud (91 FR 73684)</a>, Federal Communications Commission via the Federal Register</li>
           </ol>
         </section>
 
@@ -360,7 +359,7 @@
           <img src="/img/daniel-moore-320.webp" alt="Portrait of Daniel Moore" width="96" height="96" loading="lazy">
           <div>
             <h2 id="author-box-title">About the author</h2>
-            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the founder of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
+            <p><a href="/about/">Daniel Moore</a> is a privacy and SMS verification researcher and the author of Phone Privacy Lab. He studies how phone numbers are used, abused, and protected across digital platforms. Read the <a href="/about/methodology/">research methodology</a>.</p>
           </div>
         </section>
       </div>
@@ -423,7 +422,6 @@
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
           <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/rss.xml">RSS</a></li>
         </ul>
       </nav>
     </div>
