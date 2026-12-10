@@ -211,7 +211,7 @@
           <p class="lead">On this blog, I dig into how apps and online services really handle your phone number. Together, we'll get to the bottom of it and break down real cases from around the internet.</p>
           <div class="cta-row">
             <a class="button button-primary" href="/about/">Get to know me</a>
-            <a class="button button-ghost" href="/research/">See my research</a>
+            <a class="button button-ghost" href="mailto:g.daniel.moore@gmail.com">Ask me a question</a>
           </div>
         </div>
         <figure class="hero-portrait">
@@ -302,7 +302,7 @@
         <div class="section-head">
           <p class="kicker">Published work</p>
           <h2 id="published-work">Where Else You Can Read Me</h2>
-          <p>Besides this site, I write hands-on guides for <a href="https://smsfast.com/blog/author/daniel-moore" rel="noopener">smsfast.com</a>. Each one shows you how to sign up for a service and keep your main number private.</p>
+          <p>Besides this site, I write hands-on guides for <a href="https://smsfast.com/" rel="noopener">smsfast.com</a>. Each one shows you how to sign up for a service and keep your main number private.</p>
         </div>
         <ul class="card-grid card-grid-3">
           <li class="card"><h3><a href="https://smsfast.com/blog/guides/chatgpt-without-phone-number" rel="noopener">ChatGPT without a phone number</a></h3><p>Sign-up options for ChatGPT and when OpenAI still asks for a code.</p></li>
@@ -539,7 +539,7 @@
     </section>
 
     <!-- 11. FAQ -->
-    <section class="section section-alt" aria-labelledby="faq">
+    <section class="section section-alt section-center" aria-labelledby="faq">
       <div class="container prose">
         <p class="kicker">Quick answers</p>
         <h2 id="faq">Phone Verification Privacy FAQ</h2>
@@ -572,24 +572,19 @@
       </div>
     </section>
 
-    <!-- 12. Newsletter -->
-    <section class="section" aria-labelledby="newsletter">
+    <!-- 12. Questions CTA -->
+    <section class="section" aria-labelledby="ask">
       <div class="container">
         <div class="newsletter newsletter-band">
         <div class="prose">
-          <h2 id="newsletter">Want New Research in Your Inbox?</h2>
-          <p>I'll email you when I publish new research or a platform changes its rules. All I need is your email address, and you can unsubscribe in one click.</p>
+          <h2 id="ask">Got a Question? Just Email Me.</h2>
+          <p>Not sure if a site really needs your number? Spotted a strange verification request? Send me a note, and let's figure it out together.</p>
         </div>
-        <!-- TODO: action заменить на endpoint сервиса рассылки (Buttondown или ConvertKit) -->
-        <form class="newsletter-form" action="/api/subscribe/" method="post" data-ajax-form data-success="Thanks. Check your inbox to confirm your subscription." novalidate>
-          <label for="nl-email">Email address</label>
-          <div class="input-row">
-            <input id="nl-email" name="email" type="email" autocomplete="email" required aria-describedby="nl-help nl-status">
-            <button class="button button-primary" type="submit">Subscribe</button>
-          </div>
-          <p id="nl-help" class="muted small">I'll never ask for your phone number. See the <a href="/privacy-policy/">privacy policy</a>.</p>
-          <p id="nl-status" class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="ask-box">
+          <a class="ask-mail" href="mailto:g.daniel.moore@gmail.com">g.daniel.moore@gmail.com</a>
+          <a class="button button-primary" href="mailto:g.daniel.moore@gmail.com">Email me</a>
+          <p class="small">Please don't send me codes, passwords, or your full phone number. See the <a href="/privacy-policy/">privacy policy</a>.</p>
+        </div>
         </div>
       </div>
     </section>

@@ -306,3 +306,14 @@ table { width: auto; }
 .reason-rows li::before { position: absolute; left: var(--space-5); top: var(--space-4); margin: 0; }
 .reason-rows strong { margin: 0.15rem 0 var(--space-1); }
 [id] { scroll-margin-top: 6rem; }
+
+/* Centered section (FAQ) */
+.section-center > .container.prose { max-width: 46rem; margin-inline: auto; }
+.section-center .kicker, .section-center h2 { text-align: center; }
+.section-center .kicker { display: flex; justify-content: center; }
+
+/* Question CTA */
+.ask-box { display: grid; gap: var(--space-4); justify-items: start; }
+.ask-mail { font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); font-weight: 800; letter-spacing: -0.02em; color: #fff; text-decoration: none; word-break: break-all; }
+.ask-mail:hover { color: #fff; text-decoration: underline; }
+.ask-box .small { margin: 0; color: rgba(255, 255, 255, 0.88); }
