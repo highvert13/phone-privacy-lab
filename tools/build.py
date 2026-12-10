@@ -129,11 +129,96 @@ for page in SITE.rglob("*.html"):
     if new != text:
         page.write_text(new, encoding="utf-8", newline="\n")
 
+# 2b. YouTube videos (data/videos.json, approved through the review issue)
+import html as _html
+
+VIDEO_PATH = ROOT / "data" / "videos.json"
+VIDEOS = json.loads(VIDEO_PATH.read_text(encoding="utf-8-sig")) if VIDEO_PATH.exists() else []
+TOPIC_NAMES = {
+    "phone-number-risks": "Phone Number Risks", "verification-privacy": "Verification Privacy",
+    "protection-guides": "Protection Guides", "platform-deep-dives": "Platform Deep Dives",
+    "research-data": "Research & Data", "opinion": "Opinion & Commentary", "trusted": "More Picks",
+}
+
+
+def no_dashes(s):
+    return re.sub(r"\s*[–—]\s*", " - ", s)
+
+
+def video_card(v):
+    vid, title = v["id"], _html.escape(no_dashes(v["title"]))
+    secs = int(v.get("seconds") or 0)
+    length = f" · {secs // 60}:{secs % 60:02d}" if secs else ""
+    note = f'\n            <p>{_html.escape(no_dashes(v["note"]))}</p>' if v.get("note") else ""
+    return f'''          <li class="video-card">
+            <div class="yt" data-yt="{vid}" data-title="{title}">
+              <a class="yt-link" href="https://www.youtube.com/watch?v={vid}" rel="noopener">
+                <img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                <span class="yt-play" aria-hidden="true"></span>
+                <span class="visually-hidden">Play video: {title}</span>
+              </a>
+            </div>
+            <h3>{title}</h3>
+            <p class="muted small">{_html.escape(no_dashes(v["channel"]))}{length}</p>{note}
+          </li>'''
+
+
+def video_jsonld(videos):
+    items = []
+    for i, v in enumerate(videos, 1):
+        items.append({"@type": "ListItem", "position": i, "item": {
+            "@type": "VideoObject", "name": no_dashes(v["title"]),
+            "description": no_dashes(v.get("note") or v.get("description") or v["title"])[:300],
+            "thumbnailUrl": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg",
+            "uploadDate": v.get("published"), "duration": v.get("duration"),
+            "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['id']}",
+            "contentUrl": f"https://www.youtube.com/watch?v={v['id']}"}})
+    data = {"@context": "https://schema.org", "@type": "ItemList", "name": "Phone privacy videos", "itemListElement": items}
+    return '  <script type="application/ld+json">\n' + json.dumps(data, indent=2, ensure_ascii=False) + "\n  </script>\n"
+
+
+videos_page = SITE / "videos" / "index.html"
+if not VIDEOS:
+    if videos_page.exists():
+        shutil.rmtree(videos_page.parent)
+for page in SITE.rglob("*.html"):
+    text = page.read_text(encoding="utf-8")
+    new = text
+    if not VIDEOS:
+        new = re.sub(r'\s*<li><a href="/videos/">Videos</a></li>', "", new)
+        new = re.sub(r"\s*<!-- videos:(?:all|topic:[a-z-]+) -->", "", new)
+    else:
+        def topic_block(m):
+            vs = [v for v in VIDEOS if v["topic"] == m.group(1)][:4]
+            if not vs:
+                return ""
+            cards = "\n".join(video_card(v) for v in vs)
+            return f'''<section class="section section-alt" aria-labelledby="videos-title">
+      <div class="container">
+        <h2 id="videos-title">Videos on this topic</h2>
+        <ul class="video-grid">
+{cards}
+        </ul>
+        <p><a href="/videos/">See all videos</a></p>
+      </div>
+    </section>'''
+        new = re.sub(r"<!-- videos:topic:([a-z-]+) -->", topic_block, new)
+        if "<!-- videos:all -->" in new:
+            order = [t for t in TOPIC_NAMES if any(v["topic"] == t for v in VIDEOS)]
+            parts = []
+            for t in order:
+                cards = "\n".join(video_card(v) for v in VIDEOS if v["topic"] == t)
+                parts.append(f'<h2 id="{t}">{_html.escape(TOPIC_NAMES[t])}</h2>\n<ul class="video-grid">\n{cards}\n</ul>')
+            new = new.replace("<!-- videos:all -->", "\n\n".join(parts))
+            new = new.replace("</head>", video_jsonld(VIDEOS) + "</head>", 1)
+    if new != text:
+        page.write_text(new, encoding="utf-8", newline="\n")
+
 # 3. Search index without scheduled pages
 idx_path = SITE / "search-index.json"
 if idx_path.exists():
-    idx = json.loads(idx_path.read_text(encoding="utf-8"))
-    hidden_urls = {f"/blog/{s}/" for s in hidden}
+    idx = json.loads(idx_path.read_text(encoding="utf-8-sig"))
+    hidden_urls = {f"/blog/{s}/" for s in hidden} | (set() if VIDEOS else {"/videos/"})
     def keep(entry):
         url = entry.get("url", "")
         return not any(url.endswith(h) for h in hidden_urls)

@@ -1,0 +1,42 @@
+{
+  "_help": "Settings for tools/fetch_videos.py. queries: what to search per blog topic. blocklist: words that drop a video if they appear in its title or description. trusted_handles: YouTube channels whose new uploads are always proposed. min_seconds/max_seconds: allowed video length.",
+  "queries": {
+    "phone-number-risks": [
+      "SIM swap attack explained",
+      "SIM swapping how criminals steal phone numbers",
+      "smishing scam text messages explained",
+      "what can someone do with your phone number"
+    ],
+    "verification-privacy": [
+      "why apps ask for your phone number privacy",
+      "SMS two factor authentication risks",
+      "phone number as identity privacy risks"
+    ],
+    "protection-guides": [
+      "how to protect your phone number from SIM swap",
+      "remove phone number from people search sites",
+      "how to set up passkeys",
+      "authenticator app vs SMS codes"
+    ],
+    "platform-deep-dives": [
+      "Signal username hide phone number",
+      "Telegram privacy settings phone number",
+      "WhatsApp username phone number privacy"
+    ],
+    "research-data": [
+      "FCC SIM swap port out fraud rules",
+      "NIST digital identity guidelines passkeys"
+    ]
+  },
+  "blocklist": [
+    "receive sms", "receive otp", "free number", "free numbers", "fake number", "temporary number", "temp number",
+    "virtual number", "disposable number", "bypass", "without verification", "otp bypass", "hack account", "hack someone",
+    "hacking whatsapp", "spy", "track someone", "track location", "apk", "mod apk", "crack", "unlimited", "giveaway",
+    "earn money", "make money", "sms activate", "5sim", "textnow trick", "number generator", "carding", "#shorts"
+  ],
+  "trusted_handles": ["@FTC", "@CISAgov", "@NISTgov", "@FCC", "@EFForg", "@PrivacyRightsClearinghouse"],
+  "min_seconds": 90,
+  "max_seconds": 2700,
+  "max_results_per_query": 8,
+  "published_within_days": 1095
+}

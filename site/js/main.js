@@ -16,3 +16,7 @@ if (document.querySelector("[data-ajax-form], [data-mailto]")) {
 if (document.querySelector("[data-search]")) {
   import("./search.js").then((m) => m.initSearch());
 }
+
+if (document.querySelector("[data-yt]")) {
+  import("./video.js").then((m) => m.initVideos());
+}

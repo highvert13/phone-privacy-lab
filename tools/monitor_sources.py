@@ -58,7 +58,7 @@ def fetch(url):
         return f"ERR {type(e).__name__}", ""
 
 
-state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+state = json.loads(STATE.read_text(encoding="utf-8-sig")) if STATE.exists() else {}
 issues = []
 for url, name in sources.items():
     status, body = fetch(url)

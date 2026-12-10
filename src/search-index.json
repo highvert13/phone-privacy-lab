@@ -338,6 +338,17 @@
         "account audit",
         "phone number lookup"
       ]
+    },
+    {
+      "url": "/videos/",
+      "title": "Phone Privacy Videos: Hand-Picked Explainers",
+      "description": "Hand-picked YouTube videos on SIM swaps, scam texts, passkeys, and phone number privacy, from agencies and experts, with a short note from Daniel Moore.",
+      "topic": "Page",
+      "keywords": [
+        "videos",
+        "youtube",
+        "explainers"
+      ]
     }
   ]
 }

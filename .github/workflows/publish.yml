@@ -8,7 +8,7 @@ on:
     - cron: "0 13 * * *"
   push:
     branches: [main]
-    paths: ["src/**", "tools/**"]
+    paths: ["src/**", "tools/**", "data/videos.json"]
   workflow_dispatch:
 
 permissions:
