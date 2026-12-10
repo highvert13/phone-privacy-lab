@@ -94,6 +94,10 @@ for i in range(0, len(new_ids), 50):
             reason = f"length {secs}s"
         elif blocked(sn["title"] + " " + sn.get("description", "")):
             reason = "blocklist"
+        elif sn["channelTitle"] in CONFIG.get("blocked_channels", []):
+            reason = "blocked channel"
+        elif not any(w in (sn["title"] + " " + sn.get("description", "")).lower() for w in CONFIG.get("require_any", [""])):
+            reason = "off topic"
         elif sn.get("defaultAudioLanguage", "en")[:2] not in ("en", ""):
             reason = "language"
         seen[v["id"]] = {
