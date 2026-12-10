@@ -159,7 +159,7 @@ def video_card(v):
               </a>
             </div>
             <h3>{title}</h3>
-            <p class="muted small">{_html.escape(no_dashes(v["channel"]))}{length}</p>{note}
+            <p class="muted small">{_html.escape(no_dashes(v["channel"]))}{length} · <a href="https://www.youtube.com/watch?v={vid}" rel="noopener">Watch on YouTube</a></p>{note}
           </li>'''
 
 
