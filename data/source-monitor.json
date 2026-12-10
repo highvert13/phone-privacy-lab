@@ -9,11 +9,11 @@
   },
   "https://telegram.org/faq": {
     "platform": "Telegram",
-    "status": "ERR URLError",
+    "status": 200,
     "last_run": "2026-12-10",
-    "hash": null,
+    "hash": "9c30020278aee0c6",
     "last_changed": null,
-    "last_ok": null
+    "last_ok": "2026-12-10"
   },
   "https://signal.org/blog/phone-number-privacy-usernames/": {
     "platform": "Signal",
