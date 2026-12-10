@@ -263,7 +263,7 @@
 <p>Phone verification raises the cost of creating each fake account. An email address costs nothing to create. A real mobile number costs money, a SIM card, or a carrier contract. That cost limits how many accounts a spammer can sign up.</p>
 <p>Google states this goal openly. Its <a href="https://support.google.com/accounts/answer/114129?hl=en" rel="noopener">Verify your account</a> page says phone verification helps stop spammers and confirm you're a real person. Google also limits how many accounts each phone number can be used to create. Hit that cap, and you'll see the error "This phone number has been used too many times for verification."</p>
 <p>The best primary evidence comes from a 2014 paper by Google and university researchers. <a href="https://research.google/pubs/dialing-back-abuse-on-phone-verified-accounts/" rel="noopener">Dialing Back Abuse on Phone Verified Accounts</a> describes a 10-month study presented at ACM CCS 2014, a major security conference. The authors bought 4,695 Google phone-verified accounts and analyzed a sample of 300,000 more.</p>
-<p>They found criminals abused free VoIP services, which give out internet-based phone numbers, to dodge the cost of real numbers. That abuse coincided with a 30 to 40 percent price drop for Google phone-verified accounts. The drop ended once Google penalized verifications from frequently abused carriers. That's why many platforms reject some number types, as I explain in VoIP vs non-VoIP numbers.</p>
+<p>They found criminals abused free VoIP services, which give out internet-based phone numbers, to dodge the cost of real numbers. That abuse coincided with a 30 to 40 percent price drop for Google phone-verified accounts. The drop ended once Google penalized verifications from frequently abused carriers. That's why many platforms reject some number types, as I explain in <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</p>
 
 <h2 id="reason-2-account-recovery-when-you-lose-access">Reason 2: account recovery when you lose access</h2>
 <p>A phone number gives the platform a second way to reach you when your password fails. Say you forget your password, or an attacker changes it. A verified number lets you prove the account is yours.</p>
@@ -273,7 +273,7 @@
 <h2 id="reason-3-sms-two-factor-authentication">Reason 3: SMS two-factor authentication</h2>
 <p>Many platforms collect your number so they can text you one-time codes as a second login step. That's two-factor authentication, or 2FA. SMS codes stop most password-only attacks, so they're better than no second factor at all.</p>
 <p>The US standard treats SMS as a weaker option, though. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener">NIST SP 800-63B</a>, Section 3.1.3.3, states that phone network authentication is "restricted." It requires verifiers to offer alternative authenticator types to all subscribers. It also tells them to weigh risk signals such as SIM change, device swap, and number porting.</p>
-<p>My advice is to treat SMS as a fallback, not your main factor. An authenticator app or passkey does the same job without exposing your number. I compare the options in SMS 2FA vs authenticator apps vs passkeys.</p>
+<p>My advice is to treat SMS as a fallback, not your main factor. An authenticator app or passkey does the same job without exposing your number. I compare the options in <a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs authenticator apps vs passkeys</a>.</p>
 
 <h2 id="reason-4-contact-discovery-in-messaging-apps">Reason 4: contact discovery in messaging apps</h2>
 <p>Messengers use your phone number as your address, so friends can find you without usernames. The app checks your address book against its user list. Then it shows which of your contacts already use the service.</p>
@@ -402,7 +402,18 @@
     <section class="section section-alt" aria-labelledby="related-title">
       <div class="container">
         <h2 id="related-title">Related guides</h2>
-        <p class="muted">New guides on this topic are on the way.</p>
+        <ul class="card-grid card-grid-3">
+          <li class="card">
+            <p class="card-topic">Verification Privacy</p>
+            <h3><a href="/blog/sms-2fa-vs-authenticator-apps/">SMS 2FA vs Authenticator Apps vs Passkeys</a></h3>
+            <p>How each second factor works, what NIST and CISA say, and how you can switch without locking yourself out.</p>
+          </li>
+          <li class="card">
+            <p class="card-topic">Verification Privacy</p>
+            <h3><a href="/blog/voip-vs-non-voip-numbers/">VoIP vs Non-VoIP Numbers: Why Platforms Reject Some Numbers</a></h3>
+            <p>How platforms detect line type, why banks reject Google Voice, and which number type fits which of your accounts.</p>
+          </li>
+</ul>
       </div>
     </section>
   </main>

@@ -234,6 +234,31 @@
       ]
     },
     {
+      "url": "/blog/sms-2fa-vs-authenticator-apps/",
+      "title": "SMS 2FA vs Authenticator Apps vs Passkeys",
+      "description": "How each second factor works, what NIST and CISA say, and how to switch without locking yourself out.",
+      "topic": "Verification Privacy",
+      "keywords": [
+        "2fa",
+        "mfa",
+        "authenticator",
+        "passkeys",
+        "nist"
+      ]
+    },
+    {
+      "url": "/blog/voip-vs-non-voip-numbers/",
+      "title": "VoIP vs Non-VoIP Numbers: Why Platforms Reject Some Numbers",
+      "description": "How platforms detect line type, why banks reject Google Voice, and which number type fits which account.",
+      "topic": "Verification Privacy",
+      "keywords": [
+        "voip",
+        "non-voip",
+        "google voice",
+        "line type"
+      ]
+    },
+    {
       "url": "/blog/phone-number-privacy/",
       "title": "The Complete Guide to Phone Number Privacy",
       "description": "How your number gets exposed, what someone can do with it, and a 7-step checklist to protect it.",
