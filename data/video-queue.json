@@ -1,44 +1,5 @@
 [
   {
-    "id": "8Muf8E_kkZQ",
-    "topic": "phone-number-risks",
-    "title": "SIM swap scam explained | How scammers can take over your phone number",
-    "channel": "CTV News",
-    "published": "2024-08-02",
-    "duration": "PT2M1S",
-    "seconds": 121,
-    "description": "Toronto police say 10 people are facing charges in connection with a major SIM swap fraud that allowed suspects to gain access to the cell phone and bank accounts of unsuspecting victims.\n\nSubscribe to CTV News to watch more videos: https://www.youtube.com/ctvnews\n\nConnect with CTV News:\nFor live up",
-    "score": 0,
-    "priority": 100,
-    "note": "A short news explainer on how scammers move your number to their own SIM card. It's a good two-minute start if SIM swaps are new to you."
-  },
-  {
-    "id": "J8WjPA_Fc7k",
-    "topic": "verification-privacy",
-    "title": "They Asked for My Cell Number. I Don’t Have One.",
-    "channel": "Naomi Brockwell TV",
-    "published": "2026-02-13",
-    "duration": "PT13M54S",
-    "seconds": 834,
-    "description": "I just recently went to a website to set up a new account, and it wouldn't let me proceed without giving them a cell number. Not a VoIP number, it demanded a real cell number, associated with a SIM. I actually don't have one, because I don't have a SIM in my phone. On top of that, there are many rea",
-    "score": 0,
-    "priority": 99,
-    "note": "Privacy advocate Naomi Brockwell on what happens when a service demands a cell number and you'd rather not give one."
-  },
-  {
-    "id": "Vd8PoMpS1vk",
-    "topic": "protection-guides",
-    "title": "Expert Explains How To Prevent Cell Phone SIM Card Swapping",
-    "channel": "News On 6/KOTV",
-    "published": "2023-12-29",
-    "duration": "PT5M36S",
-    "seconds": 336,
-    "description": "Have you heard of SIM cloning or SIM swapping? We're talking about the sim card inside your cell phone and how scammers can take advantage of it. Jonathan Kimmitt with Alias CyberSecurity explained more.",
-    "score": 0,
-    "priority": 98,
-    "note": "A local news segment where an expert walks through simple ways to prevent SIM swapping."
-  },
-  {
     "id": "uSiBbo2eYV0",
     "topic": "platform-deep-dives",
     "title": "How to Hide Your Phone Number in Signal by Creating a Username",

@@ -36,13 +36,10 @@ jobs:
 
       - name: Commit if the site changed
         run: |
-          if [ -z "$(git status --porcelain site)" ]; then
-            echo "site/ is up to date"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site
+          if git diff --cached --quiet; then echo "site/ is up to date"; exit 0; fi
           git commit -m "Build site ($(date -u +%Y-%m-%d))"
           git pull --rebase
           git push

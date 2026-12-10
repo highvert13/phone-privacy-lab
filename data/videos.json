@@ -8,43 +8,7 @@
     "duration": "PT2M1S",
     "seconds": 121,
     "description": "Toronto police say 10 people are facing charges in connection with a major SIM swap fraud that allowed suspects to gain access to the cell phone and bank accounts of unsuspecting victims.\n\nSubscribe to CTV News to watch more videos: https://www.youtube.com/ctvnews\n\nConnect with CTV News:\nFor live up",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "2rFLGR5hlIA",
-    "topic": "phone-number-risks",
-    "title": "The College Student Who Stole $7.5M via SIM Swapping | Cowboy Kings of Crypto",
-    "channel": "VICE",
-    "published": "2024-06-14",
-    "duration": "PT22M38S",
-    "seconds": 1358,
-    "description": "Joel Ortiz was arrested at LAX, dressed head to toe in ostentations and gaudy Gucci, as he was about to fly to Europe with $250,000 in cash converted from cryptocurrency that he’d stolen from at least 40 victims a few months earlier to the tune of $7.5 million. Tracked by REACT, a Santa Clara, Calif",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "3YEvMPe-h98",
-    "topic": "phone-number-risks",
-    "title": "How to protect yourself from phone SIM swapping",
-    "channel": "NBCLA",
-    "published": "2024-04-16",
-    "duration": "PT4M8S",
-    "seconds": 248,
-    "description": "Crooks hijacked a man's cell phone number and then stole money from his bank account using two-factor authentication. Carolyn Johnson reports for the NBC4 News at 6 p.m. on Monday April 16, 2024.",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "nT30yVxWmVQ",
-    "topic": "phone-number-risks",
-    "title": "Can Someone Hack Your Phone Using JUST Your Number?",
-    "channel": "Certo Software",
-    "published": "2024-09-13",
-    "duration": "PT6M6S",
-    "seconds": 366,
-    "description": "If you’ve ever worried that someone could hack your phone just by knowing your phone number, you’re not alone. It's a common concern, but how real is this threat? Let’s break it down and separate fact from fiction!\n\nOUR APPS\n--------------------------------------------------- \n► GET CERTO FOR IPHONE",
-    "note": "",
+    "note": "A short news explainer on how scammers move your number to their own SIM card. It's a good two-minute start if SIM swaps are new to you.",
     "approved": "2026-12-10"
   },
   {
@@ -56,31 +20,7 @@
     "duration": "PT13M54S",
     "seconds": 834,
     "description": "I just recently went to a website to set up a new account, and it wouldn't let me proceed without giving them a cell number. Not a VoIP number, it demanded a real cell number, associated with a SIM. I actually don't have one, because I don't have a SIM in my phone. On top of that, there are many rea",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "FloGxOlMSyI",
-    "topic": "verification-privacy",
-    "title": "Your Phone Contacts AREN'T Private",
-    "channel": "Naomi Brockwell TV",
-    "published": "2024-07-12",
-    "duration": "PT11M20S",
-    "seconds": 680,
-    "description": "The humble Contact List in our phone is a goldmine of data. Each contact is filled with the personal information like names, numbers, email addresses, home addresses, birthdays, work details and social media information. It’s the kind of information that data brokers salivate over because it allows ",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "Tvh_mKyfq0Y",
-    "topic": "verification-privacy",
-    "title": "SMS 2FA Is it Worth the Risk?",
-    "channel": "Techlore Clips",
-    "published": "2024-10-25",
-    "duration": "PT5M3S",
-    "seconds": 303,
-    "description": "Are you tired of compromising your privacy for account security? SMS Two-Factor Authentication (2FA) has become a standard security measure, but for many European users, it's a frustrating trade-off. In this clip, we dive into the pros and cons of SMS 2FA, especially for those living in regions with",
-    "note": "",
+    "note": "Privacy advocate Naomi Brockwell on what happens when a service demands a cell number and you'd rather not give one.",
     "approved": "2026-12-10"
   },
   {
@@ -92,67 +32,7 @@
     "duration": "PT5M36S",
     "seconds": 336,
     "description": "Have you heard of SIM cloning or SIM swapping? We're talking about the sim card inside your cell phone and how scammers can take advantage of it. Jonathan Kimmitt with Alias CyberSecurity explained more.",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "X3QxFigHqpc",
-    "topic": "protection-guides",
-    "title": "Turn this on to stop hackers stealing your number - Rich On Tech",
-    "channel": "KTLA 5",
-    "published": "2026-10-30",
-    "duration": "PT2M38S",
-    "seconds": 158,
-    "description": "Rich DeMuro shows you how to protect your phone number from hackers with a simple security setting you can turn on in minutes. Learn how to prevent SIM swapping, a scam where hackers steal your phone number to break into your accounts.\n\nStep-by-step instructions: https://richontech.tv/p/how-to-prote",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "Zo7xY7xsqYg",
-    "topic": "protection-guides",
-    "title": "How To Set Up And Use A Passkey (Step-By-Step Guide)",
-    "channel": "Trevor Nace",
-    "published": "2026-11-29",
-    "duration": "PT6M2S",
-    "seconds": 362,
-    "description": "Here is how to set up and use a passkey on your iPhone, step by step. Download the FREE full PDF guide for this video: https://trevornace.com/how-to-set-up-and-use-a-passkey-step-by-step-guide/\n\nPasskeys let you sign in to apps and websites with Face ID instead of a password, and they can't be stole",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "uSiBbo2eYV0",
-    "topic": "platform-deep-dives",
-    "title": "How to Hide Your Phone Number in Signal by Creating a Username",
-    "channel": "Max Dalton",
-    "published": "2024-04-10",
-    "duration": "PT1M56S",
-    "seconds": 116,
-    "description": "In this video I'll show you how to hide your phone number in Signal by creating a username.\n\nTimestamps:\nIntroduction: 0:00\nSteps to Hide Your Phone Number in Signal by Creating a Username: 0:37\nConclusion: 1:37\n\nCheck out my website for other great tutorials about all kinds of technology: https://m",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "yzRNnry9OBo",
-    "topic": "platform-deep-dives",
-    "title": "WhatsApp Username Feature: What It Is, How It Works, And Why It Matters",
-    "channel": "NDTV",
-    "published": "2026-06-30",
-    "duration": "PT4M37S",
-    "seconds": 277,
-    "description": "WhatsApp chats may soon feel more like Instagram, only with stronger privacy controls.\n\nThe Meta-owned platform is preparing to introduce usernames, letting users connect without sharing their phone numbers, making interactions more private and less intrusive.\n\nThe update marks a shift from the curr",
-    "note": "",
-    "approved": "2026-12-10"
-  },
-  {
-    "id": "MYdFIgp3bic",
-    "topic": "research-data",
-    "title": "NIST SP 800-63B-4 Authentication Explained: AAL, MFA and Passkeys",
-    "channel": "Enterprise Security Architecture",
-    "published": "2026-11-08",
-    "duration": "PT13M45S",
-    "seconds": 825,
-    "description": "A deep dive into NIST SP 800-63B-4, authentication and authenticator management: the authenticators permitted at AAL1, AAL2 and AAL3, and the requirements for passwords, OTPs, out-of-band and cryptographic authenticators.\nCovers the definition of phishing resistance, syncable authenticators (passkey",
-    "note": "",
+    "note": "A local news segment where an expert walks through simple ways to prevent SIM swapping.",
     "approved": "2026-12-10"
   }
 ]
