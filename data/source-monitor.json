@@ -2,7 +2,7 @@
   "https://www.whatsapp.com/usernames-faq/": {
     "platform": "WhatsApp",
     "status": 400,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": null,
     "last_changed": null,
     "last_ok": null
@@ -10,159 +10,159 @@
   "https://telegram.org/faq": {
     "platform": "Telegram",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "9c30020278aee0c6",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://signal.org/blog/phone-number-privacy-usernames/": {
     "platform": "Signal",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "fc988ebb206dcb8b",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://support.apple.com/en-us/108647": {
     "platform": "Apple Account",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "4f8829be69d0d0dd",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://support.apple.com/en-us/102660": {
     "platform": "Apple Account",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "f5eaa058db706761",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://support.apple.com/en-us/102637": {
     "platform": "Apple Account",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "bbc198dc0ab9d38b",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://support.google.com/accounts/answer/114129?hl=en": {
     "platform": "Google Account",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "0d36f15a0a76c98d",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://support.google.com/accounts/answer/13548313?hl=en": {
     "platform": "Google Account",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "98c68ff9a3f5f7d8",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://support.microsoft.com/en-us/account-billing/how-to-create-a-new-microsoft-account-a84675c3-3e9e-17cf-2911-3d56b15c0aaf": {
     "platform": "Microsoft account",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "7ec2885c9681bafb",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure": {
     "platform": "Microsoft account",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "b5a25eaa3f1dfba5",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://help.yahoo.com/kb/info-required-create-yahoo-account-sln14992.html": {
     "platform": "Yahoo Mail",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "b4acfc96c6ae03b2",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://help.yahoo.com/kb/SLN2056.html": {
     "platform": "Yahoo Mail",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "affd155443ea913c",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://proton.me/support/human-verification": {
     "platform": "Proton Mail",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "18956cf595971664",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://discord.com/safety/360043653152-four-steps-to-a-super-safe-server": {
     "platform": "Discord",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "f9f456010c36a319",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://help.snapchat.com/hc/en-us/articles/7012333136788-How-to-Create-a-Snapchat-Account": {
     "platform": "Snapchat",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "06f437fc6b01fa40",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://help.snapchat.com/hc/en-us/articles/7012351597076-Why-does-Snap-ask-for-my-phone-number": {
     "platform": "Snapchat",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "a75cce8dcfbb2ef8",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://www.linkedin.com/help/linkedin/answer/a1337715": {
     "platform": "LinkedIn",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "1d2ca1768632b652",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://www.linkedin.com/help/linkedin/answer/a1342405": {
     "platform": "LinkedIn",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "333839c8de3a553d",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like": {
     "platform": "OpenAI ChatGPT",
     "status": 200,
-    "last_run": "2026-12-10",
-    "hash": "e6f69ffe1fa09511",
-    "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_run": "2026-12-11",
+    "hash": "f35f517195121399",
+    "last_changed": "2026-12-11",
+    "last_ok": "2026-12-11"
   },
   "https://support.claude.com/en/articles/8287232-verify-your-phone-number": {
     "platform": "Anthropic Claude",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "2bd9cb18a27bc2e6",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://help.uber.com/en/riders/article/how-do-i-create-an-uber-account--?nodeId=fdfc0273-f67e-4545-9885-f89d0ca0aacf": {
     "platform": "Uber",
     "status": 404,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": null,
     "last_changed": null,
     "last_ok": null
@@ -170,33 +170,33 @@
   "https://help.venmo.com/cs/articles/requirements-vhel170": {
     "platform": "Venmo",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "385c77fbe1c65f1a",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://help.venmo.com/cs/articles/phone-and-email-verification-vhel283": {
     "platform": "Venmo",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "cc12d972a2532c34",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://www.airbnb.com/help/article/277": {
     "platform": "Airbnb",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "476d7aaf1629ec5b",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "https://www.ebay.com/help/account/account-getting-started/setup-verify?id=4191": {
     "platform": "eBay",
     "status": 200,
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "hash": "098408bb3240ad9a",
     "last_changed": null,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   }
 }
