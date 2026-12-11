@@ -34,5 +34,41 @@
     "description": "Have you heard of SIM cloning or SIM swapping? We're talking about the sim card inside your cell phone and how scammers can take advantage of it. Jonathan Kimmitt with Alias CyberSecurity explained more.",
     "note": "A local news segment where an expert walks through simple ways to prevent SIM swapping.",
     "approved": "2026-12-10"
+  },
+  {
+    "id": "uSiBbo2eYV0",
+    "topic": "platform-deep-dives",
+    "title": "How to Hide Your Phone Number in Signal by Creating a Username",
+    "channel": "Max Dalton",
+    "published": "2024-04-10",
+    "duration": "PT1M56S",
+    "seconds": 116,
+    "description": "In this video I'll show you how to hide your phone number in Signal by creating a username.\n\nTimestamps:\nIntroduction: 0:00\nSteps to Hide Your Phone Number in Signal by Creating a Username: 0:37\nConclusion: 1:37\n\nCheck out my website for other great tutorials about all kinds of technology: https://m",
+    "note": "A quick how-to for creating a Signal username, so you can chat without sharing your phone number.",
+    "approved": "2026-12-11"
+  },
+  {
+    "id": "MYdFIgp3bic",
+    "topic": "research-data",
+    "title": "NIST SP 800-63B-4 Authentication Explained: AAL, MFA and Passkeys",
+    "channel": "Enterprise Security Architecture",
+    "published": "2026-11-08",
+    "duration": "PT13M45S",
+    "seconds": 825,
+    "description": "A deep dive into NIST SP 800-63B-4, authentication and authenticator management: the authenticators permitted at AAL1, AAL2 and AAL3, and the requirements for passwords, OTPs, out-of-band and cryptographic authenticators.\nCovers the definition of phishing resistance, syncable authenticators (passkey",
+    "note": "A more technical walkthrough of NIST SP 800-63B-4. Watch it if you want to know why SMS codes are now called restricted.",
+    "approved": "2026-12-11"
+  },
+  {
+    "id": "3YEvMPe-h98",
+    "topic": "phone-number-risks",
+    "title": "How to protect yourself from phone SIM swapping",
+    "channel": "NBCLA",
+    "published": "2024-04-16",
+    "duration": "PT4M8S",
+    "seconds": 248,
+    "description": "Crooks hijacked a man's cell phone number and then stole money from his bank account using two-factor authentication. Carolyn Johnson reports for the NBC4 News at 6 p.m. on Monday April 16, 2024.",
+    "note": "Practical tips from NBC Los Angeles on protecting your number before a SIM swap happens.",
+    "approved": "2026-12-11"
   }
 ]
