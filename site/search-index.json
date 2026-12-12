@@ -200,6 +200,18 @@
       ]
     },
     {
+      "url": "/blog/how-your-phone-number-gets-exposed/",
+      "title": "How Your Phone Number Gets Exposed",
+      "description": "How your phone number gets exposed: sign-ups, contact uploads, data brokers, breaches, caller ID, app SDKs, and recycled numbers, with fixes for each.",
+      "topic": "Phone Number Risks",
+      "keywords": [
+        "exposure",
+        "data sharing",
+        "data brokers",
+        "breaches"
+      ]
+    },
+    {
       "url": "/blog/sim-swap-protection/",
       "title": "SIM Swap and Port-Out Fraud: Prevention Playbook",
       "description": "SIM swap protection guide: how SIM swap and port-out fraud work, warning signs, AT&T and Verizon locks, FCC rules, and a recovery plan.",
@@ -209,6 +221,17 @@
         "port-out fraud",
         "carrier lock",
         "fcc"
+      ]
+    },
+    {
+      "url": "/blog/recycled-phone-numbers/",
+      "title": "Recycled Phone Numbers and Account Takeover",
+      "description": "Recycled phone numbers can hand your accounts and login codes to a stranger. Learn the FCC aging rules, the Princeton findings, and what to do first.",
+      "topic": "Phone Number Risks",
+      "keywords": [
+        "recycled numbers",
+        "reassigned numbers",
+        "account takeover"
       ]
     },
     {

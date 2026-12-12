@@ -70,5 +70,41 @@
     "description": "Crooks hijacked a man's cell phone number and then stole money from his bank account using two-factor authentication. Carolyn Johnson reports for the NBC4 News at 6 p.m. on Monday April 16, 2024.",
     "note": "Practical tips from NBC Los Angeles on protecting your number before a SIM swap happens.",
     "approved": "2026-12-11"
+  },
+  {
+    "id": "FloGxOlMSyI",
+    "topic": "verification-privacy",
+    "title": "Your Phone Contacts AREN'T Private",
+    "channel": "Naomi Brockwell TV",
+    "published": "2024-07-12",
+    "duration": "PT11M20S",
+    "seconds": 680,
+    "description": "The humble Contact List in our phone is a goldmine of data. Each contact is filled with the personal information like names, numbers, email addresses, home addresses, birthdays, work details and social media information. It’s the kind of information that data brokers salivate over because it allows ",
+    "note": "Naomi Brockwell explains why sharing your contacts with apps exposes other people's phone numbers too.",
+    "approved": "2026-12-12"
+  },
+  {
+    "id": "X3QxFigHqpc",
+    "topic": "protection-guides",
+    "title": "Turn this on to stop hackers stealing your number - Rich On Tech",
+    "channel": "KTLA 5",
+    "published": "2026-10-30",
+    "duration": "PT2M38S",
+    "seconds": 158,
+    "description": "Rich DeMuro shows you how to protect your phone number from hackers with a simple security setting you can turn on in minutes. Learn how to prevent SIM swapping, a scam where hackers steal your phone number to break into your accounts.\n\nStep-by-step instructions: https://richontech.tv/p/how-to-prote",
+    "note": "Rich DeMuro of KTLA shows a setting you can turn on to make it harder for thieves to take your number.",
+    "approved": "2026-12-12"
+  },
+  {
+    "id": "yzRNnry9OBo",
+    "topic": "platform-deep-dives",
+    "title": "WhatsApp Username Feature: What It Is, How It Works, And Why It Matters",
+    "channel": "NDTV",
+    "published": "2026-06-30",
+    "duration": "PT4M37S",
+    "seconds": 277,
+    "description": "WhatsApp chats may soon feel more like Instagram, only with stronger privacy controls.\n\nThe Meta-owned platform is preparing to introduce usernames, letting users connect without sharing their phone numbers, making interactions more private and less intrusive.\n\nThe update marks a shift from the curr",
+    "note": "NDTV explains WhatsApp's username feature and how it can keep your number out of new chats.",
+    "approved": "2026-12-12"
   }
 ]

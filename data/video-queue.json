@@ -1,44 +1,5 @@
 [
   {
-    "id": "FloGxOlMSyI",
-    "topic": "verification-privacy",
-    "title": "Your Phone Contacts AREN'T Private",
-    "channel": "Naomi Brockwell TV",
-    "published": "2024-07-12",
-    "duration": "PT11M20S",
-    "seconds": 680,
-    "description": "The humble Contact List in our phone is a goldmine of data. Each contact is filled with the personal information like names, numbers, email addresses, home addresses, birthdays, work details and social media information. It’s the kind of information that data brokers salivate over because it allows ",
-    "score": 0,
-    "priority": 94,
-    "note": "Naomi Brockwell explains why sharing your contacts with apps exposes other people's phone numbers too."
-  },
-  {
-    "id": "X3QxFigHqpc",
-    "topic": "protection-guides",
-    "title": "Turn this on to stop hackers stealing your number - Rich On Tech",
-    "channel": "KTLA 5",
-    "published": "2026-10-30",
-    "duration": "PT2M38S",
-    "seconds": 158,
-    "description": "Rich DeMuro shows you how to protect your phone number from hackers with a simple security setting you can turn on in minutes. Learn how to prevent SIM swapping, a scam where hackers steal your phone number to break into your accounts.\n\nStep-by-step instructions: https://richontech.tv/p/how-to-prote",
-    "score": 0,
-    "priority": 93,
-    "note": "Rich DeMuro of KTLA shows a setting you can turn on to make it harder for thieves to take your number."
-  },
-  {
-    "id": "yzRNnry9OBo",
-    "topic": "platform-deep-dives",
-    "title": "WhatsApp Username Feature: What It Is, How It Works, And Why It Matters",
-    "channel": "NDTV",
-    "published": "2026-06-30",
-    "duration": "PT4M37S",
-    "seconds": 277,
-    "description": "WhatsApp chats may soon feel more like Instagram, only with stronger privacy controls.\n\nThe Meta-owned platform is preparing to introduce usernames, letting users connect without sharing their phone numbers, making interactions more private and less intrusive.\n\nThe update marks a shift from the curr",
-    "score": 0,
-    "priority": 92,
-    "note": "NDTV explains WhatsApp's username feature and how it can keep your number out of new chats."
-  },
-  {
     "id": "2rFLGR5hlIA",
     "topic": "phone-number-risks",
     "title": "The College Student Who Stole $7.5M via SIM Swapping | Cowboy Kings of Crypto",
@@ -102,6 +63,17 @@
     "score": 12.0
   },
   {
+    "id": "f0siLgcKuME",
+    "topic": "protection-guides",
+    "title": "How to protect your phone number from hackers",
+    "channel": "KTLA 5",
+    "published": "2026-10-30",
+    "duration": "PT1M38S",
+    "seconds": 98,
+    "description": "Your phone number could give hackers access to your bank accounts, email and more. Rich DeMuro explains how to enable free security features from AT&T, T-Mobile and Verizon to help protect yourself from SIM swapping attacks.\n\nSubscribe: https://www.youtube.com/ktla?sub_confirmation=1",
+    "score": 11.8
+  },
+  {
     "id": "xW_Pxfa6ShM",
     "topic": "protection-guides",
     "title": "Say Goodbye to Passwords: Passkeys Explained!",
@@ -144,6 +116,17 @@
     "seconds": 588,
     "description": "In this video I explain how hackers are able to steal millions of dollars and access sensitive data in peoples accounts that are secured with SMS 2 factor authentication and how you can defend yourself from sim swapping attacks by using 2 factor authentication.\n\nMy merch is available at\nhttps://base",
     "score": 9.04
+  },
+  {
+    "id": "8lwyuAJS7Dk",
+    "topic": "platform-deep-dives",
+    "title": "Signal Usernames Don't Work How You Think!",
+    "channel": "Techlore Clips",
+    "published": "2024-03-06",
+    "duration": "PT4M30S",
+    "seconds": 270,
+    "description": "Signal usernames are a great way to connect without sharing your phone number. But should you share them publically?  We discuss the risks of spam, potential privacy issues, and smart ways to use your Signal username for secure connections.\n\nDiscuss on the Techlore Forum: https://discuss.techlore.te",
+    "score": 8.96
   },
   {
     "id": "UWZe776r620",
