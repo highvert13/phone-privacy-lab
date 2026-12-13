@@ -331,3 +331,13 @@ table { width: auto; }
 .yt-link:hover img { transform: scale(1.03); }
 .yt-play { position: absolute; left: 50%; top: 50%; width: 4rem; height: 4rem; transform: translate(-50%, -50%); border-radius: 50%; background: var(--grad); box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.6); }
 .yt-play::after { content: ""; position: absolute; left: 54%; top: 50%; transform: translate(-50%, -50%); border-style: solid; border-width: 0.6rem 0 0.6rem 1rem; border-color: transparent transparent transparent #fff; }
+
+/* Cookie consent banner (only when Google Analytics is switched on) */
+.consent { position: fixed; z-index: 100; left: 1rem; right: 1rem; bottom: 1rem; max-width: 34rem; margin-inline: auto; padding: var(--space-5); border-radius: var(--radius-lg); background: var(--ink); color: var(--ink-text); box-shadow: 0 24px 60px -20px rgba(10, 15, 30, 0.6); border: 1px solid rgba(255, 255, 255, 0.12); }
+.consent p { margin: 0 0 var(--space-4); font-size: var(--fs-small); color: var(--ink-muted); }
+.consent a { color: #8ff0e0; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: flex-end; }
+.consent .button-secondary { color: #fff; border-color: rgba(255, 255, 255, 0.35); }
+.consent .button-secondary:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.link-button { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+.link-button:hover { color: #fff; }

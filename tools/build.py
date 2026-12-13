@@ -108,6 +108,15 @@ def clean(text):
 
 # cache busting: ?v= is a hash of each CSS/JS file, so browsers fetch a file again only when it changed
 VERSION = {}
+# JS modules imported by main.js get ?v= too, so a changed module is never served from an old cache
+_js = SITE / "js"
+_mod_hash = {p.name: hashlib.sha1(p.read_bytes()).hexdigest()[:10] for p in _js.glob("*.js") if p.name != "main.js"}
+for p in _js.glob("*.js"):
+    src_js = p.read_text(encoding="utf-8")
+    new_js = re.sub(r'(["\'])\./([a-z0-9-]+\.js)(?:\?v=[^"\']*)?\1',
+                    lambda m: f'{m.group(1)}./{m.group(2)}?v={_mod_hash.get(m.group(2), "1")}{m.group(1)}', src_js)
+    if new_js != src_js:
+        p.write_text(new_js, encoding="utf-8", newline="\n")
 for folder in ("css", "js", "img"):
     for asset in (SITE / folder).glob("*.*"):
         VERSION[f"/{folder}/{asset.name}"] = hashlib.sha1(asset.read_bytes()).hexdigest()[:10]
