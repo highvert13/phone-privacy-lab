@@ -1,44 +1,5 @@
 [
   {
-    "id": "2rFLGR5hlIA",
-    "topic": "phone-number-risks",
-    "title": "The College Student Who Stole $7.5M via SIM Swapping | Cowboy Kings of Crypto",
-    "channel": "VICE",
-    "published": "2024-06-14",
-    "duration": "PT22M38S",
-    "seconds": 1358,
-    "description": "Joel Ortiz was arrested at LAX, dressed head to toe in ostentations and gaudy Gucci, as he was about to fly to Europe with $250,000 in cash converted from cryptocurrency that he’d stolen from at least 40 victims a few months earlier to the tune of $7.5 million. Tracked by REACT, a Santa Clara, Calif",
-    "score": 0,
-    "priority": 91,
-    "note": "A longer VICE documentary about a real SIM swap case. It shows how much money can ride on a single phone number."
-  },
-  {
-    "id": "Tvh_mKyfq0Y",
-    "topic": "verification-privacy",
-    "title": "SMS 2FA Is it Worth the Risk?",
-    "channel": "Techlore Clips",
-    "published": "2024-10-25",
-    "duration": "PT5M3S",
-    "seconds": 303,
-    "description": "Are you tired of compromising your privacy for account security? SMS Two-Factor Authentication (2FA) has become a standard security measure, but for many European users, it's a frustrating trade-off. In this clip, we dive into the pros and cons of SMS 2FA, especially for those living in regions with",
-    "score": 0,
-    "priority": 90,
-    "note": "A short Techlore take on the real risks of SMS two-factor codes and what to use instead."
-  },
-  {
-    "id": "Zo7xY7xsqYg",
-    "topic": "protection-guides",
-    "title": "How To Set Up And Use A Passkey (Step-By-Step Guide)",
-    "channel": "Trevor Nace",
-    "published": "2026-11-29",
-    "duration": "PT6M2S",
-    "seconds": 362,
-    "description": "Here is how to set up and use a passkey on your iPhone, step by step. Download the FREE full PDF guide for this video: https://trevornace.com/how-to-set-up-and-use-a-passkey-step-by-step-guide/\n\nPasskeys let you sign in to apps and websites with Face ID instead of a password, and they can't be stole",
-    "score": 0,
-    "priority": 89,
-    "note": "A step-by-step walkthrough for setting up and using a passkey."
-  },
-  {
     "id": "nT30yVxWmVQ",
     "topic": "phone-number-risks",
     "title": "Can Someone Hack Your Phone Using JUST Your Number?",
