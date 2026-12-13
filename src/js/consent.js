@@ -2,7 +2,7 @@
 // The choice is saved in localStorage ("analytics-consent": "granted" or "denied").
 // A "Cookie settings" button in the footer lets visitors change their mind.
 // To switch analytics off, set GA_ID to "".
-const GA_ID = "";
+const GA_ID = "G-NF5WQKT2MT";
 const KEY = "analytics-consent";
 
 function getChoice() {

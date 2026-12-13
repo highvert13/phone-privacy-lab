@@ -1,7 +1,7 @@
 // Entry point: each module runs only when its markup is on the page.
 import { initTheme } from "./theme.js?v=aadcc8f768";
 import { initNav } from "./nav.js?v=e1e3fb3fdc";
-import { initConsent } from "./consent.js?v=5e803b1070";
+import { initConsent } from "./consent.js?v=e935c96d3a";
 
 initTheme();
 initNav();
