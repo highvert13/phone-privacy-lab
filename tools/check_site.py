@@ -33,6 +33,8 @@ def exists(path: str) -> bool:
 
 for page in sorted(SITE.rglob("*.html")):
     rel = page.relative_to(SITE).as_posix()
+    if re.fullmatch(r"google[0-9a-f]+\.html", rel):
+        continue  # Search Console verification file, not a page
     text = page.read_text(encoding="utf-8")
 
     if rel != "404.html" and text.count("<h1") != 1:
