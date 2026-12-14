@@ -1,29 +1,5 @@
 [
   {
-    "id": "nT30yVxWmVQ",
-    "topic": "phone-number-risks",
-    "title": "Can Someone Hack Your Phone Using JUST Your Number?",
-    "channel": "Certo Software",
-    "published": "2024-09-13",
-    "duration": "PT6M6S",
-    "seconds": 366,
-    "description": "If you’ve ever worried that someone could hack your phone just by knowing your phone number, you’re not alone. It's a common concern, but how real is this threat? Let’s break it down and separate fact from fiction!\n\nOUR APPS\n--------------------------------------------------- \n► GET CERTO FOR IPHONE",
-    "score": 0,
-    "priority": 88,
-    "note": "Answers a question I hear a lot: what can someone do with just your number? Certo, the channel behind it, makes phone security apps."
-  },
-  {
-    "id": "_tQbWop1P7o",
-    "topic": "protection-guides",
-    "title": "Passkeys SUCK (here’s why + how I use them)",
-    "channel": "All Things Secured",
-    "published": "2024-08-15",
-    "duration": "PT10M49S",
-    "seconds": 649,
-    "description": "Passkeys are being touted as part of a \"passwordless future,\" but is this really true? And what is the difference between a syncable passkey and a single device passkey? Get answers to all these questions and more, plus get a deal on your own set of Yubikeys: https://www.allthingssecured.com/yubikey",
-    "score": 12.0
-  },
-  {
     "id": "f0siLgcKuME",
     "topic": "protection-guides",
     "title": "How to protect your phone number from hackers",
@@ -79,17 +55,6 @@
     "score": 9.04
   },
   {
-    "id": "8lwyuAJS7Dk",
-    "topic": "platform-deep-dives",
-    "title": "Signal Usernames Don't Work How You Think!",
-    "channel": "Techlore Clips",
-    "published": "2024-03-06",
-    "duration": "PT4M30S",
-    "seconds": 270,
-    "description": "Signal usernames are a great way to connect without sharing your phone number. But should you share them publically?  We discuss the risks of spam, potential privacy issues, and smart ways to use your Signal username for secure connections.\n\nDiscuss on the Techlore Forum: https://discuss.techlore.te",
-    "score": 8.96
-  },
-  {
     "id": "UWZe776r620",
     "topic": "verification-privacy",
     "title": "How Do You Increase The Security of SMS 2FA?",
@@ -99,6 +64,17 @@
     "seconds": 203,
     "description": "This video dives into the security risks of SMS 2FA and explores why VoIP numbers might be a better option, especially considering the dangers of SIM swapping. However, there are downsides to consider too.\n\nWatch the full Techlore Livestream: https://www.youtube.com/watch?v=CrI0UwB5dv0\n\nGet subscrib",
     "score": 8.83
+  },
+  {
+    "id": "ELM4WofSKPA",
+    "topic": "protection-guides",
+    "title": "What’s the Best Two-Factor Authentication Method?",
+    "channel": "Ask Leo!",
+    "published": "2026-09-09",
+    "duration": "PT11M15S",
+    "seconds": 675,
+    "description": "👍 Not all two-factor authentication works the same way. Some methods are more secure, some are more convenient, and some leave you open to sneaky attacks like SIM swapping. Here's my breakdown of hardware keys, authenticator apps, texts, email, and voice codes so you can pick what fits you best.\n\n👍 ",
+    "score": 8.75
   },
   {
     "id": "GKEQUINwxj8",
@@ -123,6 +99,17 @@
     "score": 8.18
   },
   {
+    "id": "R48IjhR1HnA",
+    "topic": "protection-guides",
+    "title": "Protect your Phone Number - Please Protect Yourself -   How Scammers Pretend To Be You",
+    "channel": "Dr Jim Kennedy",
+    "published": "2026-12-12",
+    "duration": "PT5M",
+    "seconds": 300,
+    "description": "Protect your phone number: \n\nHow scammers pretend to be you after a data breach: the SIM swap scam, voice cloning scam calls, and the family secret word that helps stop them.\n\n\nFamily checklist (the rules, plus phone settings): \n\nhttps://www.drjimkennedy.com/resources/security/family-voice-card\n\n\n\n\n",
+    "score": 7.95
+  },
+  {
     "id": "kOVv8XKxX2c",
     "topic": "phone-number-risks",
     "title": "SIM card swap scam: How hackers drain your bank account in minutes",
@@ -132,6 +119,17 @@
     "seconds": 723,
     "description": "Patricia lost service on her cell phone. The next morning, she was out thousands of dollars. In this episode, we break down a real-life example of how quick and vicious SIM-card swapping scandals can really be. \n\nWe walk through:\n\n- What SIM swap scams are and how they work\n- Warning signs to look o",
     "score": 7.81
+  },
+  {
+    "id": "yezqTIirMNw",
+    "topic": "phone-number-risks",
+    "title": "SIM Swap Scams: How Criminals Can Take Over Your Number | Matt Allwright",
+    "channel": "Jeremy Vine & Daytime on 5",
+    "published": "2026-10-10",
+    "duration": "PT8M10S",
+    "seconds": 490,
+    "description": "Scam expert Harleen Nottay explains SIM swapping and number spoofing, how criminals use them to intercept calls and messages or impersonate trusted organisations, and the warning signs to watch for.\n\nOfcom advises people to hang up on suspicious calls, avoid sharing personal details, contact organis",
+    "score": 7.62
   },
   {
     "id": "6C0EFi3mVGQ",

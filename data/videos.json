@@ -142,5 +142,41 @@
     "description": "Here is how to set up and use a passkey on your iPhone, step by step. Download the FREE full PDF guide for this video: https://trevornace.com/how-to-set-up-and-use-a-passkey-step-by-step-guide/\n\nPasskeys let you sign in to apps and websites with Face ID instead of a password, and they can't be stole",
     "note": "A step-by-step walkthrough for setting up and using a passkey.",
     "approved": "2026-12-13"
+  },
+  {
+    "id": "nT30yVxWmVQ",
+    "topic": "phone-number-risks",
+    "title": "Can Someone Hack Your Phone Using JUST Your Number?",
+    "channel": "Certo Software",
+    "published": "2024-09-13",
+    "duration": "PT6M6S",
+    "seconds": 366,
+    "description": "If you’ve ever worried that someone could hack your phone just by knowing your phone number, you’re not alone. It's a common concern, but how real is this threat? Let’s break it down and separate fact from fiction!\n\nOUR APPS\n--------------------------------------------------- \n► GET CERTO FOR IPHONE",
+    "note": "Answers a question I hear a lot: what can someone do with just your number? Certo, the channel behind it, makes phone security apps.",
+    "approved": "2026-12-14"
+  },
+  {
+    "id": "_tQbWop1P7o",
+    "topic": "protection-guides",
+    "title": "Passkeys SUCK (here’s why + how I use them)",
+    "channel": "All Things Secured",
+    "published": "2024-08-15",
+    "duration": "PT10M49S",
+    "seconds": 649,
+    "description": "Passkeys are being touted as part of a \"passwordless future,\" but is this really true? And what is the difference between a syncable passkey and a single device passkey? Get answers to all these questions and more, plus get a deal on your own set of Yubikeys: https://www.allthingssecured.com/yubikey",
+    "note": "",
+    "approved": "2026-12-14"
+  },
+  {
+    "id": "8lwyuAJS7Dk",
+    "topic": "platform-deep-dives",
+    "title": "Signal Usernames Don't Work How You Think!",
+    "channel": "Techlore Clips",
+    "published": "2024-03-06",
+    "duration": "PT4M30S",
+    "seconds": 270,
+    "description": "Signal usernames are a great way to connect without sharing your phone number. But should you share them publically?  We discuss the risks of spam, potential privacy issues, and smart ways to use your Signal username for secure connections.\n\nDiscuss on the Techlore Forum: https://discuss.techlore.te",
+    "note": "",
+    "approved": "2026-12-14"
   }
 ]
