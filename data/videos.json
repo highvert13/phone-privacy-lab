@@ -178,5 +178,41 @@
     "description": "Signal usernames are a great way to connect without sharing your phone number. But should you share them publically?  We discuss the risks of spam, potential privacy issues, and smart ways to use your Signal username for secure connections.\n\nDiscuss on the Techlore Forum: https://discuss.techlore.te",
     "note": "",
     "approved": "2026-12-14"
+  },
+  {
+    "id": "f0siLgcKuME",
+    "topic": "protection-guides",
+    "title": "How to protect your phone number from hackers",
+    "channel": "KTLA 5",
+    "published": "2026-10-30",
+    "duration": "PT1M38S",
+    "seconds": 98,
+    "description": "Your phone number could give hackers access to your bank accounts, email and more. Rich DeMuro explains how to enable free security features from AT&T, T-Mobile and Verizon to help protect yourself from SIM swapping attacks.\n\nSubscribe: https://www.youtube.com/ktla?sub_confirmation=1",
+    "note": "",
+    "approved": "2026-12-15"
+  },
+  {
+    "id": "afsqW5AHllQ",
+    "topic": "phone-number-risks",
+    "title": "Bank Accounts Are Being Drained With Stolen Phone Numbers",
+    "channel": "850 Club Credit",
+    "published": "2026-11-18",
+    "duration": "PT9M36S",
+    "seconds": 576,
+    "description": "🚨One wrong move can drain your account in minutes and you need to know how today’s scams really work. We put everything into The Ultimate Scam Survival Guide. Download it now: https://bit.ly/4s5gI1c \n\nBank accounts are being drained with stolen phone numbers, and many people don't realize how easily",
+    "note": "",
+    "approved": "2026-12-15"
+  },
+  {
+    "id": "UWZe776r620",
+    "topic": "verification-privacy",
+    "title": "How Do You Increase The Security of SMS 2FA?",
+    "channel": "Techlore Clips",
+    "published": "2024-06-10",
+    "duration": "PT3M23S",
+    "seconds": 203,
+    "description": "This video dives into the security risks of SMS 2FA and explores why VoIP numbers might be a better option, especially considering the dangers of SIM swapping. However, there are downsides to consider too.\n\nWatch the full Techlore Livestream: https://www.youtube.com/watch?v=CrI0UwB5dv0\n\nGet subscrib",
+    "note": "",
+    "approved": "2026-12-15"
   }
 ]
