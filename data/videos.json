@@ -214,5 +214,41 @@
     "description": "This video dives into the security risks of SMS 2FA and explores why VoIP numbers might be a better option, especially considering the dangers of SIM swapping. However, there are downsides to consider too.\n\nWatch the full Techlore Livestream: https://www.youtube.com/watch?v=CrI0UwB5dv0\n\nGet subscrib",
     "note": "",
     "approved": "2026-12-15"
+  },
+  {
+    "id": "xW_Pxfa6ShM",
+    "topic": "protection-guides",
+    "title": "Say Goodbye to Passwords: Passkeys Explained!",
+    "channel": "Trevor Nace",
+    "published": "2026-10-29",
+    "duration": "PT6M35S",
+    "seconds": 395,
+    "description": "Download the full PDF guide for this video (free): https://trevornace.com/say-goodbye-to-passwords-passkeys-explained/\n\nPasskeys are replacing passwords, and this explains what they are and why they are much safer.\n\nA password can be stolen from a website's servers, typed into a fake site, or seen o",
+    "note": "",
+    "approved": "2026-12-16"
+  },
+  {
+    "id": "83XkzW5QzZk",
+    "topic": "phone-number-risks",
+    "title": "ANDROID PHONE share your PHONE NUMBER with SCAMMERS. TURN IT OFF",
+    "channel": "Useful Things",
+    "published": "2024-07-26",
+    "duration": "PT3M28S",
+    "seconds": 208,
+    "description": "In this video privacy in internet, android privacy settings and android settings you need to turn off now in every phone Samsung Xiaomi Huawei ✅Support the channel and unlock bonuses - https://bit.ly/3VwyDAo\n✅For cooperation email me here - usefulthingsen@gmail.com",
+    "note": "",
+    "approved": "2026-12-16"
+  },
+  {
+    "id": "GKEQUINwxj8",
+    "topic": "platform-deep-dives",
+    "title": "Can You Hide Your Phone Number On WhatsApp? Username Feature Explained | TSG",
+    "channel": "The Sunday Guardian",
+    "published": "2026-07-01",
+    "duration": "PT3M48S",
+    "seconds": 228,
+    "description": "WhatsApp is bringing usernames to help users connect without sharing phone numbers. The feature is being positioned as a privacy upgrade, but it has also raised concerns over impersonation, scams and misuse. Here’s how WhatsApp usernames work, what changes for users, and why the rollout matters for ",
+    "note": "",
+    "approved": "2026-12-16"
   }
 ]
