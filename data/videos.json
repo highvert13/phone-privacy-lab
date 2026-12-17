@@ -250,5 +250,41 @@
     "description": "WhatsApp is bringing usernames to help users connect without sharing phone numbers. The feature is being positioned as a privacy upgrade, but it has also raised concerns over impersonation, scams and misuse. Here’s how WhatsApp usernames work, what changes for users, and why the rollout matters for ",
     "note": "",
     "approved": "2026-12-16"
+  },
+  {
+    "id": "E6Q-Q3rqmrk",
+    "topic": "protection-guides",
+    "title": "How Passkeys Work (A No-Tech Version)",
+    "channel": "Ask Leo!",
+    "published": "2026-09-16",
+    "duration": "PT14M27S",
+    "seconds": 867,
+    "description": "☝️ Passwords are on their way out. I'll discuss what passkeys actually are, how they work, what happens if you lose your device, and how they protect you from phishing, malware, and data breaches... without the technical jargon.\n\n☝️ Passkeys made simple\nPasskeys are secrets stored on your computer f",
+    "note": "",
+    "approved": "2026-12-17"
+  },
+  {
+    "id": "HBNEbD_zU_4",
+    "topic": "verification-privacy",
+    "title": "Hackers Can Steal your Bank's SMS Confirmation Codes - UNLESS You Do THIS",
+    "channel": "Distilled AI",
+    "published": "2026-12-07",
+    "duration": "PT2M59S",
+    "seconds": 179,
+    "description": "Your bank's text codes aren't as “secure” as they sound. Last video, we covered why AI makes it that you are no longer \"too small to hack.\" Here's why that affects your security codes, and what to do about it.\r\nAfter hackers tied to the Chinese government broke into phone networks, America's cyberse",
+    "note": "",
+    "approved": "2026-12-17"
+  },
+  {
+    "id": "w6nTftwPk4o",
+    "topic": "phone-number-risks",
+    "title": "Everything You Need to Know About The ‘Wrong Number Text Scam'",
+    "channel": "Trevor Nace",
+    "published": "2026-07-01",
+    "duration": "PT4M36S",
+    "seconds": 276,
+    "description": "You can easily protect yourself from scam text messages by following along with these steps.\n\nI hope this video helped you. If it did, the best way you can say thank you is to hit the like and subscribe button :)\n\nMy name is Trevor Nace, and I've been making tech tutorials for years, focusing on hel",
+    "note": "",
+    "approved": "2026-12-17"
   }
 ]
