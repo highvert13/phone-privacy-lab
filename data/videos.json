@@ -286,5 +286,29 @@
     "description": "You can easily protect yourself from scam text messages by following along with these steps.\n\nI hope this video helped you. If it did, the best way you can say thank you is to hit the like and subscribe button :)\n\nMy name is Trevor Nace, and I've been making tech tutorials for years, focusing on hel",
     "note": "",
     "approved": "2026-12-17"
+  },
+  {
+    "id": "2Ple9F5XOdE",
+    "topic": "phone-number-risks",
+    "title": "How Sim Swap Hackers Steal Millions",
+    "channel": "Mental Outlaw",
+    "published": "2024-02-27",
+    "duration": "PT9M48S",
+    "seconds": 588,
+    "description": "In this video I explain how hackers are able to steal millions of dollars and access sensitive data in peoples accounts that are secured with SMS 2 factor authentication and how you can defend yourself from sim swapping attacks by using 2 factor authentication.\n\nMy merch is available at\nhttps://base",
+    "note": "",
+    "approved": "2026-12-18"
+  },
+  {
+    "id": "ELM4WofSKPA",
+    "topic": "protection-guides",
+    "title": "What’s the Best Two-Factor Authentication Method?",
+    "channel": "Ask Leo!",
+    "published": "2026-09-09",
+    "duration": "PT11M15S",
+    "seconds": 675,
+    "description": "👍 Not all two-factor authentication works the same way. Some methods are more secure, some are more convenient, and some leave you open to sneaky attacks like SIM swapping. Here's my breakdown of hardware keys, authenticator apps, texts, email, and voice codes so you can pick what fits you best.\n\n👍 ",
+    "note": "",
+    "approved": "2026-12-18"
   }
 ]
