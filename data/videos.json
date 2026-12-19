@@ -310,5 +310,29 @@
     "description": "👍 Not all two-factor authentication works the same way. Some methods are more secure, some are more convenient, and some leave you open to sneaky attacks like SIM swapping. Here's my breakdown of hardware keys, authenticator apps, texts, email, and voice codes so you can pick what fits you best.\n\n👍 ",
     "note": "",
     "approved": "2026-12-18"
+  },
+  {
+    "id": "wVIkOPw28WY",
+    "topic": "protection-guides",
+    "title": "Step-by-Step Guide to Using Passkeys in Microsoft 365",
+    "channel": "Jonathan Edwards",
+    "published": "2024-07-12",
+    "duration": "PT14M38S",
+    "seconds": 878,
+    "description": "Learn all about passkeys in Microsoft 365 and how they provide phishing-resistant multi-factor authentication! #Microsoft365 #Passkeys #mfa \n\n🧑‍🏫 NEW Course - Discover Microsoft 365 and Get More Done\n► Start Learning - https://bit.ly/3NI9Uo8\n\n🆓 FREE Facebook Group\nFrom security to productivity apps ",
+    "note": "",
+    "approved": "2026-12-19"
+  },
+  {
+    "id": "kOVv8XKxX2c",
+    "topic": "phone-number-risks",
+    "title": "SIM card swap scam: How hackers drain your bank account in minutes",
+    "channel": "KurttheCyberGuy",
+    "published": "2026-05-06",
+    "duration": "PT12M3S",
+    "seconds": 723,
+    "description": "Patricia lost service on her cell phone. The next morning, she was out thousands of dollars. In this episode, we break down a real-life example of how quick and vicious SIM-card swapping scandals can really be. \n\nWe walk through:\n\n- What SIM swap scams are and how they work\n- Warning signs to look o",
+    "note": "",
+    "approved": "2026-12-19"
   }
 ]
