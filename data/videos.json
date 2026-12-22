@@ -382,5 +382,29 @@
     "description": "Protect your phone number: \n\nHow scammers pretend to be you after a data breach: the SIM swap scam, voice cloning scam calls, and the family secret word that helps stop them.\n\n\nFamily checklist (the rules, plus phone settings): \n\nhttps://www.drjimkennedy.com/resources/security/family-voice-card\n\n\n\n\n",
     "note": "",
     "approved": "2026-12-21"
+  },
+  {
+    "id": "RmIg2pky3FA",
+    "topic": "protection-guides",
+    "title": "Scammers Can Steal Your Number. Lock It NOW! (iPhone SIM Swap)",
+    "channel": "Sal Tech iOS",
+    "published": "2026-12-04",
+    "duration": "PT3M50S",
+    "seconds": 230,
+    "description": "A SIM swap scam can hijack your phone number while your iPhone is still in your hand. New calls and texts, including SMS verification codes for your email or bank, could go to someone else's phone.\n\nSee how to turn on SIM swap protection and lock your phone number against unauthorized transfers on V",
+    "note": "",
+    "approved": "2026-12-22"
+  },
+  {
+    "id": "6C0EFi3mVGQ",
+    "topic": "phone-number-risks",
+    "title": "I ALMOST Lost $98,656 To SIM Swapping (How To Avoid SIM Swap Scams)",
+    "channel": "The Money Ninja",
+    "published": "2024-12-07",
+    "duration": "PT8M16S",
+    "seconds": 496,
+    "description": "I almost lost $98,656 from a SIM swap scam. In this video, I'll go over how it happened, why the country of Maldives saved me from a huge financial loss, and steps you can take to prevent it from happening to you.\n\n🛡️ Protect Your Money Now:\n► Read This Video = https://themoneyninja.com/sim-swap-sca",
+    "note": "",
+    "approved": "2026-12-22"
   }
 ]
