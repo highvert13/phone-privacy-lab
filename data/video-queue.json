@@ -1,5 +1,49 @@
 [
   {
+    "id": "qFb4iuSCiYY",
+    "topic": "protection-guides",
+    "title": "How to PROPERLY Use The Apple Passwords App",
+    "channel": "brooke tierney",
+    "published": "2026-03-23",
+    "duration": "PT14M54S",
+    "seconds": 894,
+    "description": "✨ Learn how to use the Apple Passwords app on iPhone (iOS 18+) to securely manage your logins, generate strong passwords, enable 2FA, and start using passkeys. In this video, I walk through how to save passwords, log into websites, share credentials, check security warnings, and access your password",
+    "score": 9.28
+  },
+  {
+    "id": "GZGHK_f4rrc",
+    "topic": "protection-guides",
+    "title": "YubiKeys, Passkeys & Confusion: Let’s Clear It Up",
+    "channel": "Ask Leo!",
+    "published": "2025-06-06",
+    "duration": "PT8M53S",
+    "seconds": 533,
+    "description": "❌ Passkeys and hardware authentication keys are completely different but partially related. I'll review the relationship.\n\n❌ Hardware keys and passkeys\nPasskeys are secret codes used to sign into websites your device keeps safe and only uses after you unlock it. Some hardware keys, like certain Yubi",
+    "score": 8.56
+  },
+  {
+    "id": "5fSO0nbMQJo",
+    "topic": "protection-guides",
+    "title": "How to Create a Passkey for a Microsoft Account",
+    "channel": "Max Dalton",
+    "published": "2024-06-15",
+    "duration": "PT2M1S",
+    "seconds": 121,
+    "description": "In this video I'll show you how to create a passkey for a Microsoft account.\n\nTimestamps:\nIntroduction: 0:00\nSteps to Create a Passkey for a Microsoft Account: 0:35\nConclusion: 1:41\n\nCheck out my website for other great tutorials about all kinds of technology: https://maxdalton.how/\n\nSupport this ch",
+    "score": 7.58
+  },
+  {
+    "id": "zS21YTxaFZk",
+    "topic": "protection-guides",
+    "title": "Windows 11: Create and manage Passkeys",
+    "channel": "Pureinfotech",
+    "published": "2024-05-16",
+    "duration": "PT3M50S",
+    "seconds": 230,
+    "description": "Windows 11 tutorial to create, use, view, and delete passkeys. Check Guide ✅ https://pureinfotech.com/setup-passkey-website-app-windows-11\nThis video outlines the steps to create a passkey and link it to Windows 11 using Windows Hello. You will also learn how to sign in with a passkey and how to vie",
+    "score": 7.2
+  },
+  {
     "id": "ykP-9gFkIcs",
     "topic": "phone-number-risks",
     "title": "Text message scams | Smishing explained",

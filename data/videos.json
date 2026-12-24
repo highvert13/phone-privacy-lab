@@ -430,5 +430,41 @@
     "description": "The video provides an extensive, technical explanation of the SIM Swap attack, a form of social engineering where a cybercriminal illegally transfers a victim's phone number to a new SIM card they possess. This process involves the attacker first collecting personal information to pass identity veri",
     "note": "",
     "approved": "2026-12-23"
+  },
+  {
+    "id": "ExAEb1MizVA",
+    "topic": "protection-guides",
+    "title": "Passkeys Explained (so even a kid could understand)",
+    "channel": "All Things Secured",
+    "published": "2026-04-10",
+    "duration": "PT6M54S",
+    "seconds": 414,
+    "description": "We're always getting asked to create a passkey on websites now, but it's not clear why this is better than a password. Using the flight ticket analogy, Josh explains how passkeys work, compares passkeys vs passwords and gives advice on how to carefully use them. If you enjoyed this, check out these ",
+    "note": "",
+    "approved": "2026-12-24"
+  },
+  {
+    "id": "LrXHKh6TtOA",
+    "topic": "phone-number-risks",
+    "title": "🚨 Market me ek Naya Sim Swap Scam aagya 🤯 #techplusgadgets #simswap #simfraud #scamalert",
+    "channel": "Tech Plus Gadgets",
+    "published": "2026-05-15",
+    "duration": "PT1M42S",
+    "seconds": 102,
+    "description": "",
+    "note": "",
+    "approved": "2026-12-24"
+  },
+  {
+    "id": "NXuRlvJI2N8",
+    "topic": "platform-deep-dives",
+    "title": "Enable THIS Setting If You Use Signal!",
+    "channel": "Naomi Brockwell TV",
+    "published": "2025-02-21",
+    "duration": "PT9M17S",
+    "seconds": 557,
+    "description": "Did you know you can use Signal without sharing your phone number with other users? Signal introduced usernames last year, but many people still don’t realize how they work—some mistake them for their profile name, and figuring out how to share or search for usernames can be confusing. Here’s what y",
+    "note": "",
+    "approved": "2026-12-24"
   }
 ]
