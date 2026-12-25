@@ -466,5 +466,29 @@
     "description": "Did you know you can use Signal without sharing your phone number with other users? Signal introduced usernames last year, but many people still don’t realize how they work—some mistake them for their profile name, and figuring out how to share or search for usernames can be confusing. Here’s what y",
     "note": "",
     "approved": "2026-12-24"
+  },
+  {
+    "id": "qFb4iuSCiYY",
+    "topic": "protection-guides",
+    "title": "How to PROPERLY Use The Apple Passwords App",
+    "channel": "brooke tierney",
+    "published": "2026-03-23",
+    "duration": "PT14M54S",
+    "seconds": 894,
+    "description": "✨ Learn how to use the Apple Passwords app on iPhone (iOS 18+) to securely manage your logins, generate strong passwords, enable 2FA, and start using passkeys. In this video, I walk through how to save passwords, log into websites, share credentials, check security warnings, and access your password",
+    "note": "",
+    "approved": "2026-12-25"
+  },
+  {
+    "id": "NZ9E88O1aYc",
+    "topic": "phone-number-risks",
+    "title": "'Smishing': US Postal Service issues warning about text message scam. Here's what to know",
+    "channel": "ABC7",
+    "published": "2024-12-17",
+    "duration": "PT2M42S",
+    "seconds": 162,
+    "description": "Millions of greeting cards and gift packages are making their way through the U.S. Postal Service system in the next few weeks. But scammers are taking advantage, and customers need to be on the defensive. https://abc7.com/15667028",
+    "note": "",
+    "approved": "2026-12-25"
   }
 ]
