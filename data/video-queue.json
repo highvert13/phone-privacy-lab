@@ -1,16 +1,5 @@
 [
   {
-    "id": "GZGHK_f4rrc",
-    "topic": "protection-guides",
-    "title": "YubiKeys, Passkeys & Confusion: Let’s Clear It Up",
-    "channel": "Ask Leo!",
-    "published": "2025-06-06",
-    "duration": "PT8M53S",
-    "seconds": 533,
-    "description": "❌ Passkeys and hardware authentication keys are completely different but partially related. I'll review the relationship.\n\n❌ Hardware keys and passkeys\nPasskeys are secret codes used to sign into websites your device keeps safe and only uses after you unlock it. Some hardware keys, like certain Yubi",
-    "score": 8.56
-  },
-  {
     "id": "5fSO0nbMQJo",
     "topic": "protection-guides",
     "title": "How to Create a Passkey for a Microsoft Account",
@@ -33,15 +22,15 @@
     "score": 7.2
   },
   {
-    "id": "ykP-9gFkIcs",
-    "topic": "phone-number-risks",
-    "title": "Text message scams | Smishing explained",
-    "channel": "NordVPN",
-    "published": "2025-06-08",
-    "duration": "PT3M19S",
-    "seconds": 199,
-    "description": "Smishing explained 🤓\nStay safer online and get NordVPN today 👉 https://content.nordvpn.com/3E5HiUN \nOne of the fastest VPNs in the world 🌎\n\n***\nSmishing is a type of fraud when scammers use text messages to fool individuals. Stay tuned, and learn how smishing works, the dangers, and most importantly",
-    "score": 6.62
+    "id": "jooIdNXGqEI",
+    "topic": "protection-guides",
+    "title": "Delete Your Name from Google Search – Step-by-Step Guide",
+    "channel": "Cyber Sleuth",
+    "published": "2024-11-29",
+    "duration": "PT5M10S",
+    "seconds": 310,
+    "description": "🔒 *CLAIM 20% OFF DeleteMe TODAY: https://cysl.io/jooIdN*\n\n*How to remove my information from the internet (2026):* Deleting your name from Google is step one — the records are still sitting on broker sites unless you deal with that separately.\n\nGoogle's \"Results About You\" tool lets you request remo",
+    "score": 7.11
   },
   {
     "id": "KFuZlfIqxgc",
