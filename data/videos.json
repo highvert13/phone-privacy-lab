@@ -538,5 +538,17 @@
     "description": "Windows 11 tutorial to create, use, view, and delete passkeys. Check Guide ✅ https://pureinfotech.com/setup-passkey-website-app-windows-11\nThis video outlines the steps to create a passkey and link it to Windows 11 using Windows Hello. You will also learn how to sign in with a passkey and how to vie",
     "note": "",
     "approved": "2026-12-28"
+  },
+  {
+    "id": "3BmYR--3z8M",
+    "topic": "protection-guides",
+    "title": "Passkeys: A simpler and more secure way to log in",
+    "channel": "Google Chrome",
+    "published": "2024-10-30",
+    "duration": "PT2M34S",
+    "seconds": 154,
+    "description": "Signing into your online accounts should be as quick and easy as unlocking your phone. With passkeys, you can securely sign into your favorite sites and apps across your devices with just your fingerprint, face, or screen lock.  \n\nPasskeys cannot be guessed, reused, or phished. And since they’re sto",
+    "note": "",
+    "approved": "2026-12-29"
   }
 ]
