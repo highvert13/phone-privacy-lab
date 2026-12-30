@@ -550,5 +550,29 @@
     "description": "Signing into your online accounts should be as quick and easy as unlocking your phone. With passkeys, you can securely sign into your favorite sites and apps across your devices with just your fingerprint, face, or screen lock.  \n\nPasskeys cannot be guessed, reused, or phished. And since they’re sto",
     "note": "",
     "approved": "2026-12-29"
+  },
+  {
+    "id": "A73BdBxnYl0",
+    "topic": "phone-number-risks",
+    "title": "Maryland woman loses $17K in SIM card swap scam despite two-factor authentication",
+    "channel": "ABC 7 News - WJLA",
+    "published": "2024-01-25",
+    "duration": "PT4M20S",
+    "seconds": 260,
+    "description": "A Maryland woman got an email thanking her for the purchase of a new phone at Verizon. Minutes later, her contact information at Bank of America had changed.\n\nThe problem? She didn't do either transaction and had two-factor authentication on her accounts. We all know criminals have multiple ways to ",
+    "note": "",
+    "approved": "2026-12-30"
+  },
+  {
+    "id": "jooIdNXGqEI",
+    "topic": "protection-guides",
+    "title": "Delete Your Name from Google Search – Step-by-Step Guide",
+    "channel": "Cyber Sleuth",
+    "published": "2024-11-29",
+    "duration": "PT5M10S",
+    "seconds": 310,
+    "description": "🔒 *CLAIM 20% OFF DeleteMe TODAY: https://cysl.io/jooIdN*\n\n*How to remove my information from the internet (2026):* Deleting your name from Google is step one — the records are still sitting on broker sites unless you deal with that separately.\n\nGoogle's \"Results About You\" tool lets you request remo",
+    "note": "",
+    "approved": "2026-12-30"
   }
 ]
