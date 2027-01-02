@@ -634,5 +634,17 @@
     "description": "Your phone number is more valuable than you might think. It doesn’t just let people call or text you. It can also be the key to getting into your bank accounts, email and other important services.",
     "note": "",
     "approved": "2027-01-01"
+  },
+  {
+    "id": "3_rQxtRFOvg",
+    "topic": "phone-number-risks",
+    "title": "SIM Swap Scam Your Phone Number Can Be Hijacked #bank #simcard #scam",
+    "channel": "Manveer Singh",
+    "published": "2026-08-19",
+    "duration": "PT1M45S",
+    "seconds": 105,
+    "description": "What if your phone suddenly loses network, and within minutes, a scammer takes control of your mobile number?\n\nThis is called a SIM Swap Scam, one of the cyber fraud methods that can potentially give criminals access to a victim's mobile number and, depending on the circumstances, SMS-based OTPs and",
+    "note": "",
+    "approved": "2027-01-02"
   }
 ]
